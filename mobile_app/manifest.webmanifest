@@ -1,0 +1,9 @@
+{
+  "name": "ExciseShield Field",
+  "short_name": "ExciseShield",
+  "start_url": "/mobile/",
+  "display": "standalone",
+  "background_color": "#f4f7fb",
+  "theme_color": "#f4f7fb",
+  "icons": []
+}

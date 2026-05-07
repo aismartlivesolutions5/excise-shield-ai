@@ -1,0 +1,11 @@
+{
+  "dataset": "sales_daily",
+  "scoring_date": "2026-05-07",
+  "rows": 632025,
+  "invalid_dates": 0,
+  "ambiguous_dates_repaired": 248420,
+  "future_dates_after_repair": 0,
+  "min_date": "2025-04-02",
+  "max_date": "2026-03-10",
+  "rule": "Parsed as day-first and swapped month/day for ambiguous Excel datetimes where day<=12 and month<=12."
+}

@@ -1,0 +1,2 @@
+station_id,station_name,district,circle,lat,lng,boundary_source
+AP-ES-001,Example Excise Station,Example District,Example Circle,16.5062,80.6480,official_station_master

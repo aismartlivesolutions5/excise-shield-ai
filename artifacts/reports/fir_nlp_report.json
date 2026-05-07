@@ -1,0 +1,18 @@
+{
+  "generated_date": "2026-05-07",
+  "source_status": "derived_demo_pending_fir_text",
+  "fir_records": 250,
+  "entities_extracted": 2236,
+  "linkages_extracted": 2736,
+  "entity_types": [
+    "Case",
+    "CheckPost",
+    "CrimeType",
+    "NIC",
+    "Person",
+    "Route",
+    "StoragePoint",
+    "Vehicle"
+  ],
+  "note": "Use data/raw/fir_texts.csv with fir_id, case_id, fir_text to run on official FIR text."
+}

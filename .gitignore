@@ -1,0 +1,44 @@
+# Local environment files
+.env
+.env.*
+**/.env
+**/.env.*
+!.env.example
+!**/.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Node / frontend build outputs
+node_modules/
+frontend/dist/
+mobile_native/node_modules/
+dist/
+
+# Logs and local runtime state
+*.log
+*.sqlite
+*.sqlite3
+*.db
+
+# Local/source data dumps. Keep templates and documentation in data/official.
+data/raw/
+data/demo/*.sqlite
+data/demo/*.db
+
+# Generated model and browser/test artifacts
+artifacts/*
+!artifacts/reports/
+!artifacts/reports/**
+!artifacts/screenshots/
+!artifacts/screenshots/**
+artifacts/models/
+artifacts/aarogya_docx_extract/
+artifacts/edge-cdp-*/
+artifacts/edge-profile-*/
+artifacts/edge-mobile-*/
+artifacts/edge-final-*/

@@ -1,0 +1,301 @@
+seizure_id,date,year,month,district,route,vehicle_number,vehicle_type,driver_name,item_seized,quantity,unit,value_inr,seizure_lat,seizure_lng,linked_fir_id,linked_person_id,checkpoint,officer
+SZ/2023/0000,2023-09-03,2023,9,Srikakulam,Srisailam-Kurnool Route,AP16YJ5822,Car,Kiran Krishnamurthy,NDPL,1426,liters,1558618,18.5588,83.7584,FIR/2023/677/0204,,Tip-off,CI Siva Raju
+SZ/2023/0001,2023-02-25,2023,2,Nandyal,Chittoor-Tirupati Corridor,TS09KL5451,Motorcycle,Kishore Varma,NDPL,1634,liters,2357862,15.6385,78.3703,FIR/2020/207/0102,AP100035,Checkpost,CI Rajesh Babu
+SZ/2020/0002,2020-05-18,2020,5,Nandyal,Nellore-Tirupati Highway,AP37KC6286,Car,Shankar Babu,ID_LIQUOR,849,liters,791268,15.3547,78.6793,FIR/2021/995/0110,,Tip-off,CI Ramesh Swamy
+SZ/2021/0003,2021-05-15,2021,5,Visakhapatnam,Vizianagaram-Parvathipuram Route,AP16NJ4476,Van,Narasimha Varma,SPURIOUS,1478,liters,1992344,17.5841,83.1977,FIR/2021/676/0311,,Checkpost,CI Satish Yadav
+SZ/2024/0004,2024-11-17,2024,11,Chittoor,Vijayawada-Guntur Highway,AP22KC3803,Van,Murali Murthy,ID_LIQUOR,413,liters,282492,12.947,79.0967,,AP100066,Checkpost,CI Rajesh Chandra
+SZ/2021/0005,2021-06-20,2021,6,Alluri Sitharama Raju,Vizianagaram-Parvathipuram Route,AP39BC7800,Tractor,Srikanth Sharma,ID_LIQUOR,1844,liters,1565556,17.9201,82.5665,,AP100051,Tip-off,CI Dinesh Naidu
+SZ/2024/0006,2024-05-30,2024,5,Sri Potti Sri Ramulu Nellore,NH-16 Visakhapatnam-Srikakulam,AP37YC4670,Truck,Naresh Reddy,DPL,1020,liters,493680,14.6518,80.2668,FIR/2024/533/0165,,Nakabandi,CI Balaji Babu
+SZ/2020/0007,2020-12-26,2020,12,West Godavari,Vijayawada-Guntur Highway,AP39FV2815,Truck,Srikanth Rao,DPL,765,liters,566100,17.1071,81.3567,FIR/2023/502/0313,,Nakabandi,CI Prasad Babu
+SZ/2021/0008,2021-07-18,2021,7,Anantapuramu,East Godavari-Kakinada Road,TS09SN4940,Van,Dinesh Krishnamurthy,NDPL,663,liters,513162,14.899,77.7524,FIR/2022/697/0374,AP100007,Tip-off,CI Raju Chandra
+SZ/2020/0009,2020-12-05,2020,12,Chittoor,Chittoor-Tirupati Corridor,AP05BM4481,Truck,Mohan Raju,GANJA,506,kg,585948,13.3129,79.2415,,AP100008,Tip-off,CI Narasimha Nair
+SZ/2025/0010,2025-10-06,2025,10,Alluri Sitharama Raju,Nellore-Tirupati Highway,AP05YF6957,Car,Rajesh Nair,GANJA,648,kg,398520,18.0251,82.6432,,AP100026,Nakabandi,CI Siva Chandra
+SZ/2021/0011,2021-02-22,2021,2,Srikakulam,Srisailam-Kurnool Route,AP28GL9698,Car,Hari Sharma,GANJA,1535,kg,678470,18.061,83.6078,,AP100041,Patrolling,CI Ramesh Murthy
+SZ/2025/0012,2025-08-18,2025,8,YSR,East Godavari-Kakinada Road,AP09EE3894,Van,Prasad Nair,ID_LIQUOR,913,liters,1318372,14.3309,78.5829,FIR/2024/945/0221,AP100003,Patrolling,CI Krishna Goud
+SZ/2021/0013,2021-04-16,2021,4,Vizianagaram,NH-44 Anantapuramu,AP16XT7628,Car,Gopal Varma,NDPL,555,liters,360750,17.9499,83.4149,,,Tip-off,CI Dinesh Raju
+SZ/2021/0014,2021-12-01,2021,12,Anakapalli,Vijayawada-Guntur Highway,AP05EX8811,Tractor,Srikanth Goud,ID_LIQUOR,599,liters,328252,17.8145,82.8777,FIR/2023/351/0035,AP100030,Nakabandi,CI Ramesh Reddy
+SZ/2025/0015,2025-04-27,2025,4,YSR,Vijayawada-Guntur Highway,AP37ZP9000,Auto Rickshaw,Dinesh Varma,NDPL,550,liters,160600,14.6961,78.6266,,AP100027,Patrolling,CI Anil Nair
+SZ/2021/0016,2021-11-16,2021,11,Eluru,Srisailam-Kurnool Route,TS09TZ5216,Tractor,Dinesh Sharma,GANJA,214,kg,202444,16.5959,81.2367,FIR/2022/913/0423,AP100100,Tip-off,CI Anil Krishnamurthy
+SZ/2021/0017,2021-04-06,2021,4,Prakasam,Chittoor-Tirupati Corridor,AP28JA8056,Motorcycle,Narasimha Rao,ID_LIQUOR,1320,liters,786720,15.0524,79.8072,,AP100008,Tip-off,CI Srinivas Pillai
+SZ/2025/0018,2025-01-14,2025,1,Dr. B.R. Ambedkar Konaseema,Vizianagaram-Parvathipuram Route,AP09PY5526,Motorcycle,Narasimha Naidu,GANJA,368,kg,510048,16.6592,81.8574,FIR/2022/243/0175,,Checkpost,CI Mahesh Kadam
+SZ/2023/0019,2023-11-22,2023,11,Sri Potti Sri Ramulu Nellore,Kurnool-Nandyal Road,AP22RS5974,Car,Srikanth Rao,DPL,1031,liters,1893947,14.6989,79.7748,FIR/2021/677/0232,AP100026,Checkpost,CI Suresh Krishnamurthy
+SZ/2023/0020,2023-06-06,2023,6,Visakhapatnam,Vizianagaram-Parvathipuram Route,AP22VM3540,Truck,Ashok Sharma,ID_LIQUOR,1718,liters,845256,17.3872,83.0694,,AP100054,Checkpost,CI Srikanth Goud
+SZ/2020/0021,2020-05-11,2020,5,Kurnool,East Godavari-Kakinada Road,AP05XY6091,Auto Rickshaw,Satish Yadav,ID_LIQUOR,1672,liters,2658480,15.9352,77.969,,,Patrolling,CI Mohan Raju
+SZ/2022/0022,2022-10-21,2022,10,Srikakulam,Srisailam-Kurnool Route,AP28JX8158,Truck,Ramesh Nair,SPURIOUS,626,liters,691730,18.1779,83.7762,,AP100087,Tip-off,CI Rajesh Prasad
+SZ/2024/0023,2024-10-17,2024,10,Kurnool,East Godavari-Kakinada Road,AP05UR5954,Auto Rickshaw,Satish Nair,DPL,954,liters,919656,15.5447,78.0726,FIR/2025/120/0278,,Tip-off,CI Suresh Murthy
+SZ/2021/0024,2021-05-30,2021,5,YSR,Vijayawada-Guntur Highway,AP05BW2753,Motorcycle,Kishore Varma,NDPL,1663,liters,3131429,14.6251,78.835,FIR/2022/224/0246,,Checkpost,CI Krishna Nair
+SZ/2020/0025,2020-08-05,2020,8,Bapatla,Chittoor-Tirupati Corridor,AP28GH1105,Car,Kishore Raju,ID_LIQUOR,1161,liters,503874,16.0492,80.4645,FIR/2021/502/0078,AP100010,Checkpost,CI Balaji Raju
+SZ/2021/0026,2021-02-28,2021,2,Kurnool,NH-44 Anantapuramu,AP09ME4849,Van,Prasad Kadam,GANJA,918,kg,1798362,15.7625,78.2929,,AP100013,Checkpost,CI Siva Kumar
+SZ/2022/0027,2022-09-12,2022,9,East Godavari,NH-44 Anantapuramu,AP05ZM5508,Car,Gopal Varma,GANJA,1129,kg,1298350,16.8209,81.9883,FIR/2023/626/0217,AP100026,Nakabandi,CI Krishna Murthy
+SZ/2020/0028,2020-02-15,2020,2,Anantapuramu,Vijayawada-Guntur Highway,AP37ZL8509,Motorcycle,Ravi Babu,NDPL,1342,liters,1250744,14.9178,77.6725,FIR/2022/411/0440,AP100032,Nakabandi,CI Anil Rao
+SZ/2021/0029,2021-12-15,2021,12,Tirupati,Kurnool-Nandyal Road,AP22VS7454,Truck,Naresh Krishnamurthy,ID_LIQUOR,1482,liters,1439022,13.6667,79.3949,,AP100017,Tip-off,CI Ramesh Swamy
+SZ/2023/0030,2023-11-26,2023,11,Anantapuramu,Kurnool-Nandyal Road,AP16CC8805,Motorcycle,Raju Goud,GANJA,148,kg,263440,14.4089,77.8118,,,Patrolling,CI Krishna Babu
+SZ/2024/0031,2024-04-22,2024,4,Eluru,Vijayawada-Guntur Highway,AP05LJ1482,Auto Rickshaw,Murali Varma,ID_LIQUOR,141,liters,229830,16.4503,80.9453,FIR/2022/354/0068,,Patrolling,CI Narasimha Sharma
+SZ/2025/0032,2025-07-04,2025,7,YSR,Nellore-Tirupati Highway,AP16BA2576,Auto Rickshaw,Suresh Kumar,ID_LIQUOR,422,liters,88620,14.6126,78.7846,FIR/2020/842/0208,AP100179,Checkpost,CI Murali Babu
+SZ/2025/0033,2025-12-03,2025,12,Kurnool,Vizianagaram-Parvathipuram Route,AP28VL7162,Truck,Satish Rao,GANJA,1178,kg,541880,16.0246,78.0378,,AP100010,Nakabandi,CI Balaji Naidu
+SZ/2026/0034,2026-01-23,2026,1,Chittoor,East Godavari-Kakinada Road,AP37BX5719,Truck,Vijay Goud,NDPL,1936,liters,3769392,13.0911,79.2972,FIR/2023/183/0312,AP100038,Checkpost,CI Vijay Varma
+SZ/2025/0035,2025-04-13,2025,4,Parvathipuram Manyam,NH-44 Anantapuramu,AP16HU3282,Auto Rickshaw,Vijay Swamy,DPL,1347,liters,2358597,18.5011,83.3288,,,Patrolling,CI Dinesh Rao
+SZ/2020/0036,2020-05-24,2020,5,Chittoor,NH-16 Visakhapatnam-Srikakulam,TS09YG1683,Truck,Suresh Krishnamurthy,NDPL,862,liters,1068018,13.2761,79.1678,FIR/2023/800/0179,AP100028,Patrolling,CI Ravi Naidu
+SZ/2020/0037,2020-04-17,2020,4,Kakinada,Vijayawada-Guntur Highway,TS09BU3051,Car,Ashok Yadav,GANJA,1104,kg,1462800,17.054,82.1751,FIR/2022/797/0224,AP100058,Tip-off,CI Hari Raju
+SZ/2023/0038,2023-11-06,2023,11,YSR,East Godavari-Kakinada Road,AP39ZA5094,Truck,Venkata Naidu,NDPL,485,liters,222615,14.2225,78.5302,FIR/2023/892/0144,AP100032,Patrolling,CI Srikanth Kumar
+SZ/2024/0039,2024-06-17,2024,6,Kurnool,Chittoor-Tirupati Corridor,TS09TV4609,Car,Ashok Chandra,NDPL,167,liters,158817,15.5739,78.3003,,AP100071,Patrolling,CI Anil Sharma
+SZ/2023/0040,2023-07-30,2023,7,Bapatla,Srisailam-Kurnool Route,AP22BX9535,Auto Rickshaw,Srikanth Pillai,ID_LIQUOR,120,liters,75720,15.8129,80.4138,FIR/2025/352/0371,,Patrolling,CI Suresh Goud
+SZ/2024/0041,2024-12-08,2024,12,Tirupati,NH-44 Anantapuramu,AP22PG2384,Truck,Prasad Murthy,ID_LIQUOR,243,liters,295002,13.3416,79.621,FIR/2024/547/0195,AP100003,Patrolling,CI Narasimha Murthy
+SZ/2022/0042,2022-01-25,2022,1,Tirupati,Vizianagaram-Parvathipuram Route,AP39XU6508,Motorcycle,Shankar Raju,ID_LIQUOR,1362,liters,2383500,13.5119,79.4441,FIR/2025/352/0371,,Nakabandi,CI Venu Yadav
+SZ/2020/0043,2020-08-21,2020,8,Anakapalli,Nellore-Tirupati Highway,TS09KT9501,Motorcycle,Siva Murthy,SPURIOUS,1960,liters,2267720,17.8238,83.1117,,,Patrolling,CI Ravi Sharma
+SZ/2023/0044,2023-01-28,2023,1,Vizianagaram,Vijayawada-Guntur Highway,AP22JS1202,Truck,Srikanth Swamy,NDPL,1121,liters,2143352,17.9841,83.4382,FIR/2023/312/0091,AP100001,Nakabandi,CI Ravi Kadam
+SZ/2020/0045,2020-05-31,2020,5,Nandyal,NH-16 Visakhapatnam-Srikakulam,AP22XN2049,Car,Siva Sharma,ID_LIQUOR,1739,liters,3074552,15.5126,78.4285,,AP100046,Patrolling,CI Balaji Babu
+SZ/2021/0046,2021-08-24,2021,8,Alluri Sitharama Raju,Nellore-Tirupati Highway,TS09PA4734,Truck,Ashok Sharma,SPURIOUS,486,liters,353322,17.6687,82.2731,FIR/2022/524/0432,,Tip-off,CI Vijay Naidu
+SZ/2022/0047,2022-08-19,2022,8,Chittoor,Chittoor-Tirupati Corridor,AP37PW7815,Truck,Srinivas Yadav,NDPL,918,liters,1829574,12.9851,78.8468,FIR/2022/926/0012,AP100140,Tip-off,CI Murali Yadav
+SZ/2024/0048,2024-03-14,2024,3,Kurnool,NH-44 Anantapuramu,AP28XA4464,Motorcycle,Anil Nair,DPL,1283,liters,2314532,15.5468,77.9583,,AP100021,Nakabandi,CI Naresh Naidu
+SZ/2021/0049,2021-09-06,2021,9,YSR,Chittoor-Tirupati Corridor,AP09NC9646,Truck,Kishore Krishnamurthy,DPL,170,liters,263500,14.7404,79.0994,FIR/2021/471/0225,AP100019,Tip-off,CI Balaji Swamy
+SZ/2022/0050,2022-09-22,2022,9,Anakapalli,NH-16 Visakhapatnam-Srikakulam,AP16LZ7716,Motorcycle,Venkata Prasad,DPL,482,liters,649254,17.6645,83.1538,FIR/2021/745/0185,,Patrolling,CI Rajesh Yadav
+SZ/2022/0051,2022-07-30,2022,7,Anantapuramu,East Godavari-Kakinada Road,AP28PV6596,Motorcycle,Krishna Rao,GANJA,266,kg,275576,14.9373,77.4476,FIR/2025/557/0075,AP100060,Patrolling,CI Siva Kadam
+SZ/2020/0052,2020-03-04,2020,3,East Godavari,NH-16 Visakhapatnam-Srikakulam,AP28WW1392,Tractor,Siva Rao,ID_LIQUOR,1577,liters,742767,17.0334,82.2581,FIR/2023/525/0271,,Nakabandi,CI Hari Kumar
+SZ/2024/0053,2024-07-05,2024,7,Bapatla,Vizianagaram-Parvathipuram Route,AP05ZB6815,Car,Mahesh Kadam,NDPL,610,liters,1046760,15.6763,80.7058,,AP100045,Patrolling,CI Kiran Babu
+SZ/2025/0054,2025-09-17,2025,9,Vizianagaram,Srisailam-Kurnool Route,AP09HE5576,Truck,Balaji Chandra,GANJA,1225,kg,1482250,18.1624,83.4999,FIR/2021/733/0288,AP100049,Nakabandi,CI Srikanth Swamy
+SZ/2024/0055,2024-04-22,2024,4,Chittoor,Chittoor-Tirupati Corridor,AP09MP6150,Truck,Hari Chandra,NDPL,303,liters,163317,12.9424,79.3673,FIR/2022/617/0140,AP100021,Patrolling,CI Srikanth Sharma
+SZ/2021/0056,2021-03-10,2021,3,Parvathipuram Manyam,Nellore-Tirupati Highway,AP28AX9844,Van,Shankar Raju,SPURIOUS,298,liters,63474,18.5407,83.4573,FIR/2023/972/0421,AP100019,Tip-off,CI Satish Yadav
+SZ/2024/0057,2024-12-27,2024,12,Kurnool,NH-16 Visakhapatnam-Srikakulam,TS09XM2423,Auto Rickshaw,Prasad Varma,GANJA,614,kg,567336,16.0789,78.1671,,,Patrolling,CI Kiran Rao
+SZ/2023/0058,2023-09-01,2023,9,Srikakulam,NH-16 Visakhapatnam-Srikakulam,AP37XA2645,Tractor,Shankar Nair,ID_LIQUOR,938,liters,797300,18.3733,83.9055,FIR/2024/596/0285,,Checkpost,CI Srinivas Reddy
+SZ/2022/0059,2022-10-04,2022,10,Srikakulam,Srisailam-Kurnool Route,AP28ME9138,Motorcycle,Ramesh Raju,ID_LIQUOR,1941,liters,2911500,18.127,83.7152,,,Patrolling,CI Ravi Yadav
+SZ/2020/0060,2020-10-02,2020,10,Kurnool,NH-44 Anantapuramu,AP09RF6713,Car,Anil Babu,SPURIOUS,1464,liters,2923608,15.635,77.9882,FIR/2020/730/0118,,Nakabandi,CI Dinesh Murthy
+SZ/2024/0061,2024-01-02,2024,1,Anantapuramu,NH-44 Anantapuramu,AP09ZH7960,Truck,Siva Kadam,ID_LIQUOR,458,liters,390674,14.4493,77.8291,,AP100037,Patrolling,CI Raju Krishnamurthy
+SZ/2025/0062,2025-06-26,2025,6,Tirupati,East Godavari-Kakinada Road,AP39NH6203,Car,Gopal Kadam,SPURIOUS,69,liters,73830,13.5034,79.4237,FIR/2020/633/0027,AP100109,Patrolling,CI Murali Naidu
+SZ/2023/0063,2023-06-17,2023,6,YSR,NH-16 Visakhapatnam-Srikakulam,AP37CN1345,Car,Venkata Swamy,NDPL,1803,liters,1662366,14.2672,78.6479,,AP100072,Checkpost,CI Anil Raju
+SZ/2024/0064,2024-01-23,2024,1,Anantapuramu,Chittoor-Tirupati Corridor,AP22VX6431,Car,Narasimha Pillai,DPL,1726,liters,2935926,14.7033,77.8164,FIR/2020/659/0006,AP100001,Checkpost,CI Anil Murthy
+SZ/2025/0065,2025-06-09,2025,6,Vizianagaram,Chittoor-Tirupati Corridor,AP39GC7190,Tractor,Gopal Kumar,ID_LIQUOR,59,liters,110625,17.9446,83.559,,AP100007,Checkpost,CI Venkata Nair
+SZ/2024/0066,2024-08-28,2024,8,Visakhapatnam,East Godavari-Kakinada Road,AP16WW6303,Car,Anil Reddy,GANJA,1119,kg,915342,17.7497,83.0096,FIR/2025/331/0103,AP100072,Nakabandi,CI Gopal Chandra
+SZ/2024/0067,2024-10-25,2024,10,Vizianagaram,Nellore-Tirupati Highway,AP16JZ7449,Motorcycle,Raju Pillai,DPL,1158,liters,1925754,17.9737,83.2663,FIR/2022/311/0114,AP100002,Nakabandi,CI Raju Goud
+SZ/2025/0068,2025-01-05,2025,1,Chittoor,NH-16 Visakhapatnam-Srikakulam,AP05NE9025,Van,Balaji Rao,SPURIOUS,1326,liters,648414,13.1036,78.8866,FIR/2022/022/0429,AP100107,Patrolling,CI Suresh Krishnamurthy
+SZ/2022/0069,2022-10-29,2022,10,YSR,East Godavari-Kakinada Road,AP39GE9007,Van,Dinesh Swamy,GANJA,1718,kg,2637130,14.2577,78.7171,FIR/2022/276/0236,,Checkpost,CI Krishna Yadav
+SZ/2020/0070,2020-11-13,2020,11,Chittoor,Chittoor-Tirupati Corridor,TS09XC7949,Car,Siva Nair,GANJA,341,kg,408177,13.2292,78.8732,FIR/2020/159/0447,AP100038,Checkpost,CI Srikanth Varma
+SZ/2024/0071,2024-11-18,2024,11,Dr. B.R. Ambedkar Konaseema,Vizianagaram-Parvathipuram Route,AP28DN4349,Van,Ashok Prasad,GANJA,1812,kg,2288556,16.906,81.7635,,AP100020,Tip-off,CI Kiran Kumar
+SZ/2021/0072,2021-11-03,2021,11,Anantapuramu,Srisailam-Kurnool Route,AP05ZA4074,Auto Rickshaw,Ashok Varma,GANJA,30,kg,39030,14.5725,77.4081,FIR/2024/590/0048,AP100044,Patrolling,CI Venkata Prasad
+SZ/2022/0073,2022-07-14,2022,7,Chittoor,East Godavari-Kakinada Road,AP22JU5173,Van,Vijay Raju,NDPL,404,liters,144632,13.0819,79.2928,,AP100021,Tip-off,CI Siva Sharma
+SZ/2021/0074,2021-02-23,2021,2,Srikakulam,NH-44 Anantapuramu,TS09EA4798,Auto Rickshaw,Venkata Kumar,ID_LIQUOR,1330,liters,655690,18.4545,83.7959,FIR/2020/159/0447,AP100006,Checkpost,CI Ramesh Nair
+SZ/2024/0075,2024-12-05,2024,12,YSR,Nellore-Tirupati Highway,AP09JJ8773,Motorcycle,Srikanth Nair,ID_LIQUOR,629,liters,534021,14.4675,78.5946,FIR/2023/812/0452,AP100020,Patrolling,CI Srinivas Sharma
+SZ/2021/0076,2021-08-08,2021,8,Alluri Sitharama Raju,NH-16 Visakhapatnam-Srikakulam,AP09RE6991,Car,Raju Prasad,SPURIOUS,1013,liters,1712983,18.0171,82.4003,FIR/2020/583/0315,AP100018,Nakabandi,CI Hari Babu
+SZ/2020/0077,2020-02-13,2020,2,West Godavari,NH-16 Visakhapatnam-Srikakulam,AP37YM1212,Van,Prasad Naidu,ID_LIQUOR,409,liters,623725,16.6208,81.2204,FIR/2020/789/0245,AP100093,Tip-off,CI Prasad Naidu
+SZ/2020/0078,2020-05-04,2020,5,Alluri Sitharama Raju,Srisailam-Kurnool Route,AP05AA3509,Tractor,Kiran Babu,DPL,1254,liters,2486682,17.9793,82.5442,,AP100164,Checkpost,CI Suresh Kadam
+SZ/2020/0079,2020-09-12,2020,9,Chittoor,Vijayawada-Guntur Highway,AP37WW6185,Tractor,Siva Prasad,GANJA,578,kg,726546,13.5072,78.9168,FIR/2024/987/0340,AP100165,Checkpost,CI Venkata Raju
+SZ/2025/0080,2025-08-16,2025,8,Srikakulam,Chittoor-Tirupati Corridor,AP09DU1052,Motorcycle,Prasad Pillai,ID_LIQUOR,363,liters,333234,18.2609,83.7631,FIR/2020/297/0238,AP100093,Checkpost,CI Satish Kadam
+SZ/2020/0081,2020-12-27,2020,12,Srikakulam,Vijayawada-Guntur Highway,AP28VF7136,Car,Venkata Goud,NDPL,1504,liters,1248320,18.0468,83.7883,,AP100198,Patrolling,CI Kiran Kumar
+SZ/2023/0082,2023-06-25,2023,6,Vizianagaram,East Godavari-Kakinada Road,AP16WG4264,Auto Rickshaw,Srikanth Sharma,GANJA,374,kg,608872,17.974,83.4346,FIR/2026/784/0047,AP100053,Tip-off,CI Hari Nair
+SZ/2025/0083,2025-01-15,2025,1,Alluri Sitharama Raju,East Godavari-Kakinada Road,AP28NE8108,Motorcycle,Srinivas Chandra,SPURIOUS,359,liters,224016,17.622,82.7508,FIR/2023/076/0257,AP100117,Tip-off,CI Venkata Nair
+SZ/2022/0084,2022-05-13,2022,5,Guntur,Kurnool-Nandyal Road,TS09DP7099,Van,Gopal Naidu,ID_LIQUOR,74,liters,63640,16.5599,80.4467,,AP100182,Checkpost,CI Siva Yadav
+SZ/2025/0085,2025-05-01,2025,5,Chittoor,Kurnool-Nandyal Road,TS09NU8192,Van,Rajesh Yadav,SPURIOUS,215,liters,364640,13.0295,79.0151,FIR/2024/302/0427,AP100107,Tip-off,CI Kishore Swamy
+SZ/2025/0086,2025-05-30,2025,5,NTR,Nellore-Tirupati Highway,AP05KU7565,Van,Ravi Babu,ID_LIQUOR,1998,liters,2493504,16.7767,80.4711,FIR/2022/563/0153,,Patrolling,CI Satish Kumar
+SZ/2021/0087,2021-06-16,2021,6,Tirupati,Kurnool-Nandyal Road,AP37LD1013,Tractor,Ramesh Raju,GANJA,120,kg,66240,13.911,79.3048,FIR/2022/198/0041,AP100176,Patrolling,CI Mahesh Rao
+SZ/2022/0088,2022-09-29,2022,9,Srikakulam,Vizianagaram-Parvathipuram Route,AP05LS4481,Car,Mohan Murthy,SPURIOUS,1598,liters,3039396,18.2195,83.8842,FIR/2020/780/0124,,Checkpost,CI Gopal Kumar
+SZ/2023/0089,2023-07-27,2023,7,Kakinada,East Godavari-Kakinada Road,AP09NH1440,Auto Rickshaw,Kishore Babu,NDPL,1593,liters,2822796,16.8854,82.1174,FIR/2021/745/0185,AP100158,Checkpost,CI Kishore Murthy
+SZ/2020/0090,2020-11-12,2020,11,Tirupati,NH-16 Visakhapatnam-Srikakulam,AP37JE3469,Motorcycle,Srikanth Murthy,NDPL,394,liters,623308,13.3553,79.3004,,AP100040,Patrolling,CI Siva Murthy
+SZ/2025/0091,2025-10-20,2025,10,Alluri Sitharama Raju,East Godavari-Kakinada Road,AP39DC9306,Car,Mohan Kadam,ID_LIQUOR,179,liters,39917,17.8078,82.6896,FIR/2025/017/0343,AP100131,Checkpost,CI Srikanth Yadav
+SZ/2022/0092,2022-11-25,2022,11,Eluru,Vizianagaram-Parvathipuram Route,TS09TW6977,Truck,Shankar Babu,NDPL,1662,liters,1775016,16.8946,81.0652,FIR/2023/261/0196,,Checkpost,CI Ramesh Reddy
+SZ/2023/0093,2023-10-12,2023,10,Parvathipuram Manyam,Srisailam-Kurnool Route,AP09BG2991,Car,Rajesh Prasad,GANJA,538,kg,162476,18.6017,83.6137,,,Tip-off,CI Mahesh Swamy
+SZ/2023/0094,2023-04-28,2023,4,Kakinada,Vijayawada-Guntur Highway,TS09HR2829,Motorcycle,Kiran Naidu,NDPL,557,liters,717416,16.7963,82.1616,,AP100007,Checkpost,CI Ramesh Kumar
+SZ/2025/0095,2025-07-14,2025,7,YSR,Nellore-Tirupati Highway,TS09AH1627,Auto Rickshaw,Kishore Varma,ID_LIQUOR,2000,liters,1964000,14.4421,78.8945,FIR/2025/352/0371,AP100063,Tip-off,CI Mahesh Murthy
+SZ/2020/0096,2020-04-01,2020,4,East Godavari,East Godavari-Kakinada Road,AP05VP5967,Van,Anil Pillai,GANJA,1487,kg,2898163,17.0924,82.2298,,,Checkpost,CI Hari Krishnamurthy
+SZ/2022/0097,2022-05-31,2022,5,Eluru,Nellore-Tirupati Highway,AP39PX5668,Motorcycle,Ravi Yadav,ID_LIQUOR,1539,liters,960336,16.8264,80.9064,FIR/2020/433/0212,,Tip-off,CI Prasad Kadam
+SZ/2023/0098,2023-07-27,2023,7,Srikakulam,NH-44 Anantapuramu,TS09PR6386,Van,Gopal Krishnamurthy,NDPL,1462,liters,1962004,18.1897,83.636,FIR/2021/404/0174,AP100158,Nakabandi,CI Ramesh Kadam
+SZ/2025/0099,2025-08-05,2025,8,West Godavari,NH-16 Visakhapatnam-Srikakulam,TS09NH4400,Tractor,Anil Prasad,SPURIOUS,1388,liters,1140936,16.8514,81.276,FIR/2020/913/0161,AP100044,Checkpost,CI Ramesh Babu
+SZ/2023/0100,2023-12-11,2023,12,Anantapuramu,Nellore-Tirupati Highway,TS09ZJ9807,Auto Rickshaw,Gopal Varma,ID_LIQUOR,1576,liters,627248,14.3959,77.8846,FIR/2026/861/0108,,Tip-off,CI Siva Babu
+SZ/2024/0101,2024-06-30,2024,6,Anantapuramu,Vizianagaram-Parvathipuram Route,AP37RS6206,Van,Vijay Pillai,ID_LIQUOR,455,liters,456365,14.6328,77.6601,FIR/2020/392/0206,AP100044,Tip-off,CI Naresh Kadam
+SZ/2021/0102,2021-10-04,2021,10,Parvathipuram Manyam,Srisailam-Kurnool Route,AP28SC7850,Car,Mahesh Raju,NDPL,600,liters,901800,18.4851,83.6239,FIR/2022/311/0114,AP100058,Checkpost,CI Kishore Yadav
+SZ/2020/0103,2020-04-03,2020,4,Chittoor,Vizianagaram-Parvathipuram Route,AP39UX7378,Van,Anil Raju,NDPL,1175,liters,2280675,13.2925,79.2109,,AP100107,Patrolling,CI Siva Krishnamurthy
+SZ/2022/0104,2022-03-29,2022,3,Chittoor,Srisailam-Kurnool Route,AP16SL4963,Auto Rickshaw,Rajesh Nair,ID_LIQUOR,1841,liters,2785433,12.9357,79.1469,FIR/2024/479/0309,,Patrolling,CI Balaji Kadam
+SZ/2020/0105,2020-10-13,2020,10,Visakhapatnam,Srisailam-Kurnool Route,AP09BK5260,Tractor,Vijay Varma,NDPL,1396,liters,2324340,17.6306,83.2304,,AP100050,Checkpost,CI Rajesh Krishnamurthy
+SZ/2020/0106,2020-09-01,2020,9,Sri Potti Sri Ramulu Nellore,East Godavari-Kakinada Road,TS09KC3391,Motorcycle,Raju Varma,ID_LIQUOR,1694,liters,2842532,14.5777,79.7104,FIR/2025/404/0211,,Patrolling,CI Balaji Krishnamurthy
+SZ/2022/0107,2022-05-10,2022,5,Prakasam,Srisailam-Kurnool Route,AP16UH8285,Motorcycle,Shankar Kadam,ID_LIQUOR,1430,liters,2333760,15.0844,79.7595,FIR/2022/617/0140,AP100126,Patrolling,CI Ramesh Nair
+SZ/2023/0108,2023-03-27,2023,3,Vizianagaram,Kurnool-Nandyal Road,AP22LL5831,Auto Rickshaw,Kiran Kumar,GANJA,1164,kg,582000,18.0242,83.2703,,,Tip-off,CI Srinivas Goud
+SZ/2020/0109,2020-04-24,2020,4,Alluri Sitharama Raju,Nellore-Tirupati Highway,AP09LX6639,Tractor,Ramesh Nair,SPURIOUS,313,liters,263859,17.9505,82.4057,FIR/2022/672/0193,,Nakabandi,CI Srinivas Babu
+SZ/2025/0110,2025-11-21,2025,11,Kurnool,Vizianagaram-Parvathipuram Route,AP16HF5559,Van,Raju Varma,ID_LIQUOR,787,liters,1204897,15.5366,78.3055,FIR/2026/702/0255,AP100063,Checkpost,CI Naresh Nair
+SZ/2022/0111,2022-07-24,2022,7,Eluru,Vizianagaram-Parvathipuram Route,AP05GZ9810,Truck,Shankar Naidu,ID_LIQUOR,77,liters,85778,16.6522,80.8543,,AP100025,Patrolling,CI Ashok Goud
+SZ/2022/0112,2022-07-24,2022,7,NTR,NH-44 Anantapuramu,AP05UT2043,Auto Rickshaw,Anil Chandra,ID_LIQUOR,92,liters,29808,16.8069,80.49,FIR/2020/780/0124,AP100053,Nakabandi,CI Rajesh Varma
+SZ/2026/0113,2026-01-08,2026,1,Parvathipuram Manyam,NH-16 Visakhapatnam-Srikakulam,TS09BE9886,Van,Narasimha Krishnamurthy,NDPL,1627,liters,1324378,18.8634,83.2439,,AP100177,Checkpost,CI Kiran Kadam
+SZ/2022/0114,2022-03-08,2022,3,Anantapuramu,East Godavari-Kakinada Road,AP22ME9311,Car,Anil Chandra,SPURIOUS,1557,liters,2368197,14.6557,77.3009,FIR/2025/135/0444,AP100031,Tip-off,CI Mohan Pillai
+SZ/2025/0115,2025-08-22,2025,8,Sri Potti Sri Ramulu Nellore,Vizianagaram-Parvathipuram Route,TS09ME8078,Tractor,Srikanth Varma,ID_LIQUOR,1559,liters,3063435,14.71,79.979,FIR/2022/772/0326,,Patrolling,CI Narasimha Varma
+SZ/2022/0116,2022-08-07,2022,8,West Godavari,NH-44 Anantapuramu,AP16PD3562,Auto Rickshaw,Raju Murthy,ID_LIQUOR,665,liters,1202985,17.0773,81.3173,FIR/2022/497/0080,AP100014,Tip-off,CI Anil Krishnamurthy
+SZ/2024/0117,2024-09-03,2024,9,Kakinada,NH-44 Anantapuramu,AP37DH6798,Tractor,Murali Kadam,ID_LIQUOR,1920,liters,1593600,16.8468,82.5081,FIR/2024/201/0201,,Checkpost,CI Raju Murthy
+SZ/2020/0118,2020-08-14,2020,8,Nandyal,NH-44 Anantapuramu,AP39VE5193,Motorcycle,Naresh Prasad,ID_LIQUOR,1659,liters,411432,15.2626,78.4574,FIR/2021/772/0404,AP100052,Patrolling,CI Shankar Raju
+SZ/2025/0119,2025-08-22,2025,8,YSR,Srisailam-Kurnool Route,TS09YY7390,Tractor,Ashok Krishnamurthy,ID_LIQUOR,162,liters,115182,14.3132,78.7195,FIR/2021/539/0310,AP100004,Checkpost,CI Suresh Swamy
+SZ/2023/0120,2023-02-04,2023,2,Anantapuramu,NH-16 Visakhapatnam-Srikakulam,AP37ZT3486,Auto Rickshaw,Satish Chandra,ID_LIQUOR,592,liters,814000,14.4485,77.3812,FIR/2020/764/0045,AP100030,Tip-off,CI Vijay Nair
+SZ/2023/0121,2023-04-08,2023,4,NTR,Vizianagaram-Parvathipuram Route,AP37XL4519,Auto Rickshaw,Murali Kadam,NDPL,1586,liters,1056276,16.2601,80.802,FIR/2023/417/0170,AP100097,Tip-off,CI Prasad Reddy
+SZ/2021/0122,2021-07-28,2021,7,Srikakulam,Nellore-Tirupati Highway,AP39XM1265,Van,Mahesh Naidu,ID_LIQUOR,821,liters,1011472,18.4785,84.0767,,AP100050,Nakabandi,CI Srikanth Swamy
+SZ/2020/0123,2020-10-01,2020,10,Palnadu,Nellore-Tirupati Highway,AP05PL4127,Truck,Raju Yadav,SPURIOUS,1153,liters,2160722,16.4184,79.6691,FIR/2021/611/0231,,Patrolling,CI Srinivas Swamy
+SZ/2020/0124,2020-10-26,2020,10,East Godavari,East Godavari-Kakinada Road,AP39KG7388,Truck,Ravi Goud,SPURIOUS,939,liters,807540,17.0173,82.1156,FIR/2020/389/0132,,Tip-off,CI Vijay Kadam
+SZ/2022/0125,2022-03-31,2022,3,Kakinada,Kurnool-Nandyal Road,AP16UE3975,Truck,Ravi Pillai,SPURIOUS,736,liters,1053952,17.225,82.3764,,AP100011,Tip-off,CI Venkata Swamy
+SZ/2023/0126,2023-07-15,2023,7,Parvathipuram Manyam,NH-44 Anantapuramu,AP16YE6821,Truck,Ramesh Kadam,SPURIOUS,423,liters,191196,18.6649,83.3806,,AP100042,Patrolling,CI Gopal Naidu
+SZ/2025/0127,2025-01-04,2025,1,YSR,NH-16 Visakhapatnam-Srikakulam,AP28MP9462,Truck,Siva Raju,NDPL,1588,liters,708248,14.3956,79.0129,,,Tip-off,CI Kiran Swamy
+SZ/2024/0128,2024-08-27,2024,8,West Godavari,Nellore-Tirupati Highway,AP05YA7226,Car,Gopal Varma,DPL,1647,liters,1525122,16.9215,81.321,FIR/2022/903/0158,,Nakabandi,CI Venu Chandra
+SZ/2022/0129,2022-07-28,2022,7,Dr. B.R. Ambedkar Konaseema,Vijayawada-Guntur Highway,AP22TX1743,Auto Rickshaw,Venu Goud,NDPL,1328,liters,747664,16.9861,81.9756,,AP100014,Patrolling,CI Ashok Krishnamurthy
+SZ/2020/0130,2020-06-08,2020,6,Vizianagaram,East Godavari-Kakinada Road,AP28KE9496,Auto Rickshaw,Kiran Babu,GANJA,1784,kg,1689448,18.2505,83.2715,,AP100014,Checkpost,CI Dinesh Raju
+SZ/2023/0131,2023-06-07,2023,6,YSR,Vijayawada-Guntur Highway,AP37AL3364,Car,Suresh Pillai,ID_LIQUOR,1733,liters,1684476,14.3264,78.7168,,,Patrolling,CI Siva Varma
+SZ/2020/0132,2020-03-02,2020,3,Chittoor,Srisailam-Kurnool Route,TS09ZW9793,Car,Ramesh Reddy,NDPL,869,liters,727353,13.5101,78.8677,FIR/2022/643/0460,,Patrolling,CI Murali Pillai
+SZ/2024/0133,2024-02-06,2024,2,Nandyal,Chittoor-Tirupati Corridor,AP28FC3336,Auto Rickshaw,Mohan Rao,SPURIOUS,207,liters,356454,15.4653,78.6325,FIR/2020/392/0206,AP100058,Checkpost,CI Balaji Goud
+SZ/2022/0134,2022-10-23,2022,10,East Godavari,Nellore-Tirupati Highway,AP22UD7914,Motorcycle,Mohan Kumar,SPURIOUS,683,liters,946638,17.127,81.9773,,,Nakabandi,CI Srinivas Naidu
+SZ/2022/0135,2022-03-21,2022,3,Dr. B.R. Ambedkar Konaseema,Kurnool-Nandyal Road,AP09HP8927,Motorcycle,Narasimha Murthy,NDPL,1309,liters,1472625,16.5205,81.9269,,AP100025,Nakabandi,CI Krishna Sharma
+SZ/2025/0136,2025-10-08,2025,10,Parvathipuram Manyam,Srisailam-Kurnool Route,TS09SS6609,Van,Prasad Rao,ID_LIQUOR,1837,liters,3308437,18.5949,83.3306,FIR/2023/943/0328,AP100051,Patrolling,CI Krishna Goud
+SZ/2025/0137,2025-02-16,2025,2,Alluri Sitharama Raju,NH-44 Anantapuramu,TS09LZ2359,Van,Siva Murthy,NDPL,1469,liters,2760251,17.7774,82.774,,,Patrolling,CI Ramesh Goud
+SZ/2020/0138,2020-03-09,2020,3,West Godavari,Nellore-Tirupati Highway,AP39VJ4775,Tractor,Anil Babu,GANJA,1086,kg,1049076,16.978,81.1253,FIR/2020/371/0348,AP100061,Patrolling,CI Naresh Kumar
+SZ/2026/0139,2026-01-24,2026,1,Parvathipuram Manyam,East Godavari-Kakinada Road,AP22JN7901,Car,Rajesh Swamy,SPURIOUS,1767,liters,844626,18.6044,83.1553,,AP100006,Tip-off,CI Ashok Pillai
+SZ/2023/0140,2023-06-30,2023,6,West Godavari,East Godavari-Kakinada Road,AP28DV4972,Car,Shankar Babu,GANJA,1226,kg,1867198,17.193,81.0697,FIR/2026/646/0302,AP100164,Tip-off,CI Venkata Goud
+SZ/2023/0141,2023-02-05,2023,2,Srikakulam,Kurnool-Nandyal Road,AP16LS6365,Truck,Srinivas Varma,ID_LIQUOR,1496,liters,1893936,18.4387,84.1644,FIR/2025/823/0052,,Nakabandi,CI Balaji Kadam
+SZ/2023/0142,2023-05-08,2023,5,Alluri Sitharama Raju,Vizianagaram-Parvathipuram Route,AP22YA5185,Truck,Srinivas Kadam,ID_LIQUOR,1259,liters,1349648,17.8726,82.2922,,,Nakabandi,CI Raju Chandra
+SZ/2022/0143,2022-07-09,2022,7,Kurnool,Vizianagaram-Parvathipuram Route,AP16WS8085,Car,Suresh Varma,NDPL,1508,liters,2972268,15.8901,78.0967,,,Tip-off,CI Prasad Nair
+SZ/2023/0144,2023-09-08,2023,9,YSR,Srisailam-Kurnool Route,AP16PF8106,Tractor,Prasad Varma,GANJA,740,kg,1331260,14.2172,78.5849,,AP100057,Nakabandi,CI Kishore Nair
+SZ/2024/0145,2024-04-16,2024,4,Vizianagaram,NH-16 Visakhapatnam-Srikakulam,AP05ZF7911,Car,Ashok Naidu,NDPL,1726,liters,1572386,18.2828,83.668,,AP100043,Checkpost,CI Gopal Yadav
+SZ/2020/0146,2020-04-15,2020,4,Krishna,East Godavari-Kakinada Road,AP39TW5153,Motorcycle,Naresh Prasad,NDPL,1301,liters,1198221,16.8776,80.4793,,AP100042,Checkpost,CI Murali Kadam
+SZ/2022/0147,2022-12-13,2022,12,Kakinada,Vizianagaram-Parvathipuram Route,AP09UU3818,Car,Venu Rao,NDPL,1153,liters,1018099,17.1516,82.2759,FIR/2024/838/0275,,Patrolling,CI Murali Chandra
+SZ/2021/0148,2021-02-18,2021,2,Parvathipuram Manyam,Kurnool-Nandyal Road,AP09EW8953,Motorcycle,Murali Kadam,NDPL,841,liters,790540,18.6709,83.4243,,,Tip-off,CI Ravi Varma
+SZ/2022/0149,2022-02-16,2022,2,Anantapuramu,Nellore-Tirupati Highway,AP28KS4254,Truck,Venkata Murthy,DPL,1444,liters,2808580,14.7673,77.4783,FIR/2025/618/0366,AP100032,Nakabandi,CI Ramesh Murthy
+SZ/2021/0150,2021-02-28,2021,2,Alluri Sitharama Raju,NH-16 Visakhapatnam-Srikakulam,AP37ZL1668,Auto Rickshaw,Vijay Kumar,GANJA,1804,kg,2826868,18.1325,82.4263,,AP100021,Patrolling,CI Balaji Goud
+SZ/2024/0151,2024-12-08,2024,12,Tirupati,Srisailam-Kurnool Route,TS09KN4149,Car,Siva Nair,NDPL,35,liters,48615,13.5069,79.698,FIR/2024/765/0294,,Nakabandi,CI Kiran Sharma
+SZ/2024/0152,2024-01-30,2024,1,Anakapalli,Chittoor-Tirupati Corridor,AP37NB3203,Motorcycle,Venu Goud,ID_LIQUOR,768,liters,1404672,17.6097,83.2602,FIR/2022/852/0065,AP100138,Nakabandi,CI Vijay Swamy
+SZ/2021/0153,2021-03-05,2021,3,Anakapalli,Nellore-Tirupati Highway,AP16LP1871,Car,Kishore Kadam,SPURIOUS,1484,liters,1807512,17.6,83.1262,,AP100015,Checkpost,CI Vijay Kadam
+SZ/2020/0154,2020-08-23,2020,8,Parvathipuram Manyam,NH-16 Visakhapatnam-Srikakulam,AP22PY1451,Tractor,Kishore Krishnamurthy,ID_LIQUOR,1456,liters,1575392,18.5718,83.5352,,,Nakabandi,CI Narasimha Kadam
+SZ/2023/0155,2023-06-23,2023,6,Anantapuramu,Nellore-Tirupati Highway,AP09DN6152,Truck,Kishore Naidu,SPURIOUS,686,liters,1137388,14.5214,77.7796,,AP100133,Checkpost,CI Kishore Rao
+SZ/2025/0156,2025-12-09,2025,12,YSR,Kurnool-Nandyal Road,AP28AY2957,Motorcycle,Venkata Varma,NDPL,408,liters,418608,14.3166,78.8851,,,Nakabandi,CI Shankar Yadav
+SZ/2024/0157,2024-04-10,2024,4,Bapatla,Kurnool-Nandyal Road,AP09XM4023,Motorcycle,Gopal Raju,NDPL,713,liters,473432,15.7147,80.354,FIR/2022/865/0331,AP100031,Nakabandi,CI Raju Varma
+SZ/2025/0158,2025-11-15,2025,11,Guntur,Vizianagaram-Parvathipuram Route,AP05DZ9669,Truck,Ravi Swamy,GANJA,134,kg,132258,16.5959,80.172,FIR/2023/399/0409,,Tip-off,CI Venu Rao
+SZ/2021/0159,2021-12-07,2021,12,East Godavari,NH-16 Visakhapatnam-Srikakulam,AP28PP8220,Tractor,Venu Babu,SPURIOUS,382,liters,473298,17.0218,82.2855,FIR/2022/876/0419,AP100058,Checkpost,CI Vijay Varma
+SZ/2023/0160,2023-06-30,2023,6,Parvathipuram Manyam,NH-16 Visakhapatnam-Srikakulam,TS09ED6527,Car,Mohan Pillai,NDPL,1408,liters,2679424,18.5914,83.4371,FIR/2024/031/0229,,Checkpost,CI Murali Goud
+SZ/2024/0161,2024-02-06,2024,2,Srikakulam,Vizianagaram-Parvathipuram Route,AP39YY2618,Van,Venkata Swamy,DPL,1015,liters,1298185,18.1079,83.8404,,,Nakabandi,CI Raju Pillai
+SZ/2022/0162,2022-04-03,2022,4,Prakasam,East Godavari-Kakinada Road,AP09LB1390,Car,Krishna Swamy,NDPL,1573,liters,2121977,15.1588,79.7865,FIR/2024/650/0199,AP100139,Tip-off,CI Raju Naidu
+SZ/2025/0163,2025-11-30,2025,11,Alluri Sitharama Raju,Nellore-Tirupati Highway,AP28RU9753,Truck,Suresh Chandra,NDPL,192,liters,189696,17.7843,82.6025,FIR/2024/838/0275,AP100159,Nakabandi,CI Kiran Nair
+SZ/2025/0164,2025-11-16,2025,11,Alluri Sitharama Raju,NH-16 Visakhapatnam-Srikakulam,TS09YX6247,Truck,Ashok Raju,ID_LIQUOR,1404,liters,1704456,18.0195,82.7964,FIR/2025/403/0327,AP100003,Nakabandi,CI Narasimha Varma
+SZ/2023/0165,2023-04-04,2023,4,Visakhapatnam,Kurnool-Nandyal Road,AP09WJ7585,Truck,Ramesh Kumar,NDPL,1676,liters,2389976,17.9359,83.117,FIR/2023/547/0342,AP100040,Tip-off,CI Narasimha Sharma
+SZ/2024/0166,2024-08-03,2024,8,NTR,Chittoor-Tirupati Corridor,TS09FA7479,Truck,Ashok Kadam,ID_LIQUOR,857,liters,396791,16.4456,80.8361,,AP100063,Checkpost,CI Krishna Babu
+SZ/2025/0167,2025-06-24,2025,6,Vizianagaram,East Godavari-Kakinada Road,AP22NG5284,Truck,Raju Varma,ID_LIQUOR,352,liters,354816,18.3727,83.2495,,,Checkpost,CI Vijay Krishnamurthy
+SZ/2022/0168,2022-04-02,2022,4,Srikakulam,Vijayawada-Guntur Highway,AP09EU2104,Auto Rickshaw,Mahesh Prasad,DPL,970,liters,1064090,18.2822,83.6646,,AP100130,Checkpost,CI Mohan Nair
+SZ/2022/0169,2022-02-13,2022,2,Kakinada,Vizianagaram-Parvathipuram Route,AP22YJ4287,Tractor,Suresh Murthy,GANJA,99,kg,96822,17.0304,82.5167,FIR/2022/760/0149,AP100022,Patrolling,CI Srinivas Raju
+SZ/2023/0170,2023-10-07,2023,10,Tirupati,Nellore-Tirupati Highway,AP22ND6202,Truck,Krishna Rao,ID_LIQUOR,1794,liters,1863966,13.5931,79.6253,FIR/2020/041/0008,AP100015,Tip-off,CI Hari Naidu
+SZ/2021/0171,2021-08-10,2021,8,Parvathipuram Manyam,East Godavari-Kakinada Road,AP05WU1576,Van,Vijay Rao,SPURIOUS,22,liters,5280,18.7118,83.4636,,,Nakabandi,CI Srikanth Murthy
+SZ/2025/0172,2025-01-15,2025,1,Parvathipuram Manyam,Srisailam-Kurnool Route,TS09YD9789,Motorcycle,Balaji Kumar,NDPL,1014,liters,798018,18.8507,83.3331,,AP100036,Tip-off,CI Siva Prasad
+SZ/2020/0173,2020-03-26,2020,3,YSR,Nellore-Tirupati Highway,AP16ZC6782,Auto Rickshaw,Gopal Yadav,ID_LIQUOR,97,liters,102335,14.4433,78.9506,FIR/2021/611/0231,AP100036,Nakabandi,CI Hari Swamy
+SZ/2023/0174,2023-08-28,2023,8,Tirupati,Chittoor-Tirupati Corridor,AP16YT6954,Car,Vijay Yadav,NDPL,1095,liters,1058865,13.4523,79.2494,,AP100012,Nakabandi,CI Krishna Pillai
+SZ/2025/0175,2025-01-26,2025,1,Sri Potti Sri Ramulu Nellore,Chittoor-Tirupati Corridor,AP16HX7296,Van,Mahesh Babu,GANJA,1596,kg,1766772,14.6647,79.9338,FIR/2021/272/0105,AP100078,Patrolling,CI Prasad Kumar
+SZ/2024/0176,2024-07-04,2024,7,Anantapuramu,Kurnool-Nandyal Road,TS09HY9693,Tractor,Srinivas Naidu,GANJA,318,kg,503712,14.6287,77.5817,FIR/2024/705/0033,AP100000,Checkpost,CI Murali Rao
+SZ/2023/0177,2023-07-07,2023,7,Parvathipuram Manyam,NH-16 Visakhapatnam-Srikakulam,AP37RH8317,Car,Murali Babu,ID_LIQUOR,1532,liters,1214876,18.5735,83.2538,FIR/2020/469/0410,AP100198,Patrolling,CI Siva Yadav
+SZ/2021/0178,2021-04-30,2021,4,Anantapuramu,NH-44 Anantapuramu,AP16ZS3402,Car,Krishna Naidu,SPURIOUS,334,liters,159318,14.7189,77.6778,,AP100045,Patrolling,CI Raju Reddy
+SZ/2024/0179,2024-01-24,2024,1,Parvathipuram Manyam,Srisailam-Kurnool Route,AP37XZ7061,Truck,Siva Kumar,SPURIOUS,382,liters,564596,18.7515,83.1379,FIR/2024/201/0201,,Checkpost,CI Shankar Raju
+SZ/2023/0180,2023-08-06,2023,8,Sri Potti Sri Ramulu Nellore,Srisailam-Kurnool Route,AP39RP3769,Motorcycle,Venu Sharma,GANJA,1620,kg,960660,14.1924,80.0482,FIR/2024/022/0266,,Checkpost,CI Dinesh Swamy
+SZ/2021/0181,2021-11-14,2021,11,Vizianagaram,Vizianagaram-Parvathipuram Route,AP39GZ8505,Tractor,Venkata Swamy,NDPL,637,liters,846573,17.9645,83.6933,FIR/2022/500/0446,,Checkpost,CI Kiran Reddy
+SZ/2023/0182,2023-05-24,2023,5,Chittoor,NH-44 Anantapuramu,AP09HV7955,Car,Ashok Swamy,DPL,788,liters,371148,13.1502,79.2175,,,Patrolling,CI Dinesh Chandra
+SZ/2022/0183,2022-12-28,2022,12,Vizianagaram,Vizianagaram-Parvathipuram Route,AP05AC2753,Auto Rickshaw,Venkata Babu,ID_LIQUOR,1385,liters,1335140,17.8575,83.4953,FIR/2020/824/0292,,Checkpost,CI Venu Rao
+SZ/2020/0184,2020-02-09,2020,2,Palnadu,Kurnool-Nandyal Road,TS09RH2733,Van,Krishna Naidu,GANJA,708,kg,1162536,16.4721,79.7205,FIR/2025/172/0381,,Patrolling,CI Venkata Rao
+SZ/2020/0185,2020-01-16,2020,1,YSR,Vizianagaram-Parvathipuram Route,AP16LE9115,Van,Ashok Babu,SPURIOUS,440,liters,510400,14.1973,78.5718,FIR/2024/841/0346,AP100177,Checkpost,CI Rajesh Babu
+SZ/2025/0186,2025-09-10,2025,9,Visakhapatnam,Chittoor-Tirupati Corridor,AP05TB4064,Motorcycle,Raju Goud,NDPL,414,liters,220248,17.5448,83.4454,FIR/2024/226/0428,AP100056,Nakabandi,CI Anil Chandra
+SZ/2022/0187,2022-06-12,2022,6,YSR,NH-44 Anantapuramu,AP22UB2028,Car,Hari Naidu,GANJA,1516,kg,2227004,14.3118,78.5284,,AP100082,Nakabandi,CI Ravi Rao
+SZ/2023/0188,2023-07-28,2023,7,Anantapuramu,NH-16 Visakhapatnam-Srikakulam,AP22TH6867,Tractor,Shankar Krishnamurthy,DPL,750,liters,718500,14.8007,77.6639,FIR/2024/682/0390,AP100051,Patrolling,CI Balaji Babu
+SZ/2020/0189,2020-06-23,2020,6,Bapatla,East Godavari-Kakinada Road,TS09WL3501,Auto Rickshaw,Kiran Murthy,ID_LIQUOR,1812,liters,1918908,15.8819,80.7214,,,Tip-off,CI Gopal Kumar
+SZ/2024/0190,2024-06-24,2024,6,Chittoor,Kurnool-Nandyal Road,AP16CJ3455,Motorcycle,Murali Raju,ID_LIQUOR,1684,liters,410896,13.3143,78.904,FIR/2021/310/0081,AP100174,Tip-off,CI Balaji Raju
+SZ/2025/0191,2025-06-15,2025,6,Tirupati,Vijayawada-Guntur Highway,AP37ZB6296,Tractor,Dinesh Chandra,ID_LIQUOR,901,liters,440589,13.8972,79.2151,FIR/2022/017/0253,,Nakabandi,CI Dinesh Reddy
+SZ/2023/0192,2023-06-15,2023,6,Tirupati,NH-16 Visakhapatnam-Srikakulam,AP28NH7117,Tractor,Venu Kumar,ID_LIQUOR,646,liters,617576,13.7392,79.3766,,AP100001,Nakabandi,CI Hari Yadav
+SZ/2022/0193,2022-10-05,2022,10,West Godavari,Srisailam-Kurnool Route,AP22NP6424,Tractor,Narasimha Kumar,ID_LIQUOR,488,liters,419192,17.1635,81.5757,,AP100022,Patrolling,CI Naresh Goud
+SZ/2025/0194,2025-06-24,2025,6,Anantapuramu,Kurnool-Nandyal Road,AP37BM5358,Truck,Rajesh Murthy,GANJA,651,kg,1166592,14.6885,77.3579,FIR/2025/590/0394,AP100012,Tip-off,CI Venu Naidu
+SZ/2025/0195,2025-04-24,2025,4,Guntur,Nellore-Tirupati Highway,AP28VZ8941,Motorcycle,Kishore Pillai,SPURIOUS,680,liters,414120,16.2204,80.5089,,AP100056,Checkpost,CI Srikanth Naidu
+SZ/2022/0196,2022-03-09,2022,3,Kurnool,Vijayawada-Guntur Highway,AP22GD1414,Truck,Srinivas Yadav,ID_LIQUOR,518,liters,186998,16.0025,77.9911,FIR/2020/724/0397,,Patrolling,CI Rajesh Murthy
+SZ/2021/0197,2021-10-04,2021,10,Anantapuramu,Chittoor-Tirupati Corridor,TS09GP6288,Truck,Krishna Naidu,GANJA,230,kg,454710,14.944,77.5742,FIR/2022/385/0244,AP100028,Nakabandi,CI Vijay Reddy
+SZ/2024/0198,2024-11-13,2024,11,Tirupati,NH-44 Anantapuramu,AP37PP9383,Truck,Kiran Kumar,ID_LIQUOR,678,liters,825126,13.6966,79.5755,FIR/2022/423/0034,AP100008,Patrolling,CI Ashok Goud
+SZ/2021/0199,2021-01-11,2021,1,Eluru,NH-16 Visakhapatnam-Srikakulam,TS09KB7821,Tractor,Shankar Murthy,DPL,702,liters,1138644,16.4618,81.0011,FIR/2023/972/0421,AP100020,Nakabandi,CI Siva Varma
+SZ/2022/0200,2022-12-04,2022,12,Krishna,Chittoor-Tirupati Corridor,TS09AF4811,Auto Rickshaw,Venu Kumar,NDPL,1409,liters,1726025,16.6446,80.4515,FIR/2022/752/0198,,Nakabandi,CI Ravi Nair
+SZ/2023/0201,2023-04-01,2023,4,Kurnool,Chittoor-Tirupati Corridor,AP39EP1117,Motorcycle,Ashok Rao,SPURIOUS,1437,liters,1998867,15.7771,77.7781,,AP100161,Patrolling,CI Gopal Raju
+SZ/2021/0202,2021-09-15,2021,9,Anantapuramu,Vizianagaram-Parvathipuram Route,AP09DE5198,Motorcycle,Narasimha Swamy,DPL,1534,liters,1124422,14.7556,77.46,FIR/2025/133/0333,AP100002,Nakabandi,CI Kishore Nair
+SZ/2024/0203,2024-07-19,2024,7,West Godavari,Chittoor-Tirupati Corridor,AP16UT5892,Tractor,Mohan Raju,NDPL,803,liters,1135442,17.1002,81.4799,,AP100004,Patrolling,CI Satish Sharma
+SZ/2022/0204,2022-06-07,2022,6,Kurnool,Chittoor-Tirupati Corridor,TS09YJ6363,Car,Gopal Babu,ID_LIQUOR,453,liters,546318,16.0259,78.2535,FIR/2022/615/0305,AP100078,Patrolling,CI Venkata Varma
+SZ/2020/0205,2020-01-02,2020,1,Alluri Sitharama Raju,Vijayawada-Guntur Highway,AP22LT3613,Truck,Suresh Prasad,SPURIOUS,1765,liters,1129600,17.6067,82.4145,,,Tip-off,CI Venkata Sharma
+SZ/2024/0206,2024-09-06,2024,9,Tirupati,NH-44 Anantapuramu,TS09YX4353,Truck,Srinivas Reddy,ID_LIQUOR,81,liters,95175,13.8679,79.3004,FIR/2022/666/0057,AP100022,Nakabandi,CI Venu Pillai
+SZ/2023/0207,2023-01-23,2023,1,Prakasam,Chittoor-Tirupati Corridor,AP05KJ1608,Car,Mahesh Kadam,GANJA,992,kg,1035648,15.078,79.6351,FIR/2020/659/0006,AP100003,Checkpost,CI Raju Sharma
+SZ/2023/0208,2023-02-27,2023,2,Palnadu,Chittoor-Tirupati Corridor,AP16SV1722,Van,Naresh Yadav,NDPL,557,liters,748608,15.9646,79.5132,,AP100022,Checkpost,CI Srikanth Prasad
+SZ/2020/0209,2020-12-28,2020,12,Tirupati,Vizianagaram-Parvathipuram Route,AP28HR7668,Auto Rickshaw,Satish Murthy,ID_LIQUOR,977,liters,939874,13.6556,79.3432,FIR/2020/099/0177,,Patrolling,CI Naresh Krishnamurthy
+SZ/2026/0210,2026-01-30,2026,1,YSR,Vizianagaram-Parvathipuram Route,AP37RL9834,Tractor,Siva Naidu,DPL,187,liters,168861,14.5286,79.0551,FIR/2022/411/0440,,Patrolling,CI Kishore Swamy
+SZ/2026/0211,2026-01-21,2026,1,Tirupati,Chittoor-Tirupati Corridor,AP09BK2833,Van,Vijay Naidu,GANJA,1753,kg,2215792,13.808,79.2029,FIR/2020/525/0002,AP100051,Patrolling,CI Kiran Goud
+SZ/2023/0212,2023-10-03,2023,10,Kurnool,East Godavari-Kakinada Road,AP09FJ7684,Tractor,Raju Varma,ID_LIQUOR,1723,liters,1140626,16.0062,78.0664,,AP100164,Patrolling,CI Ashok Reddy
+SZ/2025/0213,2025-08-28,2025,8,Anakapalli,Chittoor-Tirupati Corridor,AP09GE2582,Auto Rickshaw,Ravi Reddy,ID_LIQUOR,1885,liters,495755,17.4343,83.275,FIR/2021/819/0106,AP100134,Checkpost,CI Venkata Sharma
+SZ/2025/0214,2025-01-27,2025,1,Parvathipuram Manyam,NH-44 Anantapuramu,AP37JE8020,Van,Satish Krishnamurthy,ID_LIQUOR,742,liters,1113000,18.8801,83.1323,,AP100046,Checkpost,CI Dinesh Swamy
+SZ/2023/0215,2023-12-10,2023,12,Vizianagaram,NH-16 Visakhapatnam-Srikakulam,AP09SR6751,Tractor,Dinesh Reddy,GANJA,1773,kg,1733994,18.2853,83.5474,FIR/2021/144/0249,,Checkpost,CI Dinesh Sharma
+SZ/2026/0216,2026-02-05,2026,2,Vizianagaram,Srisailam-Kurnool Route,AP09UF8688,Truck,Murali Chandra,NDPL,1711,liters,2277341,18.236,83.649,,,Patrolling,CI Kishore Yadav
+SZ/2021/0217,2021-01-23,2021,1,Visakhapatnam,Nellore-Tirupati Highway,TS09BE5501,Tractor,Satish Murthy,NDPL,1776,liters,3269616,17.7919,82.9354,,,Checkpost,CI Prasad Varma
+SZ/2025/0218,2025-10-17,2025,10,Kurnool,Vizianagaram-Parvathipuram Route,AP09CD2258,Auto Rickshaw,Dinesh Krishnamurthy,DPL,610,liters,433100,16.0402,77.7612,FIR/2020/724/0397,,Patrolling,CI Raju Murthy
+SZ/2020/0219,2020-06-28,2020,6,Sri Potti Sri Ramulu Nellore,Chittoor-Tirupati Corridor,TS09VY2902,Truck,Siva Kumar,NDPL,1782,liters,837540,14.5524,80.1938,,,Checkpost,CI Rajesh Krishnamurthy
+SZ/2024/0220,2024-02-10,2024,2,Anakapalli,Nellore-Tirupati Highway,AP05KA8148,Van,Ashok Yadav,ID_LIQUOR,1460,liters,492020,17.7061,83.1212,FIR/2020/077/0134,,Tip-off,CI Dinesh Murthy
+SZ/2025/0221,2025-09-08,2025,9,Parvathipuram Manyam,NH-16 Visakhapatnam-Srikakulam,AP28SL9944,Motorcycle,Vijay Sharma,DPL,1803,liters,2123934,18.5656,83.1405,FIR/2021/772/0404,,Nakabandi,CI Krishna Pillai
+SZ/2020/0222,2020-06-11,2020,6,Krishna,Vizianagaram-Parvathipuram Route,AP39MA9594,Tractor,Prasad Nair,NDPL,282,liters,61476,16.758,80.6544,FIR/2023/010/0415,AP100023,Nakabandi,CI Shankar Raju
+SZ/2022/0223,2022-02-11,2022,2,Tirupati,Nellore-Tirupati Highway,AP05DC9353,Auto Rickshaw,Venu Rao,ID_LIQUOR,448,liters,527744,13.3882,79.3519,FIR/2025/631/0037,AP100023,Nakabandi,CI Naresh Prasad
+SZ/2022/0224,2022-07-12,2022,7,Alluri Sitharama Raju,East Godavari-Kakinada Road,AP39ET7122,Car,Rajesh Goud,ID_LIQUOR,1550,liters,2686150,17.8591,82.7724,,AP100141,Nakabandi,CI Srinivas Babu
+SZ/2022/0225,2022-09-15,2022,9,Tirupati,East Godavari-Kakinada Road,AP05NT3384,Tractor,Suresh Prasad,ID_LIQUOR,1593,liters,1223424,13.3738,79.4791,FIR/2023/680/0237,,Tip-off,CI Srikanth Pillai
+SZ/2023/0226,2023-09-01,2023,9,Parvathipuram Manyam,Nellore-Tirupati Highway,AP28LC9022,Motorcycle,Vijay Nair,GANJA,972,kg,1421064,18.79,83.3577,,AP100025,Tip-off,CI Venu Chandra
+SZ/2025/0227,2025-10-04,2025,10,Krishna,Vizianagaram-Parvathipuram Route,AP22EH7742,Motorcycle,Prasad Yadav,DPL,673,liters,1057283,16.8543,80.7596,,,Patrolling,CI Shankar Chandra
+SZ/2022/0228,2022-02-17,2022,2,NTR,Srisailam-Kurnool Route,AP28CT5775,Tractor,Balaji Raju,ID_LIQUOR,1121,liters,1596304,16.551,80.4532,,,Patrolling,CI Srinivas Krishnamurthy
+SZ/2024/0229,2024-03-15,2024,3,Guntur,Vizianagaram-Parvathipuram Route,AP28FB3038,Car,Naresh Pillai,ID_LIQUOR,564,liters,566820,16.5662,80.4119,FIR/2023/876/0096,,Tip-off,CI Dinesh Kadam
+SZ/2023/0230,2023-02-08,2023,2,Kurnool,Srisailam-Kurnool Route,AP05LJ2956,Auto Rickshaw,Siva Varma,ID_LIQUOR,554,liters,520760,15.5587,77.9939,,,Checkpost,CI Venu Rao
+SZ/2023/0231,2023-02-10,2023,2,Srikakulam,East Godavari-Kakinada Road,AP16AS1981,Truck,Krishna Swamy,ID_LIQUOR,270,liters,399060,18.4652,84.1532,,AP100023,Patrolling,CI Balaji Sharma
+SZ/2023/0232,2023-12-19,2023,12,Alluri Sitharama Raju,Kurnool-Nandyal Road,AP09ER3627,Truck,Satish Sharma,NDPL,1143,liters,2122551,17.9505,82.7074,FIR/2024/590/0048,AP100038,Patrolling,CI Balaji Kadam
+SZ/2021/0233,2021-11-09,2021,11,Parvathipuram Manyam,NH-44 Anantapuramu,AP09PP7335,Car,Narasimha Goud,DPL,582,liters,235710,18.5475,83.2693,,AP100042,Nakabandi,CI Ramesh Murthy
+SZ/2024/0234,2024-04-06,2024,4,Visakhapatnam,Nellore-Tirupati Highway,AP37HM7355,Car,Kishore Raju,GANJA,430,kg,414090,17.9159,83.2134,FIR/2021/428/0039,AP100094,Nakabandi,CI Siva Murthy
+SZ/2022/0235,2022-04-28,2022,4,Krishna,Chittoor-Tirupati Corridor,AP09PL1397,Tractor,Satish Goud,ID_LIQUOR,571,liters,868491,16.4593,80.5944,,AP100146,Checkpost,CI Gopal Prasad
+SZ/2024/0236,2024-01-12,2024,1,YSR,East Godavari-Kakinada Road,AP22JG5257,Car,Siva Babu,ID_LIQUOR,1493,liters,967464,14.4345,78.7787,,AP100056,Patrolling,CI Venu Naidu
+SZ/2024/0237,2024-04-11,2024,4,Chittoor,Nellore-Tirupati Highway,AP39FN5180,Car,Ramesh Chandra,GANJA,194,kg,95060,13.3415,78.8956,,AP100017,Patrolling,CI Mahesh Chandra
+SZ/2021/0238,2021-11-13,2021,11,Kurnool,Kurnool-Nandyal Road,AP22NY3751,Auto Rickshaw,Ravi Raju,NDPL,198,liters,283932,15.9007,78.0809,,AP100008,Tip-off,CI Naresh Babu
+SZ/2025/0239,2025-12-27,2025,12,Srikakulam,Nellore-Tirupati Highway,AP28FA3814,Motorcycle,Anil Reddy,ID_LIQUOR,1568,liters,1920800,18.2163,83.7052,FIR/2024/511/0029,AP100015,Checkpost,CI Dinesh Kumar
+SZ/2021/0240,2021-06-25,2021,6,Guntur,Chittoor-Tirupati Corridor,TS09EC5066,Auto Rickshaw,Srinivas Naidu,SPURIOUS,762,liters,256794,16.351,80.3041,,AP100027,Nakabandi,CI Anil Krishnamurthy
+SZ/2024/0241,2024-06-05,2024,6,Anantapuramu,Nellore-Tirupati Highway,AP37VP7638,Motorcycle,Anil Yadav,GANJA,1830,kg,990030,14.6969,77.8779,FIR/2026/702/0255,AP100003,Patrolling,CI Venkata Prasad
+SZ/2023/0242,2023-05-07,2023,5,Srikakulam,Vizianagaram-Parvathipuram Route,TS09EA8135,Tractor,Raju Kumar,DPL,793,liters,888953,18.2205,83.822,,,Patrolling,CI Srinivas Chandra
+SZ/2024/0243,2024-06-11,2024,6,Guntur,East Godavari-Kakinada Road,TS09TJ4353,Car,Ramesh Yadav,NDPL,475,liters,144875,16.5489,80.2883,FIR/2020/504/0074,,Checkpost,CI Srikanth Prasad
+SZ/2020/0244,2020-08-05,2020,8,Chittoor,NH-44 Anantapuramu,AP37VN1663,Car,Venkata Prasad,DPL,1826,liters,1603228,13.3093,79.0603,FIR/2025/253/0259,AP100008,Patrolling,CI Kiran Pillai
+SZ/2023/0245,2023-01-09,2023,1,Vizianagaram,East Godavari-Kakinada Road,AP37VL6350,Motorcycle,Hari Naidu,ID_LIQUOR,1301,liters,2393840,18.1193,83.1101,FIR/2021/739/0063,,Nakabandi,CI Mahesh Nair
+SZ/2020/0246,2020-05-28,2020,5,Tirupati,Kurnool-Nandyal Road,AP09HT5376,Auto Rickshaw,Ramesh Raju,ID_LIQUOR,1543,liters,601770,13.6686,79.1596,,AP100021,Checkpost,CI Suresh Chandra
+SZ/2020/0247,2020-02-19,2020,2,Nandyal,Kurnool-Nandyal Road,AP09NF4450,Truck,Venkata Babu,NDPL,1175,liters,2300650,15.2948,78.663,FIR/2025/144/0372,AP100005,Patrolling,CI Rajesh Babu
+SZ/2025/0248,2025-07-14,2025,7,Srikakulam,Vizianagaram-Parvathipuram Route,TS09YF9977,Tractor,Murali Swamy,SPURIOUS,1672,liters,2136816,18.5345,83.9679,FIR/2020/338/0349,,Tip-off,CI Shankar Goud
+SZ/2022/0249,2022-07-15,2022,7,Alluri Sitharama Raju,Srisailam-Kurnool Route,AP09BP5221,Truck,Naresh Kumar,ID_LIQUOR,567,liters,757512,17.7969,82.5553,FIR/2021/886/0401,AP100023,Nakabandi,CI Ramesh Varma
+SZ/2026/0250,2026-01-29,2026,1,Kurnool,NH-16 Visakhapatnam-Srikakulam,AP16DM2086,Motorcycle,Suresh Yadav,ID_LIQUOR,828,liters,853668,15.7797,77.936,,AP100045,Checkpost,CI Murali Prasad
+SZ/2021/0251,2021-04-29,2021,4,Sri Potti Sri Ramulu Nellore,Chittoor-Tirupati Corridor,AP09KF4985,Van,Shankar Babu,ID_LIQUOR,1017,liters,903096,14.6993,79.9243,FIR/2023/006/0167,AP100173,Checkpost,CI Krishna Rao
+SZ/2020/0252,2020-12-03,2020,12,Anakapalli,Kurnool-Nandyal Road,AP39AE3186,Motorcycle,Naresh Prasad,NDPL,1116,liters,1774440,17.6481,83.2428,,,Tip-off,CI Mohan Rao
+SZ/2020/0253,2020-06-14,2020,6,Srikakulam,Vijayawada-Guntur Highway,AP39VE3784,Car,Naresh Krishnamurthy,ID_LIQUOR,214,liters,89880,18.0183,83.9475,FIR/2022/760/0149,AP100049,Checkpost,CI Naresh Chandra
+SZ/2021/0254,2021-07-21,2021,7,Vizianagaram,Nellore-Tirupati Highway,AP05MF5648,Truck,Gopal Swamy,SPURIOUS,542,liters,846062,17.901,83.5612,FIR/2025/653/0242,,Tip-off,CI Anil Chandra
+SZ/2023/0255,2023-04-17,2023,4,Tirupati,NH-44 Anantapuramu,AP37EL3543,Truck,Venkata Naidu,GANJA,866,kg,1214998,13.813,79.2603,,AP100043,Patrolling,CI Ramesh Rao
+SZ/2023/0256,2023-03-03,2023,3,Kakinada,East Godavari-Kakinada Road,AP05YS5956,Tractor,Narasimha Krishnamurthy,SPURIOUS,1196,liters,1845428,16.8327,82.2365,FIR/2022/497/0080,AP100031,Checkpost,CI Suresh Naidu
+SZ/2022/0257,2022-10-29,2022,10,YSR,Vizianagaram-Parvathipuram Route,TS09DH7919,Tractor,Murali Babu,GANJA,959,kg,206185,14.5623,78.7627,,AP100024,Nakabandi,CI Venkata Krishnamurthy
+SZ/2023/0258,2023-10-02,2023,10,Srikakulam,NH-44 Anantapuramu,AP16TK1151,Tractor,Hari Swamy,GANJA,501,kg,920838,18.3026,83.895,,AP100008,Nakabandi,CI Raju Nair
+SZ/2022/0259,2022-04-06,2022,4,West Godavari,NH-44 Anantapuramu,AP09XZ4222,Car,Raju Naidu,ID_LIQUOR,1358,liters,1535898,17.1321,81.4806,,AP100027,Nakabandi,CI Suresh Chandra
+SZ/2023/0260,2023-09-24,2023,9,Visakhapatnam,East Godavari-Kakinada Road,TS09YR4783,Motorcycle,Naresh Goud,SPURIOUS,1986,liters,2224320,17.8619,83.2032,FIR/2025/759/0456,,Checkpost,CI Naresh Goud
+SZ/2022/0261,2022-11-06,2022,11,YSR,Srisailam-Kurnool Route,AP16KK2246,Motorcycle,Vijay Pillai,NDPL,479,liters,504387,14.1916,79.0954,FIR/2025/135/0444,,Tip-off,CI Raju Naidu
+SZ/2025/0262,2025-07-27,2025,7,Dr. B.R. Ambedkar Konaseema,Chittoor-Tirupati Corridor,AP09NH9930,Tractor,Narasimha Reddy,NDPL,1364,liters,2186492,16.8314,81.9178,FIR/2020/612/0168,AP100045,Checkpost,CI Krishna Kumar
+SZ/2022/0263,2022-11-23,2022,11,East Godavari,Chittoor-Tirupati Corridor,AP28JU5731,Motorcycle,Vijay Pillai,ID_LIQUOR,536,liters,808288,16.95,82.2436,FIR/2024/749/0079,,Checkpost,CI Balaji Rao
+SZ/2023/0264,2023-01-11,2023,1,Nandyal,Nellore-Tirupati Highway,TS09MM5559,Truck,Hari Rao,NDPL,934,liters,862082,15.3811,78.4836,FIR/2025/732/0412,AP100024,Checkpost,CI Kishore Rao
+SZ/2020/0265,2020-09-16,2020,9,Srikakulam,Srisailam-Kurnool Route,AP37AW8084,Truck,Shankar Nair,ID_LIQUOR,1079,liters,1929252,18.484,83.9187,,AP100018,Nakabandi,CI Raju Rao
+SZ/2022/0266,2022-07-17,2022,7,Alluri Sitharama Raju,East Godavari-Kakinada Road,AP37RE1687,Truck,Rajesh Raju,DPL,1609,liters,333063,17.8966,82.7125,,AP100077,Tip-off,CI Srinivas Swamy
+SZ/2024/0267,2024-08-29,2024,8,Eluru,NH-16 Visakhapatnam-Srikakulam,AP05PL6582,Truck,Kishore Naidu,NDPL,655,liters,1185550,16.9303,80.8461,,AP100028,Nakabandi,CI Srikanth Naidu
+SZ/2021/0268,2021-03-12,2021,3,Vizianagaram,East Godavari-Kakinada Road,AP28GW2218,Van,Hari Rao,ID_LIQUOR,1984,liters,2420480,18.4056,83.5131,FIR/2022/563/0153,AP100002,Tip-off,CI Murali Babu
+SZ/2021/0269,2021-01-16,2021,1,Alluri Sitharama Raju,NH-16 Visakhapatnam-Srikakulam,AP05ZU6215,Truck,Siva Raju,DPL,1244,liters,1731648,17.9597,82.3101,,AP100026,Tip-off,CI Naresh Pillai
+SZ/2026/0270,2026-01-26,2026,1,Parvathipuram Manyam,Nellore-Tirupati Highway,AP22XS2645,Car,Raju Naidu,NDPL,1469,liters,1231022,18.8125,83.4724,,AP100073,Tip-off,CI Prasad Naidu
+SZ/2021/0271,2021-07-14,2021,7,Vizianagaram,Vijayawada-Guntur Highway,TS09VK2751,Motorcycle,Siva Pillai,DPL,1214,liters,2216764,17.809,83.6304,FIR/2022/494/0171,AP100069,Checkpost,CI Srinivas Reddy
+SZ/2025/0272,2025-04-10,2025,4,Krishna,Nellore-Tirupati Highway,AP16ZA9568,Motorcycle,Satish Raju,GANJA,356,kg,430048,16.7527,80.9133,FIR/2022/670/0030,AP100058,Nakabandi,CI Narasimha Nair
+SZ/2023/0273,2023-04-13,2023,4,Chittoor,NH-44 Anantapuramu,AP16RX7884,Motorcycle,Srinivas Krishnamurthy,ID_LIQUOR,1219,liters,246238,13.1641,79.1473,,AP100018,Tip-off,CI Ashok Kumar
+SZ/2022/0274,2022-01-25,2022,1,Alluri Sitharama Raju,Vijayawada-Guntur Highway,AP16ZU2182,Tractor,Gopal Kumar,SPURIOUS,1990,liters,1285540,18.0026,82.3295,FIR/2022/666/0057,AP100070,Patrolling,CI Ashok Varma
+SZ/2020/0275,2020-02-26,2020,2,YSR,NH-16 Visakhapatnam-Srikakulam,AP37HK9501,Tractor,Prasad Kadam,ID_LIQUOR,925,liters,1441150,14.2539,78.9588,FIR/2024/102/0325,AP100036,Tip-off,CI Narasimha Goud
+SZ/2025/0276,2025-06-29,2025,6,Kurnool,Kurnool-Nandyal Road,AP39UW8516,Van,Srikanth Raju,ID_LIQUOR,110,liters,115060,15.6794,77.9973,FIR/2023/699/0147,AP100026,Patrolling,CI Mahesh Reddy
+SZ/2025/0277,2025-04-22,2025,4,Kakinada,Chittoor-Tirupati Corridor,TS09EW8812,Car,Prasad Babu,ID_LIQUOR,1211,liters,1432613,16.9618,82.1294,FIR/2022/354/0068,AP100022,Nakabandi,CI Gopal Goud
+SZ/2025/0278,2025-09-18,2025,9,Tirupati,NH-16 Visakhapatnam-Srikakulam,AP22WM6082,Tractor,Gopal Reddy,NDPL,558,liters,183024,13.7615,79.4324,,,Patrolling,CI Srikanth Sharma
+SZ/2022/0279,2022-09-27,2022,9,Eluru,Nellore-Tirupati Highway,AP28RZ1055,Auto Rickshaw,Ravi Swamy,SPURIOUS,1148,liters,2035404,16.9266,81.1396,,AP100052,Tip-off,CI Ravi Krishnamurthy
+SZ/2022/0280,2022-03-03,2022,3,East Godavari,NH-44 Anantapuramu,AP16RS6847,Truck,Gopal Krishnamurthy,GANJA,1486,kg,2197794,17.1592,81.8507,FIR/2024/914/0125,AP100176,Tip-off,CI Hari Krishnamurthy
+SZ/2022/0281,2022-09-14,2022,9,Anantapuramu,NH-16 Visakhapatnam-Srikakulam,AP05ND7729,Truck,Narasimha Kadam,ID_LIQUOR,892,liters,931248,14.9564,77.3105,FIR/2020/039/0378,AP100085,Nakabandi,CI Ashok Kumar
+SZ/2022/0282,2022-06-23,2022,6,Palnadu,East Godavari-Kakinada Road,AP05ZR8370,Auto Rickshaw,Venkata Swamy,NDPL,208,liters,142272,15.972,79.357,,AP100024,Patrolling,CI Suresh Krishnamurthy
+SZ/2023/0283,2023-02-08,2023,2,Anantapuramu,Srisailam-Kurnool Route,AP16VX2639,Truck,Anil Goud,SPURIOUS,1435,liters,1977430,14.8191,77.8563,FIR/2023/138/0218,,Tip-off,CI Raju Kadam
+SZ/2021/0284,2021-11-03,2021,11,Vizianagaram,Chittoor-Tirupati Corridor,AP28VF1740,Tractor,Siva Raju,NDPL,1294,liters,2450836,18.1496,83.496,FIR/2021/340/0067,AP100005,Nakabandi,CI Balaji Kumar
+SZ/2020/0285,2020-05-08,2020,5,Srikakulam,NH-44 Anantapuramu,AP09DB3606,Car,Gopal Reddy,DPL,428,liters,235400,18.2149,84.0518,FIR/2023/823/0272,AP100168,Nakabandi,CI Krishna Rao
+SZ/2021/0286,2021-10-07,2021,10,West Godavari,Kurnool-Nandyal Road,AP22TT9697,Van,Satish Swamy,NDPL,232,liters,261464,16.8782,81.454,FIR/2022/615/0304,AP100052,Patrolling,CI Rajesh Yadav
+SZ/2021/0287,2021-12-06,2021,12,Tirupati,Vijayawada-Guntur Highway,AP16KJ9772,Car,Venkata Varma,GANJA,581,kg,1063811,13.5182,79.483,,,Patrolling,CI Kiran Pillai
+SZ/2021/0288,2021-04-08,2021,4,Anantapuramu,Kurnool-Nandyal Road,AP39MN4797,Auto Rickshaw,Balaji Naidu,ID_LIQUOR,1340,liters,1662940,14.7303,77.7432,,AP100006,Patrolling,CI Vijay Pillai
+SZ/2020/0289,2020-12-08,2020,12,Chittoor,Kurnool-Nandyal Road,AP39KW4363,Auto Rickshaw,Shankar Goud,ID_LIQUOR,541,liters,882371,13.0739,79.1296,,AP100059,Nakabandi,CI Venkata Yadav
+SZ/2026/0290,2026-02-17,2026,2,Vizianagaram,Vizianagaram-Parvathipuram Route,AP39AA1447,Tractor,Ashok Reddy,GANJA,953,kg,1874551,17.9054,83.2614,,AP100029,Patrolling,CI Raju Rao
+SZ/2020/0291,2020-12-04,2020,12,NTR,Nellore-Tirupati Highway,AP37BR1423,Tractor,Ramesh Prasad,ID_LIQUOR,1659,liters,1393560,16.2783,80.8007,FIR/2025/942/0058,,Tip-off,CI Raju Chandra
+SZ/2022/0292,2022-12-04,2022,12,Srikakulam,Srisailam-Kurnool Route,AP22MX2255,Auto Rickshaw,Siva Chandra,ID_LIQUOR,312,liters,382512,18.3551,83.9436,,AP100035,Nakabandi,CI Suresh Nair
+SZ/2024/0293,2024-11-15,2024,11,Kurnool,Chittoor-Tirupati Corridor,AP09HH6922,Tractor,Anil Sharma,NDPL,110,liters,141350,15.5298,77.8941,FIR/2022/672/0193,AP100022,Nakabandi,CI Ramesh Sharma
+SZ/2025/0294,2025-09-26,2025,9,Krishna,Kurnool-Nandyal Road,AP09TN1645,Tractor,Dinesh Naidu,ID_LIQUOR,1364,liters,1407648,16.3394,80.6061,FIR/2021/228/0210,AP100058,Nakabandi,CI Kishore Prasad
+SZ/2020/0295,2020-03-10,2020,3,Kakinada,Kurnool-Nandyal Road,AP28BG1769,Truck,Venu Murthy,GANJA,1961,kg,1406037,17.2523,82.5023,,AP100051,Checkpost,CI Prasad Sharma
+SZ/2021/0296,2021-12-27,2021,12,Anantapuramu,East Godavari-Kakinada Road,AP16NB5387,Auto Rickshaw,Ramesh Rao,ID_LIQUOR,1813,liters,886557,14.9404,77.61,,AP100027,Patrolling,CI Anil Chandra
+SZ/2024/0297,2024-07-27,2024,7,Sri Potti Sri Ramulu Nellore,Vizianagaram-Parvathipuram Route,AP09EH5126,Truck,Rajesh Naidu,NDPL,1811,liters,3410113,14.3945,80.1167,FIR/2021/576/0323,AP100032,Tip-off,CI Raju Chandra
+SZ/2020/0298,2020-06-22,2020,6,East Godavari,Kurnool-Nandyal Road,AP22EW1381,Tractor,Venkata Krishnamurthy,GANJA,1486,kg,1444392,17.1062,81.904,FIR/2025/361/0405,AP100027,Checkpost,CI Raju Goud
+SZ/2021/0299,2021-03-22,2021,3,Chittoor,NH-44 Anantapuramu,AP37TD2008,Tractor,Ashok Swamy,SPURIOUS,1035,liters,285660,13.2284,79.2985,FIR/2025/403/0327,AP100173,Tip-off,CI Balaji Raju

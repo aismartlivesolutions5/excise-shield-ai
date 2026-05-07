@@ -1,0 +1,128 @@
+{
+  "model_type": "Temporal Holdout + Operational Top-K Validation",
+  "train_period": "2019-2024",
+  "test_period": "2025-2026",
+  "hotspot_classifier": {
+    "random_forest": {
+      "model": "Random Forest",
+      "accuracy": 0.7,
+      "f1": 0.3684,
+      "precision": 0.5833,
+      "recall": 0.2692,
+      "precision_at_top_8": 0.875,
+      "top_k": 8
+    },
+    "xgboost": {
+      "model": "XGBoost",
+      "accuracy": 0.7375,
+      "f1": 0.4,
+      "precision": 0.7778,
+      "recall": 0.2692,
+      "precision_at_top_8": 0.75,
+      "top_k": 8
+    },
+    "gradient_boosting": {
+      "model": "Gradient Boosting",
+      "accuracy": 0.7125,
+      "f1": 0.3429,
+      "precision": 0.6667,
+      "recall": 0.2308,
+      "precision_at_top_8": 0.75,
+      "top_k": 8
+    },
+    "stacked_ensemble": {
+      "model": "Stacked Ensemble",
+      "accuracy": 0.725,
+      "f1": 0.3529,
+      "precision": 0.75,
+      "recall": 0.2308,
+      "precision_at_top_8": 0.75,
+      "top_k": 8,
+      "optimal_threshold": 0.52
+    },
+    "best_model": "XGBoost",
+    "feature_cols": [
+      "year_norm",
+      "quarter",
+      "month_num",
+      "is_post_2022",
+      "cases_t",
+      "cases_lag1",
+      "cases_lag2",
+      "cases_lag3",
+      "cases_lag4",
+      "cases_lag5",
+      "roll3_mean",
+      "roll6_mean",
+      "roll3_std",
+      "roll6_std",
+      "roll3_vs_roll6",
+      "cases_accel",
+      "cases_decel",
+      "mom_growth",
+      "trend_3m_vs_6m",
+      "severity_weight",
+      "ct_DPL",
+      "ct_GANJA",
+      "ct_ID_LIQUOR",
+      "ct_NDPL",
+      "ct_SPURIOUS"
+    ],
+    "train_rows": 330,
+    "test_rows": 80,
+    "positive_rate_train": 0.2787878787878788,
+    "positive_rate_test": 0.325
+  },
+  "retailer_anomaly_model": {
+    "model": "Retailer RF",
+    "accuracy": 1.0,
+    "f1": 1.0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "precision_at_top_98": 1.0,
+    "top_k": 98,
+    "feature_cols": [
+      "mean_daily_bottles",
+      "std_daily_bottles",
+      "cv_bottles",
+      "z_score_district",
+      "spike_ratio",
+      "days_since_last_sale",
+      "zscore_volume",
+      "zscore_spike",
+      "anomaly_score"
+    ],
+    "train_rows": 3919,
+    "test_rows": 980
+  },
+  "targeting_uplift": {
+    "top_k_model": "random_forest",
+    "random_baseline_precision": 0.325,
+    "model_precision_at_top_k": 0.875,
+    "precision_ratio": 2.692,
+    "relative_improvement": 1.692,
+    "interpretation": "Top-K targeting precision is 2.7x the random inspection baseline"
+  },
+  "poc_success_alignment": {
+    "top_k_targeting_precision_ge_90": false,
+    "top_k_targeting_precision": 0.875,
+    "top_k_model": "random_forest",
+    "global_hotspot_accuracy": 0.7375,
+    "global_accuracy_model": "xgboost",
+    "global_accuracy_ge_90": false,
+    "confirmed_prediction_accuracy": "not_available_without_labelled_FIR_or_pilot_outcomes",
+    "status": "Does not meet >=90% operational Top-K targeting precision yet; use this as an explainable pilot targeting baseline and improve with labelled raid outcomes."
+  },
+  "data_limitations": [
+    "Confirmed FIR/inspection outcome labels are not present in the supplied files.",
+    "Retailer anomaly accuracy is measured against Isolation Forest pseudo-labels, not confirmed violations.",
+    "Operational success is reported using temporal hotspot validation and Precision@Top-K raid targeting."
+  ],
+  "notes": [
+    "Hotspot model trained on 5-year state-level crime time series.",
+    "Temporal holdout ensures no future leakage into training set.",
+    "Top-K ranking blends classifier probability with current case intensity and growth signals.",
+    "Retailer model uses Isolation Forest pseudo-labels only for anomaly calibration.",
+    "Precision@Top-K measures usefulness of daily raid recommendations."
+  ]
+}

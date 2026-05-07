@@ -1,0 +1,464 @@
+fir_id,date,district,person_id,person_name,offense_type,seized_qty,seized_value_inr,nlp_severity_score,is_high_severity_nlp,nlp_vehicles,nlp_quantities,nlp_sections,nlp_detected_offenses
+FIR/2024/850/0000,2024-10-23,NTR,AP100000,Ravi Sharma,SPURIOUS,319,242121,0.3,False,[],['319 liters'],['Sec 54 NDPS Act'],['SPURIOUS']
+FIR/2024/386/0001,2024-06-29,Dr. B.R. Ambedkar Konaseema,AP100000,Ravi Sharma,NDPL,384,523008,0.3,False,[],['384 liters'],['Sec 54 NDPS Act'],"['NDPL', 'ID_LIQUOR', 'DPL']"
+FIR/2020/525/0002,2020-11-30,Krishna,AP100000,Ravi Sharma,SPURIOUS,343,285033,0.95,True,[],['343 liters'],[],['SPURIOUS']
+FIR/2022/180/0003,2022-05-15,Parvathipuram Manyam,AP100000,Ravi Sharma,NDPL,396,777744,0.3,False,[],['396 liters'],['Sec 47 NDPS Act'],"['NDPL', 'DPL']"
+FIR/2024/176/0004,2024-10-24,Bapatla,AP100000,Ravi Sharma,ID_LIQUOR,368,700304,0.3,False,[],['368 bottles'],['Sec 54 NDPS Act'],['ID_LIQUOR']
+FIR/2020/117/0005,2020-11-18,Chittoor,AP100001,Mohan Pillai,ID_LIQUOR,386,192614,0.3,False,[],['386 liters'],['Sec 47 NDPS Act'],['ID_LIQUOR']
+FIR/2020/659/0006,2020-11-04,Srikakulam,AP100001,Mohan Pillai,GANJA,257,298120,0.3,False,[],['257 kg'],['Sec 15 AP Excise Act'],['GANJA']
+FIR/2023/876/0007,2023-06-25,Kurnool,AP100001,Mohan Pillai,ID_LIQUOR,24,44592,0.3,False,[],['24 bottles'],['Sec 8(2) AP Excise Act'],[]
+FIR/2020/041/0008,2020-09-10,Kurnool,AP100001,Mohan Pillai,NDPL,420,327180,0.3,False,[],['420 liters'],[],"['NDPL', 'DPL']"
+FIR/2023/673/0009,2023-10-02,Vizianagaram,AP100001,Mohan Pillai,SPURIOUS,53,26871,0.85,True,[],['53 liters'],['Sec 8(1) AP Excise Act'],['SPURIOUS']
+FIR/2024/833/0010,2024-05-24,Vizianagaram,AP100001,Mohan Pillai,SPURIOUS,367,305344,0.85,True,[],['367 liters'],['Sec 8(2) AP Excise Act'],['SPURIOUS']
+FIR/2021/540/0011,2021-09-26,Vizianagaram,AP100001,Mohan Pillai,DPL,437,249090,0.3,False,[],['437 liters'],['Sec 8(2) AP Excise Act'],"['ID_LIQUOR', 'DPL']"
+FIR/2022/926/0012,2022-08-30,Kurnool,AP100002,Venkata Raju,ID_LIQUOR,150,205200,0.3,False,[],['150 bottles'],['Sec 54 NDPS Act'],[]
+FIR/2021/896/0013,2021-10-25,Dr. B.R. Ambedkar Konaseema,AP100002,Venkata Raju,ID_LIQUOR,415,731230,0.3,False,[],['415 liters'],['Sec 8(1) AP Excise Act'],['ID_LIQUOR']
+FIR/2022/242/0014,2022-06-28,Dr. B.R. Ambedkar Konaseema,AP100002,Venkata Raju,ID_LIQUOR,457,699667,0.3,False,[],['457 bottles'],['Sec 47 NDPS Act'],['ID_LIQUOR']
+FIR/2025/020/0015,2025-04-19,Anakapalli,AP100002,Venkata Raju,DPL,393,703077,0.3,False,[],['393 bottles'],['Sec 54 NDPS Act'],"['ID_LIQUOR', 'DPL']"
+FIR/2025/248/0016,2025-02-15,Eluru,AP100002,Venkata Raju,ID_LIQUOR,433,87899,0.3,False,[],['433 liters'],['Sec 15 AP Excise Act'],['ID_LIQUOR']
+FIR/2020/021/0017,2020-12-16,Tirupati,AP100002,Venkata Raju,SPURIOUS,39,9087,0.85,True,[],['39 liters'],['Sec 8(1) AP Excise Act'],['SPURIOUS']
+FIR/2023/702/0018,2023-09-23,Vizianagaram,AP100003,Ashok Pillai,SPURIOUS,185,210345,0.3,False,[],['185 liters'],['Sec 8(1) AP Excise Act'],['SPURIOUS']
+FIR/2023/293/0019,2023-06-24,Tirupati,AP100003,Ashok Pillai,ID_LIQUOR,422,461668,0.3,False,[],['422 bottles'],['Sec 8(1) AP Excise Act'],[]
+FIR/2025/843/0020,2025-07-30,Sri Potti Sri Ramulu Nellore,AP100003,Ashok Pillai,ID_LIQUOR,141,202194,0.3,False,[],['141 bottles'],['Sec 8(2) AP Excise Act'],[]
+FIR/2023/416/0021,2023-12-15,Palnadu,AP100003,Ashok Pillai,GANJA,145,48865,0.3,False,[],['145 kg'],['Sec 54 NDPS Act'],['GANJA']
+FIR/2021/543/0022,2021-09-20,Kakinada,AP100003,Ashok Pillai,NDPL,490,284690,0.3,False,[],['490 liters'],[],"['NDPL', 'DPL']"
+FIR/2025/463/0023,2025-01-01,East Godavari,AP100003,Ashok Pillai,GANJA,151,249603,0.3,False,[],['151 kg'],['Sec 54 NDPS Act'],['GANJA']
+FIR/2021/027/0024,2021-12-14,Nandyal,AP100003,Ashok Pillai,NDPL,265,99640,0.3,False,[],['265 liters'],[],"['NDPL', 'DPL']"
+FIR/2024/530/0025,2024-08-04,Dr. B.R. Ambedkar Konaseema,AP100003,Ashok Pillai,ID_LIQUOR,42,13146,0.3,False,[],['42 bottles'],['Sec 23 AP Excise Act'],[]
+FIR/2022/565/0026,2022-07-12,Sri Potti Sri Ramulu Nellore,AP100004,Shankar Reddy,DPL,463,643107,0.3,False,[],['463 liters'],['Sec 47 NDPS Act'],"['ID_LIQUOR', 'DPL']"
+FIR/2020/633/0027,2020-11-28,Sri Potti Sri Ramulu Nellore,AP100004,Shankar Reddy,GANJA,399,737352,0.9,True,[],['399 kg'],['Sec 8(1) AP Excise Act'],['GANJA']
+FIR/2025/999/0028,2025-06-06,Kurnool,AP100004,Shankar Reddy,ID_LIQUOR,179,133713,0.3,False,[],['179 bottles'],['Sec 8(1) AP Excise Act'],['ID_LIQUOR']
+FIR/2024/511/0029,2024-09-08,West Godavari,AP100004,Shankar Reddy,DPL,421,842000,0.3,False,[],['421 bottles'],['Sec 47 NDPS Act'],"['ID_LIQUOR', 'DPL']"
+FIR/2022/670/0030,2022-09-13,East Godavari,AP100004,Shankar Reddy,ID_LIQUOR,185,39960,0.3,False,[],['185 bottles'],['Sec 8(2) AP Excise Act'],[]
+FIR/2024/783/0031,2024-06-28,East Godavari,AP100005,Narasimha Swamy,ID_LIQUOR,292,261048,0.3,False,[],['292 bottles'],['Sec 23 AP Excise Act'],['ID_LIQUOR']
+FIR/2020/144/0032,2020-07-04,East Godavari,AP100005,Narasimha Swamy,ID_LIQUOR,370,458060,0.3,False,[],['370 liters'],['Sec 47 NDPS Act'],['ID_LIQUOR']
+FIR/2024/705/0033,2024-02-17,Prakasam,AP100005,Narasimha Swamy,GANJA,61,85095,0.9,True,[],['61 kg'],[],['GANJA']
+FIR/2022/423/0034,2022-09-19,East Godavari,AP100005,Narasimha Swamy,GANJA,490,875630,0.9,True,[],['490 kg'],[],['GANJA']
+FIR/2023/351/0035,2023-08-24,Kakinada,AP100005,Narasimha Swamy,NDPL,274,222214,0.3,False,[],['274 liters'],[],"['NDPL', 'DPL']"
+FIR/2023/389/0036,2023-07-22,Anantapuramu,AP100005,Narasimha Swamy,GANJA,291,263646,0.3,False,[],['291 kg'],['Sec 54 NDPS Act'],['GANJA']
+FIR/2025/631/0037,2025-05-16,East Godavari,AP100006,Venu Prasad,SPURIOUS,428,129684,0.3,False,[],['428 liters'],['Sec 8(1) AP Excise Act'],['SPURIOUS']
+FIR/2025/417/0038,2025-04-18,Visakhapatnam,AP100006,Venu Prasad,ID_LIQUOR,399,468426,0.3,False,[],['399 bottles'],['Sec 23 AP Excise Act'],[]
+FIR/2021/428/0039,2021-01-01,Eluru,AP100006,Venu Prasad,SPURIOUS,123,33702,0.3,False,[],['123 liters'],['Sec 8(1) AP Excise Act'],['SPURIOUS']
+FIR/2023/506/0040,2023-05-07,Bapatla,AP100006,Venu Prasad,NDPL,59,72688,0.3,False,[],['59 liters'],['Sec 47 NDPS Act'],"['NDPL', 'ID_LIQUOR', 'DPL']"
+FIR/2022/198/0041,2022-11-19,Anakapalli,AP100006,Venu Prasad,GANJA,12,4740,0.3,False,[],['12 kg'],['Sec 54 NDPS Act'],['GANJA']
+FIR/2022/369/0042,2022-08-22,Kurnool,AP100006,Venu Prasad,ID_LIQUOR,493,217906,0.3,False,[],['493 bottles'],['Sec 47 NDPS Act'],[]
+FIR/2023/383/0043,2023-04-23,Sri Potti Sri Ramulu Nellore,AP100007,Vijay Varma,SPURIOUS,118,187974,0.95,True,[],['118 liters'],[],['SPURIOUS']
+FIR/2020/169/0044,2020-11-15,Bapatla,AP100007,Vijay Varma,GANJA,36,44820,0.3,False,[],['36 kg'],['Sec 8(1) AP Excise Act'],['GANJA']
+FIR/2020/764/0045,2020-08-24,NTR,AP100007,Vijay Varma,ID_LIQUOR,349,112727,0.3,False,[],['349 bottles'],['Sec 47 NDPS Act'],[]
+FIR/2024/553/0046,2024-09-17,Sri Potti Sri Ramulu Nellore,AP100007,Vijay Varma,GANJA,234,395460,0.9,True,[],['234 kg'],['Sec 15 AP Excise Act'],['GANJA']
+FIR/2026/784/0047,2026-02-08,YSR,AP100007,Vijay Varma,SPURIOUS,199,67063,0.85,True,[],['199 liters'],['Sec 23 AP Excise Act'],['SPURIOUS']
+FIR/2024/590/0048,2024-12-02,West Godavari,AP100008,Satish Raju,NDPL,116,94540,0.3,False,[],['116 liters'],[],"['NDPL', 'DPL']"
+FIR/2025/419/0049,2025-07-23,Chittoor,AP100008,Satish Raju,SPURIOUS,487,396905,0.3,False,[],['487 liters'],['Sec 54 NDPS Act'],['SPURIOUS']
+FIR/2025/868/0050,2025-12-10,Vizianagaram,AP100008,Satish Raju,DPL,129,75465,0.3,False,[],['129 bottles'],['Sec 47 NDPS Act'],"['ID_LIQUOR', 'DPL']"
+FIR/2023/491/0051,2023-09-25,Guntur,AP100008,Satish Raju,GANJA,113,185433,0.9,True,[],['113 kg'],[],['GANJA']
+FIR/2025/823/0052,2025-03-24,NTR,AP100008,Satish Raju,ID_LIQUOR,188,360772,0.3,False,[],['188 bottles'],['Sec 47 NDPS Act'],[]
+FIR/2022/303/0053,2022-06-25,Alluri Sitharama Raju,AP100008,Satish Raju,SPURIOUS,13,20020,0.95,True,[],['13 liters'],[],['SPURIOUS']
+FIR/2023/658/0054,2023-12-13,Srikakulam,AP100008,Satish Raju,NDPL,373,715414,0.3,False,[],['373 liters'],['Sec 8(1) AP Excise Act'],"['NDPL', 'ID_LIQUOR', 'DPL']"
+FIR/2022/683/0055,2022-08-05,Chittoor,AP100008,Satish Raju,GANJA,82,127100,0.9,True,[],['82 kg'],[],['GANJA']
+FIR/2023/932/0056,2023-01-30,NTR,AP100009,Venu Goud,NDPL,13,12025,0.3,False,[],['13 liters'],['Sec 8(1) AP Excise Act'],"['NDPL', 'ID_LIQUOR', 'DPL']"
+FIR/2022/666/0057,2022-09-23,Anakapalli,AP100009,Venu Goud,ID_LIQUOR,158,154208,0.3,False,[],['158 bottles'],['Sec 54 NDPS Act'],['ID_LIQUOR']
+FIR/2025/942/0058,2025-08-09,YSR,AP100009,Venu Goud,NDPL,406,142912,0.3,False,[],['406 liters'],['Sec 47 NDPS Act'],"['NDPL', 'ID_LIQUOR', 'DPL']"
+FIR/2024/340/0059,2024-06-19,Nandyal,AP100010,Siva Prasad,SPURIOUS,88,79904,0.3,False,[],['88 liters'],['Sec 8(1) AP Excise Act'],['SPURIOUS']
+FIR/2024/567/0060,2024-06-12,Parvathipuram Manyam,AP100010,Siva Prasad,SPURIOUS,20,31840,0.3,False,[],['20 liters'],['Sec 54 NDPS Act'],['SPURIOUS']
+FIR/2020/325/0061,2020-10-28,Nandyal,AP100010,Siva Prasad,NDPL,83,33947,0.3,False,[],['83 liters'],['Sec 15 AP Excise Act'],"['NDPL', 'DPL']"
+FIR/2024/885/0062,2024-07-29,Visakhapatnam,AP100010,Siva Prasad,SPURIOUS,50,27350,0.85,True,[],['50 liters'],['Sec 47 NDPS Act'],['SPURIOUS']
+FIR/2021/739/0063,2021-11-15,YSR,AP100011,Kishore Babu,NDPL,220,193600,0.3,False,[],['220 liters'],['Sec 47 NDPS Act'],"['NDPL', 'DPL']"
+FIR/2021/992/0064,2021-07-11,Guntur,AP100011,Kishore Babu,GANJA,313,585936,0.9,True,[],['313 kg'],[],['GANJA']
+FIR/2022/852/0065,2022-01-06,Kakinada,AP100011,Kishore Babu,DPL,18,32922,0.3,False,[],['18 bottles'],['Sec 54 NDPS Act'],"['ID_LIQUOR', 'DPL']"
+FIR/2021/548/0066,2021-09-23,Anakapalli,AP100011,Kishore Babu,ID_LIQUOR,409,761967,0.3,False,[],['409 bottles'],['Sec 15 AP Excise Act'],['ID_LIQUOR']
+FIR/2021/340/0067,2021-11-12,Eluru,AP100011,Kishore Babu,SPURIOUS,27,5967,0.95,True,[],['27 liters'],[],['SPURIOUS']
+FIR/2022/354/0068,2022-06-24,Kurnool,AP100011,Kishore Babu,SPURIOUS,205,165025,0.95,True,[],['205 liters'],[],['SPURIOUS']
+FIR/2022/308/0069,2022-04-27,Tirupati,AP100012,Prasad Pillai,ID_LIQUOR,183,98088,0.3,False,[],['183 liters'],['Sec 15 AP Excise Act'],['ID_LIQUOR']
+FIR/2025/629/0070,2025-03-07,West Godavari,AP100012,Prasad Pillai,SPURIOUS,327,352833,0.3,False,[],['327 liters'],['Sec 23 AP Excise Act'],['SPURIOUS']
+FIR/2020/687/0071,2020-09-13,Bapatla,AP100012,Prasad Pillai,GANJA,414,624312,0.9,True,[],['414 kg'],[],['GANJA']
+FIR/2023/087/0072,2023-12-12,Kurnool,AP100012,Prasad Pillai,NDPL,93,63984,0.3,False,[],['93 liters'],['Sec 54 NDPS Act'],"['NDPL', 'DPL']"
+FIR/2021/954/0073,2021-07-18,Bapatla,AP100012,Prasad Pillai,ID_LIQUOR,221,265642,0.3,False,[],['221 bottles'],['Sec 23 AP Excise Act'],[]
+FIR/2020/504/0074,2020-02-09,Anantapuramu,AP100013,Shankar Swamy,GANJA,104,67704,0.9,True,[],['104 kg'],['Sec 15 AP Excise Act'],['GANJA']
+FIR/2025/557/0075,2025-02-16,Bapatla,AP100013,Shankar Swamy,NDPL,400,753600,0.3,False,[],['400 liters'],[],"['NDPL', 'DPL']"
+FIR/2022/795/0076,2022-10-10,Guntur,AP100013,Shankar Swamy,NDPL,235,401850,0.3,False,[],['235 liters'],[],"['NDPL', 'DPL']"
+FIR/2022/173/0077,2022-04-26,Dr. B.R. Ambedkar Konaseema,AP100014,Narasimha Krishnamurthy,NDPL,417,663447,0.3,False,[],['417 liters'],['Sec 8(2) AP Excise Act'],"['NDPL', 'ID_LIQUOR', 'DPL']"
+FIR/2021/502/0078,2021-06-27,West Godavari,AP100014,Narasimha Krishnamurthy,SPURIOUS,369,654606,0.95,True,[],['369 liters'],[],['SPURIOUS']
+FIR/2024/749/0079,2024-02-20,Kurnool,AP100014,Narasimha Krishnamurthy,DPL,172,280016,0.3,False,[],['172 liters'],['Sec 8(1) AP Excise Act'],"['ID_LIQUOR', 'DPL']"
+FIR/2022/497/0080,2022-05-17,Anantapuramu,AP100014,Narasimha Krishnamurthy,DPL,170,299370,0.3,False,[],['170 liters'],['Sec 47 NDPS Act'],"['ID_LIQUOR', 'DPL']"
+FIR/2021/310/0081,2021-10-09,Kurnool,AP100014,Narasimha Krishnamurthy,NDPL,5,7640,0.3,False,[],['5 liters'],[],"['NDPL', 'DPL']"
+FIR/2022/232/0082,2022-08-17,YSR,AP100014,Narasimha Krishnamurthy,SPURIOUS,51,54264,0.3,False,[],['51 liters'],['Sec 54 NDPS Act'],['SPURIOUS']
+FIR/2021/137/0083,2021-02-23,Visakhapatnam,AP100014,Narasimha Krishnamurthy,GANJA,193,324047,0.3,False,[],['193 kg'],['Sec 47 NDPS Act'],['GANJA']
+FIR/2021/254/0084,2021-02-15,Vizianagaram,AP100015,Balaji Pillai,NDPL,306,493884,0.3,False,[],['306 liters'],['Sec 54 NDPS Act'],"['NDPL', 'ID_LIQUOR', 'DPL']"
+FIR/2024/073/0085,2024-05-23,Guntur,AP100015,Balaji Pillai,ID_LIQUOR,32,61376,0.3,False,[],['32 liters'],['Sec 23 AP Excise Act'],['ID_LIQUOR']
+FIR/2020/519/0086,2020-10-25,Kakinada,AP100015,Balaji Pillai,ID_LIQUOR,39,19968,0.3,False,[],['39 bottles'],['Sec 8(2) AP Excise Act'],['ID_LIQUOR']
+FIR/2021/068/0087,2021-09-28,NTR,AP100015,Balaji Pillai,DPL,205,223245,0.3,False,[],['205 liters'],[],['DPL']
+FIR/2020/171/0088,2020-02-16,Srikakulam,AP100016,Hari Goud,GANJA,492,530868,0.3,False,[],['492 kg'],['Sec 47 NDPS Act'],['GANJA']
+FIR/2024/916/0089,2024-01-15,Srikakulam,AP100016,Hari Goud,ID_LIQUOR,444,99900,0.3,False,[],['444 bottles'],['Sec 8(1) AP Excise Act'],[]
+FIR/2020/328/0090,2020-05-24,NTR,AP100016,Hari Goud,NDPL,384,709248,0.3,False,[],['384 liters'],['Sec 54 NDPS Act'],"['NDPL', 'ID_LIQUOR', 'DPL']"
+FIR/2023/312/0091,2023-06-26,Prakasam,AP100017,Venu Varma,GANJA,288,274752,0.9,True,[],['288 kg'],[],['GANJA']
+FIR/2021/010/0092,2021-09-08,Anakapalli,AP100017,Venu Varma,GANJA,17,26282,0.9,True,[],['17 kg'],['Sec 23 AP Excise Act'],['GANJA']
+FIR/2024/423/0093,2024-09-15,Anantapuramu,AP100017,Venu Varma,DPL,77,133287,0.3,False,[],['77 liters'],['Sec 54 NDPS Act'],"['ID_LIQUOR', 'DPL']"
+FIR/2020/949/0094,2020-11-02,Bapatla,AP100017,Venu Varma,GANJA,36,61416,0.3,False,[],['36 kg'],['Sec 15 AP Excise Act'],['GANJA']
+FIR/2021/549/0095,2021-07-11,Parvathipuram Manyam,AP100017,Venu Varma,DPL,60,111180,0.3,False,[],['60 bottles'],['Sec 23 AP Excise Act'],"['ID_LIQUOR', 'DPL']"
+FIR/2023/876/0096,2023-12-28,Chittoor,AP100018,Gopal Murthy,GANJA,30,9780,0.3,False,[],['30 kg'],['Sec 54 NDPS Act'],['GANJA']
+FIR/2020/455/0097,2020-12-10,Bapatla,AP100018,Gopal Murthy,SPURIOUS,137,265095,0.85,True,[],['137 liters'],['Sec 8(2) AP Excise Act'],['SPURIOUS']
+FIR/2024/931/0098,2024-11-09,Dr. B.R. Ambedkar Konaseema,AP100018,Gopal Murthy,DPL,207,252747,0.3,False,[],['207 bottles'],['Sec 15 AP Excise Act'],"['ID_LIQUOR', 'DPL']"
+FIR/2022/801/0099,2022-03-27,Eluru,AP100019,Venu Reddy,NDPL,132,237600,0.3,False,[],['132 liters'],['Sec 54 NDPS Act'],"['NDPL', 'DPL']"
+FIR/2023/786/0100,2023-07-30,Palnadu,AP100019,Venu Reddy,NDPL,20,37420,0.3,False,[],['20 liters'],[],"['NDPL', 'DPL']"
+FIR/2021/029/0101,2021-12-12,Srikakulam,AP100019,Venu Reddy,DPL,308,419496,0.3,False,[],['308 liters'],[],['DPL']
+FIR/2020/207/0102,2020-06-04,Alluri Sitharama Raju,AP100019,Venu Reddy,NDPL,124,69812,0.3,False,[],['124 liters'],['Sec 8(1) AP Excise Act'],"['NDPL', 'ID_LIQUOR', 'DPL']"
+FIR/2025/331/0103,2025-11-25,Sri Potti Sri Ramulu Nellore,AP100019,Venu Reddy,NDPL,196,108976,0.3,False,[],['196 liters'],['Sec 54 NDPS Act'],"['NDPL', 'ID_LIQUOR', 'DPL']"
+FIR/2023/989/0104,2023-04-21,Vizianagaram,AP100019,Venu Reddy,ID_LIQUOR,378,156114,0.3,False,[],['378 liters'],['Sec 8(2) AP Excise Act'],['ID_LIQUOR']
+FIR/2021/272/0105,2021-11-18,Eluru,AP100020,Krishna Chandra,DPL,425,466225,0.3,False,[],['425 liters'],[],['DPL']
+FIR/2021/819/0106,2021-02-19,Dr. B.R. Ambedkar Konaseema,AP100020,Krishna Chandra,ID_LIQUOR,408,347616,0.3,False,[],['408 bottles'],['Sec 8(1) AP Excise Act'],[]
+FIR/2020/442/0107,2020-11-03,NTR,AP100020,Krishna Chandra,NDPL,178,193842,0.3,False,[],['178 liters'],['Sec 8(1) AP Excise Act'],"['NDPL', 'DPL']"
+FIR/2026/861/0108,2026-01-21,Krishna,AP100020,Krishna Chandra,ID_LIQUOR,149,220520,0.3,False,[],['149 bottles'],['Sec 47 NDPS Act'],['ID_LIQUOR']
+FIR/2023/272/0109,2023-04-10,Visakhapatnam,AP100020,Krishna Chandra,NDPL,437,127167,0.3,False,[],['437 liters'],['Sec 8(2) AP Excise Act'],"['NDPL', 'DPL']"
+FIR/2021/995/0110,2021-09-11,Parvathipuram Manyam,AP100021,Anil Babu,SPURIOUS,346,112104,0.85,True,[],['346 liters'],['Sec 8(2) AP Excise Act'],['SPURIOUS']
+FIR/2025/515/0111,2025-04-28,Bapatla,AP100021,Anil Babu,GANJA,248,134416,0.9,True,[],['248 kg'],['Sec 47 NDPS Act'],['GANJA']
+FIR/2024/069/0112,2024-11-18,East Godavari,AP100021,Anil Babu,NDPL,80,159040,0.3,False,[],['80 liters'],['Sec 8(1) AP Excise Act'],"['NDPL', 'DPL']"
+FIR/2021/899/0113,2021-02-14,Visakhapatnam,AP100021,Anil Babu,NDPL,404,308656,0.3,False,[],['404 liters'],['Sec 8(2) AP Excise Act'],"['NDPL', 'ID_LIQUOR', 'DPL']"
+FIR/2022/311/0114,2022-08-31,Alluri Sitharama Raju,AP100021,Anil Babu,ID_LIQUOR,248,427304,0.3,False,[],['248 bottles'],['Sec 47 NDPS Act'],[]
+FIR/2024/528/0115,2024-12-14,East Godavari,AP100022,Kishore Raju,NDPL,384,634752,0.3,False,[],['384 liters'],[],"['NDPL', 'DPL']"
+FIR/2022/281/0116,2022-04-02,Dr. B.R. Ambedkar Konaseema,AP100022,Kishore Raju,NDPL,132,91740,0.3,False,[],['132 liters'],['Sec 8(2) AP Excise Act'],"['NDPL', 'ID_LIQUOR', 'DPL']"
+FIR/2023/799/0117,2023-11-11,Srikakulam,AP100022,Kishore Raju,SPURIOUS,388,591700,0.85,True,[],['388 liters'],['Sec 54 NDPS Act'],['SPURIOUS']
+FIR/2020/730/0118,2020-02-06,Anantapuramu,AP100022,Kishore Raju,NDPL,336,358512,0.3,False,[],['336 liters'],['Sec 23 AP Excise Act'],"['NDPL', 'DPL']"
+FIR/2025/864/0119,2025-11-02,Dr. B.R. Ambedkar Konaseema,AP100022,Kishore Raju,ID_LIQUOR,208,294528,0.3,False,[],['208 liters'],['Sec 8(1) AP Excise Act'],['ID_LIQUOR']
+FIR/2023/306/0120,2023-02-06,Eluru,AP100022,Kishore Raju,NDPL,446,710924,0.3,False,[],['446 liters'],[],"['NDPL', 'DPL']"
+FIR/2024/352/0121,2024-09-10,Chittoor,AP100022,Kishore Raju,ID_LIQUOR,382,494308,0.3,False,[],['382 liters'],['Sec 8(2) AP Excise Act'],['ID_LIQUOR']
+FIR/2022/935/0122,2022-01-11,Guntur,AP100022,Kishore Raju,NDPL,246,203688,0.3,False,[],['246 liters'],['Sec 23 AP Excise Act'],"['NDPL', 'DPL']"
+FIR/2021/513/0123,2021-04-27,Anantapuramu,AP100023,Ravi Swamy,ID_LIQUOR,448,273280,0.3,False,[],['448 bottles'],['Sec 54 NDPS Act'],['ID_LIQUOR']
+FIR/2020/780/0124,2020-11-27,Anantapuramu,AP100023,Ravi Swamy,GANJA,328,171872,0.9,True,[],['328 kg'],['Sec 23 AP Excise Act'],['GANJA']
+FIR/2024/914/0125,2024-10-23,Anantapuramu,AP100023,Ravi Swamy,ID_LIQUOR,7,13972,0.3,False,[],['7 bottles'],['Sec 8(2) AP Excise Act'],['ID_LIQUOR']
+FIR/2021/445/0126,2021-11-15,Kurnool,AP100023,Ravi Swamy,SPURIOUS,157,141457,0.3,False,[],['157 liters'],['Sec 47 NDPS Act'],['SPURIOUS']
+FIR/2021/812/0127,2021-06-21,East Godavari,AP100023,Ravi Swamy,NDPL,16,24608,0.3,False,[],['16 liters'],['Sec 8(1) AP Excise Act'],"['NDPL', 'DPL']"
+FIR/2025/679/0128,2025-04-27,Anakapalli,AP100024,Balaji Naidu,ID_LIQUOR,110,48510,0.3,False,[],['110 bottles'],['Sec 54 NDPS Act'],[]
+FIR/2022/933/0129,2022-12-13,Dr. B.R. Ambedkar Konaseema,AP100024,Balaji Naidu,NDPL,108,206280,0.3,False,[],['108 liters'],['Sec 47 NDPS Act'],"['NDPL', 'ID_LIQUOR', 'DPL']"
+FIR/2021/833/0130,2021-02-18,Krishna,AP100024,Balaji Naidu,ID_LIQUOR,123,53751,0.3,False,[],['123 bottles'],['Sec 15 AP Excise Act'],['ID_LIQUOR']
+FIR/2024/410/0131,2024-01-04,Kurnool,AP100025,Naresh Rao,NDPL,142,140438,0.3,False,[],['142 liters'],[],"['NDPL', 'DPL']"
+FIR/2020/389/0132,2020-08-28,Srikakulam,AP100025,Naresh Rao,NDPL,218,428588,0.3,False,[],['218 liters'],['Sec 8(1) AP Excise Act'],"['NDPL', 'ID_LIQUOR', 'DPL']"
+FIR/2022/742/0133,2022-12-07,Eluru,AP100025,Naresh Rao,NDPL,11,18568,0.3,False,[],['11 liters'],[],"['NDPL', 'DPL']"
+FIR/2020/077/0134,2020-08-11,Parvathipuram Manyam,AP100025,Naresh Rao,GANJA,483,423591,0.9,True,[],['483 kg'],['Sec 23 AP Excise Act'],['GANJA']
+FIR/2022/510/0135,2022-08-20,Parvathipuram Manyam,AP100025,Naresh Rao,ID_LIQUOR,232,238032,0.3,False,[],['232 liters'],['Sec 8(1) AP Excise Act'],['ID_LIQUOR']
+FIR/2023/837/0136,2023-06-01,Tirupati,AP100025,Naresh Rao,NDPL,110,103840,0.3,False,[],['110 liters'],[],"['NDPL', 'DPL']"
+FIR/2023/761/0137,2023-04-10,NTR,AP100025,Naresh Rao,ID_LIQUOR,196,284396,0.3,False,[],['196 bottles'],['Sec 54 NDPS Act'],[]
+FIR/2022/127/0138,2022-02-19,Anakapalli,AP100025,Naresh Rao,GANJA,60,92880,0.3,False,[],['60 kg'],['Sec 15 AP Excise Act'],['GANJA']
+FIR/2024/178/0139,2024-11-07,Dr. B.R. Ambedkar Konaseema,AP100026,Vijay Babu,NDPL,252,250236,0.3,False,[],['252 liters'],[],"['NDPL', 'DPL']"
+FIR/2022/617/0140,2022-10-13,Krishna,AP100026,Vijay Babu,DPL,498,404376,0.3,False,[],['498 liters'],['Sec 47 NDPS Act'],"['ID_LIQUOR', 'DPL']"
+FIR/2022/666/0141,2022-05-08,Palnadu,AP100026,Vijay Babu,NDPL,153,200583,0.3,False,[],['153 liters'],['Sec 54 NDPS Act'],"['NDPL', 'DPL']"
+FIR/2024/536/0142,2024-09-05,Kakinada,AP100026,Vijay Babu,SPURIOUS,462,835296,0.3,False,[],['462 liters'],['Sec 8(1) AP Excise Act'],['SPURIOUS']
+FIR/2022/758/0143,2022-04-15,Parvathipuram Manyam,AP100026,Vijay Babu,GANJA,21,38451,0.3,False,[],['21 kg'],['Sec 47 NDPS Act'],['GANJA']
+FIR/2023/892/0144,2023-07-04,NTR,AP100026,Vijay Babu,DPL,11,14509,0.3,False,[],['11 liters'],[],['DPL']
+FIR/2020/134/0145,2020-11-01,Srikakulam,AP100026,Vijay Babu,DPL,381,327660,0.3,False,[],['381 liters'],[],['DPL']
+FIR/2023/550/0146,2023-07-25,Tirupati,AP100026,Vijay Babu,NDPL,494,395694,0.3,False,[],['494 liters'],['Sec 23 AP Excise Act'],"['NDPL', 'DPL']"
+FIR/2023/699/0147,2023-11-18,Kurnool,AP100027,Raju Raju,NDPL,468,856440,0.3,False,[],['468 liters'],[],"['NDPL', 'DPL']"
+FIR/2024/085/0148,2024-03-15,Tirupati,AP100027,Raju Raju,DPL,233,415439,0.3,False,[],['233 liters'],['Sec 15 AP Excise Act'],"['ID_LIQUOR', 'DPL']"
+FIR/2022/760/0149,2022-05-23,Kakinada,AP100027,Raju Raju,SPURIOUS,432,149904,0.95,True,[],['432 liters'],[],['SPURIOUS']
+FIR/2020/462/0150,2020-08-10,Srikakulam,AP100027,Raju Raju,NDPL,290,438770,0.3,False,[],['290 liters'],[],"['NDPL', 'DPL']"
+FIR/2021/842/0151,2021-03-10,Guntur,AP100027,Raju Raju,DPL,159,205428,0.3,False,[],['159 liters'],['Sec 8(1) AP Excise Act'],"['ID_LIQUOR', 'DPL']"
+FIR/2024/404/0152,2024-03-08,NTR,AP100027,Raju Raju,NDPL,452,687944,0.3,False,[],['452 liters'],['Sec 8(1) AP Excise Act'],"['NDPL', 'ID_LIQUOR', 'DPL']"
+FIR/2022/563/0153,2022-03-06,Visakhapatnam,AP100027,Raju Raju,GANJA,348,483372,0.9,True,[],['348 kg'],['Sec 8(1) AP Excise Act'],['GANJA']
+FIR/2020/157/0154,2020-10-12,East Godavari,AP100027,Raju Raju,ID_LIQUOR,253,178112,0.3,False,[],['253 bottles'],['Sec 15 AP Excise Act'],[]
+FIR/2025/084/0155,2025-05-19,Kurnool,AP100028,Rajesh Varma,GANJA,188,91368,0.9,True,[],['188 kg'],[],['GANJA']
+FIR/2020/565/0156,2020-03-17,Tirupati,AP100028,Rajesh Varma,NDPL,20,35620,0.3,False,[],['20 liters'],['Sec 8(1) AP Excise Act'],"['NDPL', 'ID_LIQUOR', 'DPL']"
+FIR/2024/701/0157,2024-06-13,Sri Potti Sri Ramulu Nellore,AP100028,Rajesh Varma,ID_LIQUOR,10,11900,0.3,False,[],['10 bottles'],['Sec 54 NDPS Act'],[]
+FIR/2022/903/0158,2022-08-16,YSR,AP100028,Rajesh Varma,ID_LIQUOR,110,81290,0.3,False,[],['110 bottles'],['Sec 8(1) AP Excise Act'],[]
+FIR/2020/499/0159,2020-11-14,Tirupati,AP100028,Rajesh Varma,SPURIOUS,197,41961,0.3,False,[],['197 liters'],['Sec 23 AP Excise Act'],['SPURIOUS']
+FIR/2023/425/0160,2023-02-24,East Godavari,AP100028,Rajesh Varma,ID_LIQUOR,100,118600,0.3,False,[],['100 liters'],['Sec 23 AP Excise Act'],['ID_LIQUOR']
+FIR/2020/913/0161,2020-04-01,West Godavari,AP100028,Rajesh Varma,GANJA,70,99890,0.9,True,[],['70 kg'],[],['GANJA']
+FIR/2025/187/0162,2025-04-14,Anantapuramu,AP100028,Rajesh Varma,NDPL,117,39780,0.3,False,[],['117 liters'],['Sec 15 AP Excise Act'],"['NDPL', 'ID_LIQUOR', 'DPL']"
+FIR/2025/615/0163,2025-08-27,Kakinada,AP100029,Satish Pillai,ID_LIQUOR,428,764408,0.3,False,[],['428 bottles'],['Sec 23 AP Excise Act'],[]
+FIR/2022/858/0164,2022-07-28,Nandyal,AP100029,Satish Pillai,ID_LIQUOR,409,193866,0.3,False,[],['409 bottles'],['Sec 15 AP Excise Act'],['ID_LIQUOR']
+FIR/2024/533/0165,2024-07-31,Krishna,AP100029,Satish Pillai,GANJA,7,7504,0.9,True,[],['7 kg'],[],['GANJA']
+FIR/2023/573/0166,2023-02-02,Kakinada,AP100029,Satish Pillai,ID_LIQUOR,391,762841,0.3,False,[],['391 bottles'],['Sec 23 AP Excise Act'],[]
+FIR/2023/006/0167,2023-10-18,Nandyal,AP100030,Ashok Naidu,ID_LIQUOR,319,371635,0.3,False,[],['319 bottles'],['Sec 54 NDPS Act'],['ID_LIQUOR']
+FIR/2020/612/0168,2020-06-03,Alluri Sitharama Raju,AP100030,Ashok Naidu,ID_LIQUOR,481,887926,0.3,False,[],['481 bottles'],['Sec 15 AP Excise Act'],['ID_LIQUOR']
+FIR/2021/799/0169,2021-11-25,Kakinada,AP100030,Ashok Naidu,SPURIOUS,189,64260,0.95,True,[],['189 liters'],[],['SPURIOUS']
+FIR/2023/417/0170,2023-02-06,West Godavari,AP100030,Ashok Naidu,ID_LIQUOR,498,362046,0.3,False,[],['498 liters'],['Sec 23 AP Excise Act'],['ID_LIQUOR']
+FIR/2022/494/0171,2022-09-23,Parvathipuram Manyam,AP100031,Anil Goud,ID_LIQUOR,497,332990,0.3,False,[],['497 liters'],['Sec 15 AP Excise Act'],['ID_LIQUOR']
+FIR/2022/488/0172,2022-12-14,West Godavari,AP100031,Anil Goud,GANJA,52,31616,0.3,False,[],['52 kg'],['Sec 15 AP Excise Act'],['GANJA']
+FIR/2022/505/0173,2022-10-19,Dr. B.R. Ambedkar Konaseema,AP100031,Anil Goud,NDPL,187,257312,0.3,False,[],['187 liters'],[],"['NDPL', 'DPL']"
+FIR/2021/404/0174,2021-06-09,Eluru,AP100031,Anil Goud,NDPL,414,470304,0.3,False,[],['414 liters'],['Sec 15 AP Excise Act'],"['NDPL', 'DPL']"
+FIR/2022/243/0175,2022-05-13,Chittoor,AP100031,Anil Goud,NDPL,56,97440,0.3,False,[],['56 liters'],['Sec 47 NDPS Act'],"['NDPL', 'DPL']"
+FIR/2022/201/0176,2022-07-25,Dr. B.R. Ambedkar Konaseema,AP100031,Anil Goud,SPURIOUS,374,725186,0.85,True,[],['374 liters'],['Sec 47 NDPS Act'],['SPURIOUS']
+FIR/2020/099/0177,2020-07-14,Chittoor,AP100031,Anil Goud,SPURIOUS,358,373394,0.95,True,[],['358 liters'],[],['SPURIOUS']
+FIR/2025/149/0178,2025-09-21,Anantapuramu,AP100032,Kiran Krishnamurthy,ID_LIQUOR,233,207370,0.3,False,[],['233 bottles'],['Sec 8(2) AP Excise Act'],['ID_LIQUOR']
+FIR/2023/800/0179,2023-07-08,Prakasam,AP100032,Kiran Krishnamurthy,ID_LIQUOR,154,215908,0.3,False,[],['154 bottles'],['Sec 54 NDPS Act'],['ID_LIQUOR']
+FIR/2022/098/0180,2022-08-19,Kakinada,AP100032,Kiran Krishnamurthy,NDPL,486,179820,0.3,False,[],['486 liters'],['Sec 54 NDPS Act'],"['NDPL', 'ID_LIQUOR', 'DPL']"
+FIR/2023/882/0181,2023-03-09,Kurnool,AP100032,Kiran Krishnamurthy,NDPL,69,79764,0.3,False,[],['69 liters'],['Sec 23 AP Excise Act'],"['NDPL', 'DPL']"
+FIR/2025/931/0182,2025-02-13,Eluru,AP100032,Kiran Krishnamurthy,ID_LIQUOR,330,170940,0.3,False,[],['330 liters'],['Sec 8(1) AP Excise Act'],['ID_LIQUOR']
+FIR/2020/612/0183,2020-02-04,Anakapalli,AP100033,Krishna Yadav,ID_LIQUOR,489,261126,0.3,False,[],['489 bottles'],['Sec 15 AP Excise Act'],['ID_LIQUOR']
+FIR/2022/829/0184,2022-09-08,Tirupati,AP100033,Krishna Yadav,ID_LIQUOR,418,473176,0.3,False,[],['418 liters'],['Sec 54 NDPS Act'],['ID_LIQUOR']
+FIR/2021/745/0185,2021-09-15,NTR,AP100033,Krishna Yadav,ID_LIQUOR,16,28944,0.3,False,[],['16 liters'],['Sec 23 AP Excise Act'],['ID_LIQUOR']
+FIR/2021/837/0186,2021-08-21,NTR,AP100033,Krishna Yadav,NDPL,402,445014,0.3,False,[],['402 liters'],['Sec 15 AP Excise Act'],"['NDPL', 'ID_LIQUOR', 'DPL']"
+FIR/2025/746/0187,2025-11-04,Kakinada,AP100033,Krishna Yadav,GANJA,247,75582,0.9,True,[],['247 kg'],[],['GANJA']
+FIR/2023/487/0188,2023-02-04,Bapatla,AP100034,Mohan Varma,NDPL,207,368046,0.3,False,[],['207 liters'],['Sec 23 AP Excise Act'],"['NDPL', 'DPL']"
+FIR/2020/325/0189,2020-09-02,East Godavari,AP100034,Mohan Varma,SPURIOUS,335,585915,0.95,True,[],['335 liters'],[],['SPURIOUS']
+FIR/2024/502/0190,2024-01-07,Alluri Sitharama Raju,AP100034,Mohan Varma,SPURIOUS,133,252966,0.3,False,[],['133 liters'],['Sec 8(2) AP Excise Act'],['SPURIOUS']
+FIR/2022/905/0191,2022-12-14,NTR,AP100035,Narasimha Raju,ID_LIQUOR,237,308811,0.3,False,[],['237 liters'],['Sec 8(2) AP Excise Act'],['ID_LIQUOR']
+FIR/2023/183/0192,2023-03-05,Prakasam,AP100035,Narasimha Raju,SPURIOUS,333,397602,0.95,True,[],['333 liters'],[],['SPURIOUS']
+FIR/2022/672/0193,2022-11-14,Tirupati,AP100035,Narasimha Raju,ID_LIQUOR,118,124018,0.3,False,[],['118 liters'],['Sec 8(1) AP Excise Act'],['ID_LIQUOR']
+FIR/2020/545/0194,2020-10-15,Dr. B.R. Ambedkar Konaseema,AP100035,Narasimha Raju,NDPL,44,59092,0.3,False,[],['44 liters'],[],"['NDPL', 'DPL']"
+FIR/2024/547/0195,2024-10-15,Visakhapatnam,AP100036,Prasad Kadam,GANJA,410,377610,0.3,False,[],['410 kg'],['Sec 23 AP Excise Act'],['GANJA']
+FIR/2023/261/0196,2023-08-17,Palnadu,AP100036,Prasad Kadam,SPURIOUS,293,416060,0.85,True,[],['293 liters'],['Sec 8(1) AP Excise Act'],['SPURIOUS']
+FIR/2022/585/0197,2022-05-29,Prakasam,AP100036,Prasad Kadam,DPL,400,110800,0.3,False,[],['400 bottles'],['Sec 54 NDPS Act'],"['ID_LIQUOR', 'DPL']"
+FIR/2022/752/0198,2022-10-20,West Godavari,AP100036,Prasad Kadam,GANJA,420,342300,0.9,True,[],['420 kg'],['Sec 47 NDPS Act'],['GANJA']
+FIR/2024/650/0199,2024-11-13,YSR,AP100036,Prasad Kadam,ID_LIQUOR,450,370800,0.3,False,[],['450 liters'],['Sec 23 AP Excise Act'],['ID_LIQUOR']
+FIR/2022/590/0200,2022-06-23,Vizianagaram,AP100036,Prasad Kadam,ID_LIQUOR,349,128781,0.3,False,[],['349 liters'],['Sec 54 NDPS Act'],['ID_LIQUOR']
+FIR/2024/201/0201,2024-11-14,Parvathipuram Manyam,AP100037,Suresh Pillai,ID_LIQUOR,71,97909,0.3,False,[],['71 bottles'],['Sec 23 AP Excise Act'],[]
+FIR/2023/823/0202,2023-11-12,Palnadu,AP100037,Suresh Pillai,NDPL,17,16405,0.3,False,[],['17 liters'],['Sec 47 NDPS Act'],"['NDPL', 'ID_LIQUOR', 'DPL']"
+FIR/2021/340/0203,2021-08-27,Dr. B.R. Ambedkar Konaseema,AP100037,Suresh Pillai,DPL,12,17700,0.3,False,[],['12 liters'],[],['DPL']
+FIR/2023/677/0204,2023-03-09,East Godavari,AP100038,Dinesh Krishnamurthy,NDPL,321,314259,0.3,False,[],['321 liters'],['Sec 47 NDPS Act'],"['NDPL', 'DPL']"
+FIR/2020/313/0205,2020-12-26,Srikakulam,AP100038,Dinesh Krishnamurthy,SPURIOUS,261,213759,0.3,False,[],['261 liters'],['Sec 15 AP Excise Act'],['SPURIOUS']
+FIR/2020/392/0206,2020-04-30,NTR,AP100038,Dinesh Krishnamurthy,ID_LIQUOR,120,172680,0.3,False,[],['120 bottles'],['Sec 23 AP Excise Act'],['ID_LIQUOR']
+FIR/2026/139/0207,2026-01-26,Kakinada,AP100038,Dinesh Krishnamurthy,NDPL,446,598086,0.3,False,[],['446 liters'],['Sec 23 AP Excise Act'],"['NDPL', 'ID_LIQUOR', 'DPL']"
+FIR/2020/842/0208,2020-04-30,Parvathipuram Manyam,AP100038,Dinesh Krishnamurthy,GANJA,455,345800,0.9,True,[],['455 kg'],['Sec 15 AP Excise Act'],['GANJA']
+FIR/2022/705/0209,2022-12-29,Palnadu,AP100039,Ravi Murthy,GANJA,318,614376,0.9,True,[],['318 kg'],['Sec 23 AP Excise Act'],['GANJA']
+FIR/2021/228/0210,2021-11-01,East Godavari,AP100039,Ravi Murthy,ID_LIQUOR,21,36771,0.3,False,[],['21 bottles'],['Sec 15 AP Excise Act'],[]
+FIR/2025/404/0211,2025-02-17,West Godavari,AP100039,Ravi Murthy,ID_LIQUOR,212,149036,0.3,False,[],['212 liters'],['Sec 8(2) AP Excise Act'],['ID_LIQUOR']
+FIR/2020/433/0212,2020-07-20,East Godavari,AP100040,Mohan Krishnamurthy,ID_LIQUOR,230,258750,0.3,False,[],['230 bottles'],['Sec 15 AP Excise Act'],['ID_LIQUOR']
+FIR/2026/730/0213,2026-02-16,Vizianagaram,AP100040,Mohan Krishnamurthy,SPURIOUS,216,82944,0.95,True,[],['216 liters'],[],['SPURIOUS']
+FIR/2025/627/0214,2025-01-14,Eluru,AP100040,Mohan Krishnamurthy,NDPL,48,46992,0.3,False,[],['48 liters'],['Sec 8(1) AP Excise Act'],"['NDPL', 'DPL']"
+FIR/2022/296/0215,2022-01-02,Parvathipuram Manyam,AP100040,Mohan Krishnamurthy,GANJA,31,22258,0.3,False,[],['31 kg'],['Sec 15 AP Excise Act'],['GANJA']
+FIR/2025/007/0216,2025-07-14,West Godavari,AP100040,Mohan Krishnamurthy,NDPL,306,153918,0.3,False,[],['306 liters'],['Sec 54 NDPS Act'],"['NDPL', 'ID_LIQUOR', 'DPL']"
+FIR/2023/626/0217,2023-05-07,Prakasam,AP100040,Mohan Krishnamurthy,NDPL,30,41160,0.3,False,[],['30 liters'],[],"['NDPL', 'DPL']"
+FIR/2023/138/0218,2023-08-15,Sri Potti Sri Ramulu Nellore,AP100041,Satish Pillai,GANJA,424,616072,0.9,True,[],['424 kg'],['Sec 8(2) AP Excise Act'],['GANJA']
+FIR/2023/950/0219,2023-03-22,YSR,AP100041,Satish Pillai,SPURIOUS,439,635672,0.3,False,[],['439 liters'],['Sec 47 NDPS Act'],['SPURIOUS']
+FIR/2021/826/0220,2021-04-28,Alluri Sitharama Raju,AP100041,Satish Pillai,NDPL,414,343620,0.3,False,[],['414 liters'],['Sec 8(1) AP Excise Act'],"['NDPL', 'DPL']"
+FIR/2024/945/0221,2024-06-10,Alluri Sitharama Raju,AP100042,Anil Nair,ID_LIQUOR,320,586240,0.3,False,[],['320 bottles'],['Sec 8(2) AP Excise Act'],[]
+FIR/2026/579/0222,2026-01-08,Prakasam,AP100042,Anil Nair,ID_LIQUOR,406,526582,0.3,False,[],['406 bottles'],['Sec 15 AP Excise Act'],[]
+FIR/2020/120/0223,2020-05-07,Prakasam,AP100042,Anil Nair,ID_LIQUOR,325,534300,0.3,False,[],['325 bottles'],['Sec 8(1) AP Excise Act'],[]
+FIR/2022/797/0224,2022-08-31,Sri Potti Sri Ramulu Nellore,AP100042,Anil Nair,ID_LIQUOR,429,220935,0.3,False,[],['429 liters'],['Sec 47 NDPS Act'],['ID_LIQUOR']
+FIR/2021/471/0225,2021-08-09,Parvathipuram Manyam,AP100042,Anil Nair,GANJA,425,124950,0.9,True,[],['425 kg'],['Sec 8(1) AP Excise Act'],['GANJA']
+FIR/2023/280/0226,2023-08-07,East Godavari,AP100042,Anil Nair,GANJA,151,197961,0.3,False,[],['151 kg'],['Sec 47 NDPS Act'],['GANJA']
+FIR/2022/483/0227,2022-09-29,Srikakulam,AP100042,Anil Nair,GANJA,164,161540,0.3,False,[],['164 kg'],['Sec 8(1) AP Excise Act'],['GANJA']
+FIR/2024/547/0228,2024-12-31,Palnadu,AP100042,Anil Nair,SPURIOUS,164,136940,0.3,False,[],['164 liters'],['Sec 47 NDPS Act'],['SPURIOUS']
+FIR/2024/031/0229,2024-01-28,Chittoor,AP100043,Venkata Rao,ID_LIQUOR,363,331419,0.3,False,[],['363 liters'],['Sec 54 NDPS Act'],['ID_LIQUOR']
+FIR/2021/245/0230,2021-03-14,Prakasam,AP100043,Venkata Rao,GANJA,337,546277,0.9,True,[],['337 kg'],[],['GANJA']
+FIR/2021/611/0231,2021-12-09,Kakinada,AP100043,Venkata Rao,SPURIOUS,44,18568,0.85,True,[],['44 liters'],['Sec 54 NDPS Act'],['SPURIOUS']
+FIR/2021/677/0232,2021-01-05,East Godavari,AP100043,Venkata Rao,SPURIOUS,459,916164,0.85,True,[],['459 liters'],['Sec 8(1) AP Excise Act'],['SPURIOUS']
+FIR/2025/001/0233,2025-09-21,Chittoor,AP100043,Venkata Rao,SPURIOUS,441,412335,0.3,False,[],['441 liters'],['Sec 47 NDPS Act'],['SPURIOUS']
+FIR/2024/487/0234,2024-06-02,Eluru,AP100043,Venkata Rao,GANJA,369,733203,0.9,True,[],['369 kg'],['Sec 15 AP Excise Act'],['GANJA']
+FIR/2025/916/0235,2025-06-16,Kakinada,AP100043,Venkata Rao,GANJA,74,79254,0.9,True,[],['74 kg'],[],['GANJA']
+FIR/2022/276/0236,2022-07-13,Srikakulam,AP100044,Satish Naidu,ID_LIQUOR,314,135334,0.3,False,[],['314 bottles'],['Sec 8(2) AP Excise Act'],['ID_LIQUOR']
+FIR/2023/680/0237,2023-02-18,Kurnool,AP100044,Satish Naidu,DPL,45,67365,0.3,False,[],['45 liters'],['Sec 8(1) AP Excise Act'],"['ID_LIQUOR', 'DPL']"
+FIR/2020/297/0238,2020-02-14,Anantapuramu,AP100044,Satish Naidu,ID_LIQUOR,267,369528,0.3,False,[],['267 liters'],['Sec 15 AP Excise Act'],['ID_LIQUOR']
+FIR/2020/631/0239,2020-04-21,Guntur,AP100044,Satish Naidu,GANJA,47,80511,0.3,False,[],['47 kg'],['Sec 23 AP Excise Act'],['GANJA']
+FIR/2022/610/0240,2022-08-25,Anantapuramu,AP100044,Satish Naidu,GANJA,414,503010,0.9,True,[],['414 kg'],['Sec 8(1) AP Excise Act'],['GANJA']
+FIR/2022/054/0241,2022-05-13,Bapatla,AP100044,Satish Naidu,SPURIOUS,436,697164,0.3,False,[],['436 liters'],['Sec 47 NDPS Act'],['SPURIOUS']
+FIR/2025/653/0242,2025-01-12,Chittoor,AP100045,Murali Sharma,NDPL,166,123836,0.3,False,[],['166 liters'],['Sec 8(1) AP Excise Act'],"['NDPL', 'DPL']"
+FIR/2022/852/0243,2022-03-09,Tirupati,AP100045,Murali Sharma,SPURIOUS,351,591435,0.3,False,[],['351 liters'],['Sec 54 NDPS Act'],['SPURIOUS']
+FIR/2022/385/0244,2022-06-07,Palnadu,AP100045,Murali Sharma,NDPL,67,91053,0.3,False,[],['67 liters'],['Sec 54 NDPS Act'],"['NDPL', 'DPL']"
+FIR/2020/789/0245,2020-11-06,Eluru,AP100045,Murali Sharma,SPURIOUS,477,420237,0.3,False,[],['477 liters'],['Sec 47 NDPS Act'],['SPURIOUS']
+FIR/2022/224/0246,2022-04-01,Palnadu,AP100045,Murali Sharma,ID_LIQUOR,96,33024,0.3,False,[],['96 bottles'],['Sec 54 NDPS Act'],[]
+FIR/2020/528/0247,2020-01-04,Sri Potti Sri Ramulu Nellore,AP100045,Murali Sharma,NDPL,204,240516,0.3,False,[],['204 liters'],[],"['NDPL', 'DPL']"
+FIR/2025/093/0248,2025-05-28,Visakhapatnam,AP100046,Ramesh Chandra,DPL,279,156519,0.3,False,[],['279 liters'],['Sec 47 NDPS Act'],"['ID_LIQUOR', 'DPL']"
+FIR/2021/144/0249,2021-03-13,Eluru,AP100046,Ramesh Chandra,SPURIOUS,188,342724,0.85,True,[],['188 liters'],['Sec 15 AP Excise Act'],['SPURIOUS']
+FIR/2020/684/0250,2020-03-08,Visakhapatnam,AP100046,Ramesh Chandra,GANJA,33,16137,0.3,False,[],['33 kg'],['Sec 47 NDPS Act'],['GANJA']
+FIR/2021/175/0251,2021-06-18,Visakhapatnam,AP100046,Ramesh Chandra,GANJA,328,614672,0.9,True,[],['328 kg'],[],['GANJA']
+FIR/2024/141/0252,2024-10-11,Prakasam,AP100046,Ramesh Chandra,GANJA,352,267520,0.9,True,[],['352 kg'],['Sec 15 AP Excise Act'],['GANJA']
+FIR/2022/017/0253,2022-09-24,Bapatla,AP100046,Ramesh Chandra,NDPL,73,15622,0.3,False,[],['73 liters'],['Sec 8(2) AP Excise Act'],"['NDPL', 'DPL']"
+FIR/2023/735/0254,2023-01-14,Tirupati,AP100047,Kishore Varma,NDPL,215,288530,0.3,False,[],['215 liters'],[],"['NDPL', 'DPL']"
+FIR/2026/702/0255,2026-01-19,Tirupati,AP100047,Kishore Varma,ID_LIQUOR,242,294756,0.3,False,[],['242 bottles'],['Sec 54 NDPS Act'],['ID_LIQUOR']
+FIR/2022/181/0256,2022-10-26,Prakasam,AP100047,Kishore Varma,NDPL,417,589221,0.3,False,[],['417 liters'],['Sec 15 AP Excise Act'],"['NDPL', 'ID_LIQUOR', 'DPL']"
+FIR/2023/076/0257,2023-08-28,West Godavari,AP100047,Kishore Varma,GANJA,126,142506,0.9,True,[],['126 kg'],['Sec 54 NDPS Act'],['GANJA']
+FIR/2023/470/0258,2023-01-09,East Godavari,AP100048,Ramesh Prasad,SPURIOUS,70,105420,0.3,False,[],['70 liters'],['Sec 8(2) AP Excise Act'],['SPURIOUS']
+FIR/2025/253/0259,2025-06-26,East Godavari,AP100048,Ramesh Prasad,GANJA,247,51870,0.3,False,[],['247 kg'],['Sec 15 AP Excise Act'],['GANJA']
+FIR/2024/013/0260,2024-06-03,Anantapuramu,AP100048,Ramesh Prasad,ID_LIQUOR,425,274550,0.3,False,[],['425 bottles'],['Sec 8(2) AP Excise Act'],['ID_LIQUOR']
+FIR/2023/142/0261,2023-06-02,Srikakulam,AP100048,Ramesh Prasad,ID_LIQUOR,240,436080,0.3,False,[],['240 liters'],['Sec 8(1) AP Excise Act'],['ID_LIQUOR']
+FIR/2023/590/0262,2023-09-25,Tirupati,AP100049,Rajesh Pillai,NDPL,156,56940,0.3,False,[],['156 liters'],[],"['NDPL', 'DPL']"
+FIR/2024/575/0263,2024-02-06,Kurnool,AP100049,Rajesh Pillai,NDPL,25,22125,0.3,False,[],['25 liters'],[],"['NDPL', 'DPL']"
+FIR/2022/434/0264,2022-05-09,Parvathipuram Manyam,AP100049,Rajesh Pillai,DPL,394,177694,0.3,False,[],['394 liters'],['Sec 23 AP Excise Act'],"['ID_LIQUOR', 'DPL']"
+FIR/2024/090/0265,2024-02-16,Nandyal,AP100049,Rajesh Pillai,ID_LIQUOR,489,209781,0.3,False,[],['489 bottles'],['Sec 54 NDPS Act'],['ID_LIQUOR']
+FIR/2024/022/0266,2024-09-02,Kakinada,AP100049,Rajesh Pillai,NDPL,482,502726,0.3,False,[],['482 liters'],['Sec 23 AP Excise Act'],"['NDPL', 'DPL']"
+FIR/2025/789/0267,2025-02-18,Guntur,AP100049,Rajesh Pillai,ID_LIQUOR,72,56304,0.3,False,[],['72 liters'],['Sec 47 NDPS Act'],['ID_LIQUOR']
+FIR/2021/589/0268,2021-12-19,Dr. B.R. Ambedkar Konaseema,AP100049,Rajesh Pillai,NDPL,359,324536,0.3,False,[],['359 liters'],[],"['NDPL', 'DPL']"
+FIR/2020/560/0269,2020-04-12,Chittoor,AP100049,Rajesh Pillai,ID_LIQUOR,398,654312,0.3,False,[],['398 liters'],['Sec 23 AP Excise Act'],['ID_LIQUOR']
+FIR/2024/120/0270,2024-12-15,Prakasam,AP100050,Srikanth Varma,GANJA,62,19344,0.9,True,[],['62 kg'],[],['GANJA']
+FIR/2023/525/0271,2023-02-12,East Godavari,AP100050,Srikanth Varma,GANJA,47,44133,0.3,False,[],['47 kg'],['Sec 8(1) AP Excise Act'],['GANJA']
+FIR/2023/823/0272,2023-11-13,Sri Potti Sri Ramulu Nellore,AP100050,Srikanth Varma,NDPL,233,244184,0.3,False,[],['233 liters'],['Sec 8(1) AP Excise Act'],"['NDPL', 'ID_LIQUOR', 'DPL']"
+FIR/2025/425/0273,2025-11-21,Prakasam,AP100050,Srikanth Varma,ID_LIQUOR,482,917728,0.3,False,[],['482 bottles'],['Sec 8(1) AP Excise Act'],[]
+FIR/2023/979/0274,2023-05-29,Anantapuramu,AP100050,Srikanth Varma,GANJA,383,462281,0.3,False,[],['383 kg'],['Sec 15 AP Excise Act'],['GANJA']
+FIR/2024/838/0275,2024-01-21,Bapatla,AP100050,Srikanth Varma,SPURIOUS,294,336336,0.3,False,[],['294 liters'],['Sec 15 AP Excise Act'],['SPURIOUS']
+FIR/2023/188/0276,2023-12-29,East Godavari,AP100050,Srikanth Varma,ID_LIQUOR,154,83468,0.3,False,[],['154 liters'],['Sec 8(1) AP Excise Act'],['ID_LIQUOR']
+FIR/2024/382/0277,2024-01-24,Visakhapatnam,AP100051,Ramesh Sharma,SPURIOUS,301,160433,0.95,True,[],['301 liters'],[],['SPURIOUS']
+FIR/2025/120/0278,2025-11-23,NTR,AP100051,Ramesh Sharma,NDPL,287,339234,0.3,False,[],['287 liters'],['Sec 54 NDPS Act'],"['NDPL', 'ID_LIQUOR', 'DPL']"
+FIR/2023/146/0279,2023-11-02,Srikakulam,AP100051,Ramesh Sharma,ID_LIQUOR,160,100640,0.3,False,[],['160 liters'],['Sec 8(2) AP Excise Act'],['ID_LIQUOR']
+FIR/2025/061/0280,2025-06-06,Parvathipuram Manyam,AP100051,Ramesh Sharma,NDPL,26,46852,0.3,False,[],['26 liters'],[],"['NDPL', 'DPL']"
+FIR/2020/876/0281,2020-04-29,Guntur,AP100051,Ramesh Sharma,SPURIOUS,438,729270,0.95,True,[],['438 liters'],[],['SPURIOUS']
+FIR/2022/110/0282,2022-05-26,Tirupati,AP100051,Ramesh Sharma,NDPL,248,106888,0.3,False,[],['248 liters'],['Sec 47 NDPS Act'],"['NDPL', 'ID_LIQUOR', 'DPL']"
+FIR/2024/468/0283,2024-01-19,Anakapalli,AP100051,Ramesh Sharma,ID_LIQUOR,290,230550,0.3,False,[],['290 bottles'],['Sec 54 NDPS Act'],[]
+FIR/2025/411/0284,2025-07-06,Kakinada,AP100051,Ramesh Sharma,NDPL,207,355626,0.3,False,[],['207 liters'],['Sec 15 AP Excise Act'],"['NDPL', 'ID_LIQUOR', 'DPL']"
+FIR/2024/596/0285,2024-07-13,Visakhapatnam,AP100052,Anil Krishnamurthy,GANJA,434,541198,0.9,True,[],['434 kg'],['Sec 15 AP Excise Act'],['GANJA']
+FIR/2022/996/0286,2022-08-03,Eluru,AP100052,Anil Krishnamurthy,ID_LIQUOR,20,31060,0.3,False,[],['20 bottles'],['Sec 8(2) AP Excise Act'],[]
+FIR/2025/033/0287,2025-07-01,Tirupati,AP100052,Anil Krishnamurthy,SPURIOUS,282,124926,0.85,True,[],['282 liters'],['Sec 47 NDPS Act'],['SPURIOUS']
+FIR/2021/733/0288,2021-12-25,NTR,AP100052,Anil Krishnamurthy,NDPL,445,522430,0.3,False,[],['445 liters'],[],"['NDPL', 'DPL']"
+FIR/2024/358/0289,2024-03-27,Palnadu,AP100052,Anil Krishnamurthy,ID_LIQUOR,185,326895,0.3,False,[],['185 bottles'],['Sec 47 NDPS Act'],[]
+FIR/2020/068/0290,2020-08-19,Kakinada,AP100052,Anil Krishnamurthy,ID_LIQUOR,131,71657,0.3,False,[],['131 bottles'],['Sec 23 AP Excise Act'],['ID_LIQUOR']
+FIR/2025/400/0291,2025-10-09,YSR,AP100052,Anil Krishnamurthy,GANJA,15,18435,0.3,False,[],['15 kg'],['Sec 54 NDPS Act'],['GANJA']
+FIR/2020/824/0292,2020-11-04,Dr. B.R. Ambedkar Konaseema,AP100053,Naresh Sharma,SPURIOUS,114,155040,0.3,False,[],['114 liters'],['Sec 47 NDPS Act'],['SPURIOUS']
+FIR/2023/528/0293,2023-05-21,Tirupati,AP100053,Naresh Sharma,NDPL,226,312106,0.3,False,[],['226 liters'],['Sec 54 NDPS Act'],"['NDPL', 'DPL']"
+FIR/2024/765/0294,2024-11-11,Bapatla,AP100053,Naresh Sharma,SPURIOUS,325,354575,0.95,True,[],['325 liters'],[],['SPURIOUS']
+FIR/2023/029/0295,2023-03-21,Eluru,AP100053,Naresh Sharma,ID_LIQUOR,136,37400,0.3,False,[],['136 bottles'],['Sec 54 NDPS Act'],['ID_LIQUOR']
+FIR/2023/057/0296,2023-02-11,Kakinada,AP100053,Naresh Sharma,GANJA,95,136040,0.3,False,[],['95 kg'],['Sec 54 NDPS Act'],['GANJA']
+FIR/2021/124/0297,2021-01-04,Chittoor,AP100053,Naresh Sharma,SPURIOUS,436,366676,0.95,True,[],['436 liters'],[],['SPURIOUS']
+FIR/2021/717/0298,2021-12-18,East Godavari,AP100054,Siva Kadam,NDPL,230,245410,0.3,False,[],['230 liters'],['Sec 15 AP Excise Act'],"['NDPL', 'DPL']"
+FIR/2024/679/0299,2024-02-15,Dr. B.R. Ambedkar Konaseema,AP100054,Siva Kadam,ID_LIQUOR,15,27225,0.3,False,[],['15 bottles'],['Sec 54 NDPS Act'],[]
+FIR/2024/950/0300,2024-01-26,Nandyal,AP100054,Siva Kadam,DPL,67,25728,0.3,False,[],['67 bottles'],['Sec 8(1) AP Excise Act'],"['ID_LIQUOR', 'DPL']"
+FIR/2024/949/0301,2024-07-22,Nandyal,AP100054,Siva Kadam,ID_LIQUOR,145,289275,0.3,False,[],['145 liters'],['Sec 8(2) AP Excise Act'],['ID_LIQUOR']
+FIR/2026/646/0302,2026-02-21,Alluri Sitharama Raju,AP100055,Ashok Kumar,ID_LIQUOR,237,87216,0.3,False,[],['237 liters'],['Sec 54 NDPS Act'],['ID_LIQUOR']
+FIR/2024/847/0303,2024-08-07,Nandyal,AP100055,Ashok Kumar,SPURIOUS,236,229392,0.3,False,[],['236 liters'],['Sec 15 AP Excise Act'],['SPURIOUS']
+FIR/2022/615/0304,2022-07-25,Kakinada,AP100055,Ashok Kumar,SPURIOUS,106,135256,0.95,True,[],['106 liters'],[],['SPURIOUS']
+FIR/2022/615/0305,2022-02-19,Dr. B.R. Ambedkar Konaseema,AP100056,Ramesh Yadav,GANJA,152,75696,0.9,True,[],['152 kg'],['Sec 54 NDPS Act'],['GANJA']
+FIR/2025/731/0306,2025-02-19,Kurnool,AP100056,Ramesh Yadav,ID_LIQUOR,245,74970,0.3,False,[],['245 bottles'],['Sec 23 AP Excise Act'],[]
+FIR/2024/267/0307,2024-04-09,Guntur,AP100056,Ramesh Yadav,ID_LIQUOR,348,575592,0.3,False,[],['348 bottles'],['Sec 47 NDPS Act'],[]
+FIR/2021/628/0308,2021-06-07,Anantapuramu,AP100056,Ramesh Yadav,NDPL,387,486846,0.3,False,[],['387 liters'],['Sec 47 NDPS Act'],"['NDPL', 'DPL']"
+FIR/2024/479/0309,2024-12-07,Kurnool,AP100057,Hari Raju,SPURIOUS,81,34830,0.3,False,[],['81 liters'],['Sec 8(2) AP Excise Act'],['SPURIOUS']
+FIR/2021/539/0310,2021-11-20,Alluri Sitharama Raju,AP100057,Hari Raju,ID_LIQUOR,426,152082,0.3,False,[],['426 liters'],['Sec 47 NDPS Act'],['ID_LIQUOR']
+FIR/2021/676/0311,2021-05-14,Chittoor,AP100057,Hari Raju,NDPL,307,345989,0.3,False,[],['307 liters'],['Sec 8(2) AP Excise Act'],"['NDPL', 'ID_LIQUOR', 'DPL']"
+FIR/2023/183/0312,2023-08-16,Nandyal,AP100057,Hari Raju,SPURIOUS,385,394240,0.3,False,[],['385 liters'],['Sec 8(2) AP Excise Act'],['SPURIOUS']
+FIR/2023/502/0313,2023-06-24,Kakinada,AP100058,Venu Yadav,GANJA,72,76680,0.3,False,[],['72 kg'],['Sec 47 NDPS Act'],['GANJA']
+FIR/2023/663/0314,2023-10-31,Kurnool,AP100058,Venu Yadav,NDPL,119,54859,0.3,False,[],['119 liters'],[],"['NDPL', 'DPL']"
+FIR/2020/583/0315,2020-11-09,Krishna,AP100058,Venu Yadav,SPURIOUS,60,83940,0.3,False,[],['60 liters'],['Sec 8(1) AP Excise Act'],['SPURIOUS']
+FIR/2022/322/0316,2022-01-05,Nandyal,AP100058,Venu Yadav,SPURIOUS,436,865024,0.3,False,[],['436 liters'],['Sec 15 AP Excise Act'],['SPURIOUS']
+FIR/2024/415/0317,2024-11-11,NTR,AP100058,Venu Yadav,SPURIOUS,7,10024,0.95,True,[],['7 liters'],[],['SPURIOUS']
+FIR/2021/215/0318,2021-05-27,Vizianagaram,AP100058,Venu Yadav,ID_LIQUOR,102,83232,0.3,False,[],['102 bottles'],['Sec 8(2) AP Excise Act'],[]
+FIR/2024/854/0319,2024-12-28,Anantapuramu,AP100059,Mahesh Reddy,DPL,15,29055,0.3,False,[],['15 liters'],[],['DPL']
+FIR/2025/541/0320,2025-10-03,Bapatla,AP100059,Mahesh Reddy,ID_LIQUOR,318,139602,0.3,False,[],['318 bottles'],['Sec 54 NDPS Act'],[]
+FIR/2022/944/0321,2022-02-26,Anantapuramu,AP100059,Mahesh Reddy,NDPL,229,436474,0.3,False,[],['229 liters'],['Sec 23 AP Excise Act'],"['NDPL', 'ID_LIQUOR', 'DPL']"
+FIR/2020/966/0322,2020-12-19,Kakinada,AP100059,Mahesh Reddy,SPURIOUS,71,44588,0.85,True,[],['71 liters'],['Sec 23 AP Excise Act'],['SPURIOUS']
+FIR/2021/576/0323,2021-12-16,Dr. B.R. Ambedkar Konaseema,AP100060,Prasad Babu,SPURIOUS,21,28140,0.95,True,[],['21 liters'],[],['SPURIOUS']
+FIR/2024/879/0324,2024-11-28,Nandyal,AP100061,Balaji Raju,NDPL,497,141645,0.3,False,[],['497 liters'],[],"['NDPL', 'DPL']"
+FIR/2024/102/0325,2024-01-21,Srikakulam,AP100062,Ravi Raju,NDPL,154,161854,0.3,False,[],['154 liters'],['Sec 54 NDPS Act'],"['NDPL', 'DPL']"
+FIR/2022/772/0326,2022-12-25,Sri Potti Sri Ramulu Nellore,AP100063,Hari Nair,NDPL,391,760495,0.3,False,[],['391 liters'],['Sec 15 AP Excise Act'],"['NDPL', 'ID_LIQUOR', 'DPL']"
+FIR/2025/403/0327,2025-10-20,East Godavari,AP100064,Prasad Babu,GANJA,178,269314,0.9,True,[],['178 kg'],[],['GANJA']
+FIR/2023/943/0328,2023-05-31,Alluri Sitharama Raju,AP100065,Hari Swamy,ID_LIQUOR,165,241890,0.3,False,[],['165 liters'],['Sec 47 NDPS Act'],['ID_LIQUOR']
+FIR/2023/533/0329,2023-05-20,Eluru,AP100066,Prasad Naidu,NDPL,280,109200,0.3,False,[],['280 liters'],[],"['NDPL', 'DPL']"
+FIR/2020/518/0330,2020-04-05,Parvathipuram Manyam,AP100067,Hari Yadav,SPURIOUS,308,91476,0.95,True,[],['308 liters'],[],['SPURIOUS']
+FIR/2022/865/0331,2022-08-25,Nandyal,AP100068,Kiran Chandra,ID_LIQUOR,302,381728,0.3,False,[],['302 liters'],['Sec 8(1) AP Excise Act'],['ID_LIQUOR']
+FIR/2025/488/0332,2025-02-03,Visakhapatnam,AP100069,Ashok Chandra,GANJA,369,732465,0.9,True,[],['369 kg'],[],['GANJA']
+FIR/2025/133/0333,2025-06-28,Alluri Sitharama Raju,AP100070,Mohan Babu,SPURIOUS,426,546558,0.85,True,[],['426 liters'],['Sec 23 AP Excise Act'],['SPURIOUS']
+FIR/2024/536/0334,2024-02-21,Visakhapatnam,AP100071,Naresh Reddy,GANJA,441,802620,0.9,True,[],['441 kg'],['Sec 15 AP Excise Act'],['GANJA']
+FIR/2025/318/0335,2025-06-25,Bapatla,AP100072,Rajesh Kadam,NDPL,285,351405,0.3,False,[],['285 liters'],[],"['NDPL', 'DPL']"
+FIR/2023/554/0336,2023-08-25,Srikakulam,AP100073,Mohan Rao,GANJA,345,472995,0.9,True,[],['345 kg'],[],['GANJA']
+FIR/2026/020/0337,2026-01-28,Bapatla,AP100074,Mohan Chandra,NDPL,495,814275,0.3,False,[],['495 liters'],[],"['NDPL', 'DPL']"
+FIR/2025/264/0338,2025-07-06,Tirupati,AP100075,Balaji Krishnamurthy,SPURIOUS,228,87324,0.95,True,[],['228 liters'],[],['SPURIOUS']
+FIR/2023/265/0339,2023-08-25,Srikakulam,AP100076,Ashok Murthy,SPURIOUS,370,643800,0.85,True,[],['370 liters'],['Sec 8(2) AP Excise Act'],['SPURIOUS']
+FIR/2024/987/0340,2024-07-25,Nandyal,AP100077,Raju Varma,ID_LIQUOR,19,19627,0.3,False,[],['19 bottles'],['Sec 15 AP Excise Act'],['ID_LIQUOR']
+FIR/2021/985/0341,2021-11-19,Nandyal,AP100078,Rajesh Naidu,ID_LIQUOR,280,151760,0.3,False,[],['280 bottles'],['Sec 15 AP Excise Act'],[]
+FIR/2023/547/0342,2023-12-10,Dr. B.R. Ambedkar Konaseema,AP100079,Shankar Kadam,SPURIOUS,113,87236,0.85,True,[],['113 liters'],['Sec 8(1) AP Excise Act'],['SPURIOUS']
+FIR/2025/017/0343,2025-01-28,Krishna,AP100080,Mahesh Pillai,ID_LIQUOR,344,70176,0.3,False,[],['344 bottles'],['Sec 47 NDPS Act'],['ID_LIQUOR']
+FIR/2025/914/0344,2025-06-25,Parvathipuram Manyam,AP100081,Raju Goud,SPURIOUS,280,441280,0.95,True,[],['280 liters'],[],['SPURIOUS']
+FIR/2020/697/0345,2020-02-04,Visakhapatnam,AP100082,Prasad Kadam,NDPL,194,74496,0.3,False,[],['194 liters'],[],"['NDPL', 'DPL']"
+FIR/2024/841/0346,2024-01-26,Prakasam,AP100083,Murali Pillai,DPL,257,153172,0.3,False,[],['257 bottles'],['Sec 54 NDPS Act'],"['ID_LIQUOR', 'DPL']"
+FIR/2022/024/0347,2022-11-29,Bapatla,AP100084,Ashok Kumar,NDPL,456,588696,0.3,False,[],['456 liters'],['Sec 8(1) AP Excise Act'],"['NDPL', 'DPL']"
+FIR/2020/371/0348,2020-07-31,Prakasam,AP100085,Vijay Kadam,SPURIOUS,437,563730,0.85,True,[],['437 liters'],['Sec 15 AP Excise Act'],['SPURIOUS']
+FIR/2020/338/0349,2020-04-13,Alluri Sitharama Raju,AP100086,Raju Reddy,NDPL,358,530556,0.3,False,[],['358 liters'],['Sec 15 AP Excise Act'],"['NDPL', 'ID_LIQUOR', 'DPL']"
+FIR/2023/635/0350,2023-10-27,Dr. B.R. Ambedkar Konaseema,AP100087,Srikanth Murthy,NDPL,425,113900,0.3,False,[],['425 liters'],['Sec 47 NDPS Act'],"['NDPL', 'ID_LIQUOR', 'DPL']"
+FIR/2023/412/0351,2023-05-19,Palnadu,AP100088,Prasad Yadav,ID_LIQUOR,226,259900,0.3,False,[],['226 bottles'],['Sec 8(2) AP Excise Act'],[]
+FIR/2022/927/0352,2022-02-27,Visakhapatnam,AP100089,Kiran Babu,ID_LIQUOR,11,5291,0.3,False,[],['11 bottles'],['Sec 8(1) AP Excise Act'],[]
+FIR/2024/352/0353,2024-01-05,Guntur,AP100090,Satish Reddy,DPL,458,567004,0.3,False,[],['458 liters'],[],['DPL']
+FIR/2022/615/0354,2022-04-04,Nandyal,AP100091,Suresh Sharma,DPL,179,243261,0.3,False,[],['179 liters'],[],['DPL']
+FIR/2020/219/0355,2020-06-21,Anantapuramu,AP100092,Murali Murthy,NDPL,476,101388,0.3,False,[],['476 liters'],['Sec 8(2) AP Excise Act'],"['NDPL', 'DPL']"
+FIR/2023/204/0356,2023-04-05,Kurnool,AP100093,Ravi Pillai,NDPL,328,437880,0.3,False,[],['328 liters'],['Sec 8(1) AP Excise Act'],"['NDPL', 'ID_LIQUOR', 'DPL']"
+FIR/2021/216/0357,2021-02-18,Visakhapatnam,AP100094,Raju Naidu,ID_LIQUOR,75,137700,0.3,False,[],['75 bottles'],['Sec 15 AP Excise Act'],['ID_LIQUOR']
+FIR/2022/944/0358,2022-02-24,NTR,AP100095,Balaji Kumar,GANJA,360,111240,0.9,True,[],['360 kg'],[],['GANJA']
+FIR/2025/770/0359,2025-04-11,Nandyal,AP100096,Raju Prasad,GANJA,319,379291,0.9,True,[],['319 kg'],[],['GANJA']
+FIR/2020/436/0360,2020-05-29,East Godavari,AP100097,Satish Reddy,DPL,463,891275,0.3,False,[],['463 bottles'],['Sec 23 AP Excise Act'],"['ID_LIQUOR', 'DPL']"
+FIR/2024/462/0361,2024-12-25,Tirupati,AP100098,Venkata Goud,NDPL,122,69174,0.3,False,[],['122 liters'],[],"['NDPL', 'DPL']"
+FIR/2023/101/0362,2023-04-21,Dr. B.R. Ambedkar Konaseema,AP100099,Hari Pillai,DPL,267,190104,0.3,False,[],['267 bottles'],['Sec 8(1) AP Excise Act'],"['ID_LIQUOR', 'DPL']"
+FIR/2026/969/0363,2026-02-02,Krishna,AP100100,Ravi Yadav,GANJA,399,265734,0.3,False,[],['399 kg'],['Sec 47 NDPS Act'],['GANJA']
+FIR/2025/715/0364,2025-04-03,Alluri Sitharama Raju,AP100101,Ashok Kumar,SPURIOUS,179,356031,0.85,True,[],['179 liters'],['Sec 8(2) AP Excise Act'],['SPURIOUS']
+FIR/2024/945/0365,2024-10-09,Kakinada,AP100102,Kishore Pillai,NDPL,395,244110,0.3,False,[],['395 liters'],['Sec 54 NDPS Act'],"['NDPL', 'DPL']"
+FIR/2025/618/0366,2025-01-23,Eluru,AP100103,Murali Goud,NDPL,52,35204,0.3,False,[],['52 liters'],['Sec 23 AP Excise Act'],"['NDPL', 'ID_LIQUOR', 'DPL']"
+FIR/2020/490/0367,2020-02-15,Srikakulam,AP100104,Satish Murthy,ID_LIQUOR,445,877540,0.3,False,[],['445 bottles'],['Sec 15 AP Excise Act'],[]
+FIR/2025/283/0368,2025-04-28,Srikakulam,AP100105,Dinesh Raju,GANJA,299,408135,0.9,True,[],['299 kg'],[],['GANJA']
+FIR/2025/871/0369,2025-02-12,Sri Potti Sri Ramulu Nellore,AP100106,Vijay Reddy,NDPL,436,675364,0.3,False,[],['436 liters'],['Sec 54 NDPS Act'],"['NDPL', 'DPL']"
+FIR/2021/924/0370,2021-10-08,Krishna,AP100107,Dinesh Pillai,GANJA,280,99680,0.3,False,[],['280 kg'],['Sec 47 NDPS Act'],['GANJA']
+FIR/2025/352/0371,2025-09-03,Chittoor,AP100108,Venkata Chandra,ID_LIQUOR,18,18216,0.3,False,[],['18 bottles'],['Sec 8(2) AP Excise Act'],['ID_LIQUOR']
+FIR/2025/144/0372,2025-03-16,Anantapuramu,AP100109,Dinesh Pillai,SPURIOUS,39,21918,0.95,True,[],['39 liters'],[],['SPURIOUS']
+FIR/2020/546/0373,2020-02-15,Kakinada,AP100110,Murali Prasad,NDPL,83,68973,0.3,False,[],['83 liters'],['Sec 15 AP Excise Act'],"['NDPL', 'ID_LIQUOR', 'DPL']"
+FIR/2022/697/0374,2022-10-19,Sri Potti Sri Ramulu Nellore,AP100111,Balaji Varma,NDPL,107,42479,0.3,False,[],['107 liters'],['Sec 8(2) AP Excise Act'],"['NDPL', 'ID_LIQUOR', 'DPL']"
+FIR/2023/439/0375,2023-09-01,Prakasam,AP100112,Raju Babu,NDPL,325,275275,0.3,False,[],['325 liters'],['Sec 23 AP Excise Act'],"['NDPL', 'DPL']"
+FIR/2023/614/0376,2023-02-14,Eluru,AP100113,Kishore Chandra,SPURIOUS,193,76042,0.95,True,[],['193 liters'],[],['SPURIOUS']
+FIR/2023/524/0377,2023-07-26,Kakinada,AP100114,Siva Chandra,NDPL,39,57018,0.3,False,[],['39 liters'],[],"['NDPL', 'DPL']"
+FIR/2020/039/0378,2020-11-21,East Godavari,AP100115,Suresh Pillai,NDPL,196,354956,0.3,False,[],['196 liters'],[],"['NDPL', 'DPL']"
+FIR/2023/821/0379,2023-09-18,Prakasam,AP100116,Satish Chandra,NDPL,110,158950,0.3,False,[],['110 liters'],['Sec 8(1) AP Excise Act'],"['NDPL', 'ID_LIQUOR', 'DPL']"
+FIR/2025/607/0380,2025-07-06,Anantapuramu,AP100117,Suresh Sharma,NDPL,31,51987,0.3,False,[],['31 liters'],['Sec 54 NDPS Act'],"['NDPL', 'ID_LIQUOR', 'DPL']"
+FIR/2025/172/0381,2025-01-10,Eluru,AP100118,Venkata Naidu,ID_LIQUOR,144,262800,0.3,False,[],['144 bottles'],['Sec 15 AP Excise Act'],[]
+FIR/2023/465/0382,2023-05-14,Palnadu,AP100119,Krishna Pillai,DPL,83,48804,0.3,False,[],['83 liters'],['Sec 8(1) AP Excise Act'],"['ID_LIQUOR', 'DPL']"
+FIR/2024/419/0383,2024-08-30,Chittoor,AP100120,Rajesh Chandra,ID_LIQUOR,196,88984,0.3,False,[],['196 bottles'],['Sec 15 AP Excise Act'],['ID_LIQUOR']
+FIR/2023/949/0384,2023-11-28,Tirupati,AP100121,Kishore Varma,GANJA,255,404175,0.3,False,[],['255 kg'],['Sec 54 NDPS Act'],['GANJA']
+FIR/2022/660/0385,2022-10-10,Palnadu,AP100122,Siva Goud,NDPL,492,809832,0.3,False,[],['492 liters'],['Sec 54 NDPS Act'],"['NDPL', 'ID_LIQUOR', 'DPL']"
+FIR/2022/422/0386,2022-11-01,Anakapalli,AP100123,Mahesh Kadam,GANJA,261,516780,0.9,True,[],['261 kg'],['Sec 8(1) AP Excise Act'],['GANJA']
+FIR/2024/428/0387,2024-06-18,Anakapalli,AP100124,Srikanth Chandra,NDPL,8,3800,0.3,False,[],['8 liters'],[],"['NDPL', 'DPL']"
+FIR/2022/924/0388,2022-05-20,Srikakulam,AP100125,Prasad Raju,SPURIOUS,35,51730,0.3,False,[],['35 liters'],['Sec 54 NDPS Act'],['SPURIOUS']
+FIR/2023/010/0389,2023-02-07,Chittoor,AP100126,Prasad Kumar,ID_LIQUOR,20,25380,0.3,False,[],['20 bottles'],['Sec 8(1) AP Excise Act'],[]
+FIR/2024/682/0390,2024-10-25,Prakasam,AP100127,Rajesh Varma,GANJA,354,701628,0.9,True,[],['354 kg'],['Sec 47 NDPS Act'],['GANJA']
+FIR/2022/193/0391,2022-10-15,Sri Potti Sri Ramulu Nellore,AP100128,Vijay Krishnamurthy,ID_LIQUOR,321,547626,0.3,False,[],['321 bottles'],['Sec 54 NDPS Act'],['ID_LIQUOR']
+FIR/2020/752/0392,2020-11-29,Sri Potti Sri Ramulu Nellore,AP100129,Kishore Sharma,GANJA,485,591215,0.3,False,[],['485 kg'],['Sec 15 AP Excise Act'],['GANJA']
+FIR/2025/092/0393,2025-05-28,Kakinada,AP100130,Raju Sharma,DPL,128,83328,0.3,False,[],['128 liters'],['Sec 23 AP Excise Act'],"['ID_LIQUOR', 'DPL']"
+FIR/2025/590/0394,2025-12-29,Eluru,AP100131,Srinivas Kadam,NDPL,256,388608,0.3,False,[],['256 liters'],[],"['NDPL', 'DPL']"
+FIR/2022/960/0395,2022-08-13,West Godavari,AP100132,Venkata Krishnamurthy,ID_LIQUOR,64,88384,0.3,False,[],['64 liters'],['Sec 47 NDPS Act'],['ID_LIQUOR']
+FIR/2024/605/0396,2024-10-01,Prakasam,AP100133,Venu Babu,GANJA,413,333291,0.9,True,[],['413 kg'],['Sec 54 NDPS Act'],['GANJA']
+FIR/2020/724/0397,2020-05-20,Palnadu,AP100134,Naresh Pillai,GANJA,163,303017,0.9,True,[],['163 kg'],[],['GANJA']
+FIR/2022/023/0398,2022-01-03,Anantapuramu,AP100135,Murali Varma,GANJA,205,205000,0.3,False,[],['205 kg'],['Sec 47 NDPS Act'],['GANJA']
+FIR/2024/312/0399,2024-05-31,Visakhapatnam,AP100136,Rajesh Yadav,GANJA,170,84320,0.9,True,[],['170 kg'],[],['GANJA']
+FIR/2021/998/0400,2021-02-21,Kakinada,AP100137,Srinivas Kadam,GANJA,197,99288,0.9,True,[],['197 kg'],['Sec 15 AP Excise Act'],['GANJA']
+FIR/2021/886/0401,2021-12-07,Eluru,AP100138,Srikanth Kadam,ID_LIQUOR,197,294515,0.3,False,[],['197 bottles'],['Sec 54 NDPS Act'],['ID_LIQUOR']
+FIR/2025/097/0402,2025-09-18,West Godavari,AP100139,Ashok Babu,NDPL,305,363255,0.3,False,[],['305 liters'],['Sec 8(1) AP Excise Act'],"['NDPL', 'ID_LIQUOR', 'DPL']"
+FIR/2026/832/0403,2026-01-10,Srikakulam,AP100140,Venkata Goud,GANJA,421,262704,0.9,True,[],['421 kg'],['Sec 54 NDPS Act'],['GANJA']
+FIR/2021/772/0404,2021-05-18,Bapatla,AP100141,Dinesh Chandra,GANJA,299,462553,0.9,True,[],['299 kg'],['Sec 23 AP Excise Act'],['GANJA']
+FIR/2025/361/0405,2025-12-27,Kurnool,AP100142,Balaji Kadam,ID_LIQUOR,300,175500,0.3,False,[],['300 bottles'],['Sec 15 AP Excise Act'],['ID_LIQUOR']
+FIR/2023/926/0406,2023-02-10,Vizianagaram,AP100143,Kiran Kumar,SPURIOUS,323,159239,0.95,True,[],['323 liters'],[],['SPURIOUS']
+FIR/2022/842/0407,2022-02-28,Anakapalli,AP100144,Prasad Reddy,SPURIOUS,293,133315,0.85,True,[],['293 liters'],['Sec 54 NDPS Act'],['SPURIOUS']
+FIR/2024/228/0408,2024-01-26,Prakasam,AP100145,Vijay Krishnamurthy,SPURIOUS,79,65333,0.3,False,[],['79 liters'],['Sec 23 AP Excise Act'],['SPURIOUS']
+FIR/2023/399/0409,2023-03-01,NTR,AP100146,Venu Raju,GANJA,316,524560,0.9,True,[],['316 kg'],['Sec 8(2) AP Excise Act'],['GANJA']
+FIR/2020/469/0410,2020-08-04,Alluri Sitharama Raju,AP100147,Suresh Swamy,GANJA,194,245604,0.3,False,[],['194 kg'],['Sec 54 NDPS Act'],['GANJA']
+FIR/2021/087/0411,2021-01-04,Eluru,AP100148,Dinesh Naidu,ID_LIQUOR,44,53196,0.3,False,[],['44 liters'],['Sec 54 NDPS Act'],['ID_LIQUOR']
+FIR/2025/732/0412,2025-12-20,Anakapalli,AP100149,Krishna Nair,ID_LIQUOR,212,60632,0.3,False,[],['212 liters'],['Sec 8(2) AP Excise Act'],['ID_LIQUOR']
+FIR/2024/383/0413,2024-02-12,Dr. B.R. Ambedkar Konaseema,AP100150,Venkata Krishnamurthy,NDPL,268,426120,0.3,False,[],['268 liters'],['Sec 47 NDPS Act'],"['NDPL', 'ID_LIQUOR', 'DPL']"
+FIR/2022/956/0414,2022-12-20,East Godavari,AP100151,Venu Swamy,ID_LIQUOR,382,103904,0.3,False,[],['382 bottles'],['Sec 54 NDPS Act'],['ID_LIQUOR']
+FIR/2023/010/0415,2023-09-07,Guntur,AP100152,Venu Pillai,SPURIOUS,59,70682,0.3,False,[],['59 liters'],['Sec 8(2) AP Excise Act'],['SPURIOUS']
+FIR/2024/166/0416,2024-02-01,YSR,AP100153,Balaji Rao,ID_LIQUOR,279,218457,0.3,False,[],['279 bottles'],['Sec 47 NDPS Act'],[]
+FIR/2022/732/0417,2022-03-26,Anantapuramu,AP100154,Ashok Chandra,NDPL,141,59220,0.3,False,[],['141 liters'],['Sec 8(2) AP Excise Act'],"['NDPL', 'DPL']"
+FIR/2022/297/0418,2022-08-26,Palnadu,AP100155,Hari Prasad,GANJA,429,249678,0.3,False,[],['429 kg'],['Sec 47 NDPS Act'],['GANJA']
+FIR/2022/876/0419,2022-03-23,Anantapuramu,AP100156,Satish Babu,GANJA,405,240165,0.9,True,[],['405 kg'],[],['GANJA']
+FIR/2024/491/0420,2024-04-06,YSR,AP100157,Kishore Goud,GANJA,161,147798,0.9,True,[],['161 kg'],['Sec 54 NDPS Act'],['GANJA']
+FIR/2023/972/0421,2023-08-10,East Godavari,AP100158,Srinivas Sharma,NDPL,246,437142,0.3,False,[],['246 liters'],[],"['NDPL', 'DPL']"
+FIR/2025/134/0422,2025-12-06,Palnadu,AP100159,Mohan Pillai,GANJA,126,140112,0.9,True,[],['126 kg'],[],['GANJA']
+FIR/2022/913/0423,2022-04-07,NTR,AP100160,Srinivas Yadav,GANJA,83,111801,0.9,True,[],['83 kg'],[],['GANJA']
+FIR/2024/297/0424,2024-09-12,Tirupati,AP100161,Gopal Krishnamurthy,NDPL,409,527610,0.3,False,[],['409 liters'],['Sec 8(2) AP Excise Act'],"['NDPL', 'DPL']"
+FIR/2024/714/0425,2024-05-17,Chittoor,AP100162,Satish Chandra,SPURIOUS,144,93744,0.95,True,[],['144 liters'],[],['SPURIOUS']
+FIR/2025/277/0426,2025-12-25,West Godavari,AP100163,Prasad Reddy,NDPL,25,17725,0.3,False,[],['25 liters'],['Sec 54 NDPS Act'],"['NDPL', 'ID_LIQUOR', 'DPL']"
+FIR/2024/302/0427,2024-02-20,Prakasam,AP100164,Kishore Prasad,SPURIOUS,489,377508,0.95,True,[],['489 liters'],[],['SPURIOUS']
+FIR/2024/226/0428,2024-04-13,Eluru,AP100165,Srinivas Varma,GANJA,450,303300,0.3,False,[],['450 kg'],['Sec 54 NDPS Act'],['GANJA']
+FIR/2022/022/0429,2022-01-27,Dr. B.R. Ambedkar Konaseema,AP100166,Satish Prasad,NDPL,101,35047,0.3,False,[],['101 liters'],[],"['NDPL', 'DPL']"
+FIR/2021/782/0430,2021-07-16,Alluri Sitharama Raju,AP100167,Siva Raju,GANJA,313,147110,0.3,False,[],['313 kg'],['Sec 8(2) AP Excise Act'],['GANJA']
+FIR/2020/492/0431,2020-02-08,Nandyal,AP100168,Prasad Babu,SPURIOUS,282,527340,0.85,True,[],['282 liters'],['Sec 54 NDPS Act'],['SPURIOUS']
+FIR/2022/524/0432,2022-12-31,Eluru,AP100169,Shankar Varma,NDPL,68,13736,0.3,False,[],['68 liters'],['Sec 8(2) AP Excise Act'],"['NDPL', 'DPL']"
+FIR/2023/113/0433,2023-03-20,West Godavari,AP100170,Venu Pillai,ID_LIQUOR,201,74973,0.3,False,[],['201 bottles'],['Sec 54 NDPS Act'],['ID_LIQUOR']
+FIR/2022/897/0434,2022-01-12,Kakinada,AP100171,Vijay Varma,ID_LIQUOR,81,159084,0.3,False,[],['81 bottles'],['Sec 54 NDPS Act'],[]
+FIR/2025/131/0435,2025-05-13,Dr. B.R. Ambedkar Konaseema,AP100172,Naresh Prasad,ID_LIQUOR,62,64914,0.3,False,[],['62 bottles'],['Sec 8(1) AP Excise Act'],['ID_LIQUOR']
+FIR/2025/432/0436,2025-07-29,NTR,AP100173,Murali Goud,ID_LIQUOR,257,499094,0.3,False,[],['257 bottles'],['Sec 8(1) AP Excise Act'],[]
+FIR/2023/935/0437,2023-12-01,Sri Potti Sri Ramulu Nellore,AP100174,Srinivas Yadav,NDPL,155,251720,0.3,False,[],['155 liters'],[],"['NDPL', 'DPL']"
+FIR/2021/145/0438,2021-03-10,Kakinada,AP100175,Dinesh Varma,NDPL,42,24066,0.3,False,[],['42 liters'],[],"['NDPL', 'DPL']"
+FIR/2025/160/0439,2025-04-09,YSR,AP100176,Hari Pillai,DPL,177,337185,0.3,False,[],['177 liters'],['Sec 15 AP Excise Act'],"['ID_LIQUOR', 'DPL']"
+FIR/2022/411/0440,2022-07-20,YSR,AP100177,Naresh Krishnamurthy,ID_LIQUOR,144,166896,0.3,False,[],['144 bottles'],['Sec 8(2) AP Excise Act'],[]
+FIR/2024/029/0441,2024-10-03,East Godavari,AP100178,Narasimha Kadam,GANJA,60,49980,0.9,True,[],['60 kg'],[],['GANJA']
+FIR/2020/770/0442,2020-07-02,Bapatla,AP100179,Vijay Prasad,ID_LIQUOR,28,13020,0.3,False,[],['28 liters'],['Sec 8(2) AP Excise Act'],['ID_LIQUOR']
+FIR/2021/156/0443,2021-09-07,Vizianagaram,AP100180,Venu Kadam,ID_LIQUOR,412,610172,0.3,False,[],['412 bottles'],['Sec 15 AP Excise Act'],['ID_LIQUOR']
+FIR/2025/135/0444,2025-08-16,Tirupati,AP100181,Balaji Kumar,GANJA,316,564060,0.9,True,[],['316 kg'],[],['GANJA']
+FIR/2025/090/0445,2025-07-30,Visakhapatnam,AP100182,Satish Raju,SPURIOUS,78,107640,0.3,False,[],['78 liters'],['Sec 47 NDPS Act'],['SPURIOUS']
+FIR/2022/500/0446,2022-11-22,Anantapuramu,AP100183,Prasad Kumar,GANJA,395,493355,0.9,True,[],['395 kg'],['Sec 15 AP Excise Act'],['GANJA']
+FIR/2020/159/0447,2020-06-23,Palnadu,AP100184,Mohan Reddy,ID_LIQUOR,34,17816,0.3,False,[],['34 bottles'],['Sec 54 NDPS Act'],['ID_LIQUOR']
+FIR/2021/750/0448,2021-01-17,Sri Potti Sri Ramulu Nellore,AP100185,Ravi Babu,ID_LIQUOR,244,219844,0.3,False,[],['244 liters'],['Sec 54 NDPS Act'],['ID_LIQUOR']
+FIR/2020/616/0449,2020-06-05,NTR,AP100186,Anil Varma,ID_LIQUOR,490,908950,0.3,False,[],['490 bottles'],['Sec 15 AP Excise Act'],[]
+FIR/2020/415/0450,2020-04-03,Parvathipuram Manyam,AP100187,Satish Varma,NDPL,221,68510,0.3,False,[],['221 liters'],['Sec 47 NDPS Act'],"['NDPL', 'DPL']"
+FIR/2024/935/0451,2024-09-12,Anantapuramu,AP100188,Kiran Nair,ID_LIQUOR,279,61380,0.3,False,[],['279 bottles'],['Sec 54 NDPS Act'],['ID_LIQUOR']
+FIR/2023/812/0452,2023-07-20,Nandyal,AP100189,Venu Murthy,SPURIOUS,464,587424,0.95,True,[],['464 liters'],[],['SPURIOUS']
+FIR/2021/387/0453,2021-02-03,West Godavari,AP100190,Venkata Rao,DPL,386,364770,0.3,False,[],['386 liters'],['Sec 23 AP Excise Act'],"['ID_LIQUOR', 'DPL']"
+FIR/2025/344/0454,2025-02-10,YSR,AP100191,Kishore Pillai,ID_LIQUOR,185,181485,0.3,False,[],['185 liters'],['Sec 47 NDPS Act'],['ID_LIQUOR']
+FIR/2021/770/0455,2021-02-10,Tirupati,AP100192,Anil Yadav,SPURIOUS,50,97200,0.85,True,[],['50 liters'],['Sec 54 NDPS Act'],['SPURIOUS']
+FIR/2025/759/0456,2025-04-07,Visakhapatnam,AP100193,Balaji Yadav,NDPL,500,370500,0.3,False,[],['500 liters'],[],"['NDPL', 'DPL']"
+FIR/2024/760/0457,2024-08-25,West Godavari,AP100194,Murali Yadav,DPL,18,18018,0.3,False,[],['18 bottles'],['Sec 23 AP Excise Act'],"['ID_LIQUOR', 'DPL']"
+FIR/2024/517/0458,2024-05-18,Alluri Sitharama Raju,AP100195,Venkata Rao,DPL,211,110775,0.3,False,[],['211 bottles'],['Sec 47 NDPS Act'],"['ID_LIQUOR', 'DPL']"
+FIR/2021/761/0459,2021-09-18,Parvathipuram Manyam,AP100196,Shankar Kumar,NDPL,367,550133,0.3,False,[],['367 liters'],[],"['NDPL', 'DPL']"
+FIR/2022/643/0460,2022-10-01,Alluri Sitharama Raju,AP100197,Mahesh Prasad,NDPL,399,310422,0.3,False,[],['399 liters'],['Sec 47 NDPS Act'],"['NDPL', 'ID_LIQUOR', 'DPL']"
+FIR/2022/216/0461,2022-05-01,Chittoor,AP100198,Hari Varma,ID_LIQUOR,256,215552,0.3,False,[],['256 bottles'],['Sec 8(2) AP Excise Act'],['ID_LIQUOR']
+FIR/2020/760/0462,2020-05-08,Visakhapatnam,AP100199,Balaji Varma,DPL,182,319956,0.3,False,[],['182 bottles'],['Sec 15 AP Excise Act'],"['ID_LIQUOR', 'DPL']"

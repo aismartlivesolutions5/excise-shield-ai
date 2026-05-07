@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#f4f7fb" />
+    <link rel="manifest" href="/mobile/manifest.webmanifest" />
+    <link rel="stylesheet" href="/mobile/styles.css" />
+    <title>ExciseShield Field</title>
+  </head>
+  <body>
+    <header>
+      <div>
+        <p class="eyebrow">ExciseShield Field</p>
+        <h1>Officer Alert Queue</h1>
+      </div>
+      <button id="refreshBtn" type="button">Refresh</button>
+    </header>
+
+    <main>
+      <section class="summary" id="summary"></section>
+
+      <section class="controls">
+        <select id="bandFilter" aria-label="Risk band filter">
+          <option value="">All risk bands</option>
+          <option value="Critical">Critical</option>
+          <option value="High">High</option>
+          <option value="Medium">Medium</option>
+        </select>
+        <input id="districtFilter" type="search" placeholder="District" />
+      </section>
+
+      <section id="alerts" class="alerts"></section>
+    </main>
+
+    <template id="alertTemplate">
+      <article class="alert-card">
+        <div class="alert-top">
+          <div>
+            <p class="vendor"></p>
+            <h2></h2>
+          </div>
+          <span class="score"></span>
+        </div>
+        <p class="activity"></p>
+        <dl>
+          <div><dt>District</dt><dd class="district"></dd></div>
+          <div><dt>Route</dt><dd class="route"></dd></div>
+          <div><dt>Offender</dt><dd class="offender"></dd></div>
+          <div><dt>Check post</dt><dd class="checkpost"></dd></div>
+        </dl>
+        <p class="action"></p>
+        <form>
+          <select name="outcome">
+            <option value="">Inspection outcome</option>
+            <option>Seizure Found</option>
+            <option>Clean Inspection</option>
+            <option>False Positive</option>
+            <option>Escalate to Supervisor</option>
+          </select>
+          <input name="notes" placeholder="Notes" />
+          <button type="submit">Submit</button>
+        </form>
+      </article>
+    </template>
+
+    <script src="/mobile/app.js"></script>
+  </body>
+</html>

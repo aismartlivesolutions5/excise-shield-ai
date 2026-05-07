@@ -1,0 +1,14 @@
+{
+  "generated_date": "2026-05-07",
+  "source_status": "derived_from_official_aggregate_data_pending_fir_integration",
+  "station_master_rows": 208,
+  "case_rows": 492,
+  "offenders": 252,
+  "kingpins": 34,
+  "routes": 5,
+  "vehicles": 492,
+  "seizure_route_events": 492,
+  "stations": 208,
+  "graph_nodes": 1939,
+  "note": "FIR/person/vehicle fields are derived records built from official aggregate crime trends, outlet risk scores, station scaffold, and retailer locations. Drop official FIR, seizure, vehicle, check-post, offender, and storage files into data/official to replace derived fields without changing the dashboard/API contract."
+}

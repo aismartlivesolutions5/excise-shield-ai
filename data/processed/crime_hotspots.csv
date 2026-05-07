@@ -1,0 +1,6 @@
+crime_type,severity_weight,avg_recent_cases,trend_3m_vs_6m,mom_growth,rule_confidence,ml_probability,confidence,trend_direction,hotspot_score
+NDPL,0.8,1574.5,0.3952,0.8152,0.455,0.723,0.562,RISING,45.0
+ID_LIQUOR,0.7,7264.7,0.4626,0.7528,0.456,0.669,0.541,RISING,37.9
+GANJA,0.9,51.0,0.1684,0.704,0.247,0.439,0.324,RISING,29.2
+DPL,0.5,4966.0,0.2831,0.6052,0.391,0.655,0.497,RISING,24.8
+SPURIOUS,1.0,1.0,-0.1,1.0833,0.055,0.384,0.186,FALLING,18.6
